@@ -7,6 +7,99 @@ parent: dw
 
 Este documento relata as principais alterações entre as versões do DW.
 
+### Principais alterações da v.5.6.7 para a v.5.6.8 do e-SUS APS:
+
+:nr Inclusão de campos na :link[tb\_mrt\_condicoes\_saude]{id=RF-EDW.tb_mrt_condicoes_saude}, com o último procedimento e as duas últimas práticas de cuidado do cidadão, conforme o conceito de pessoa acompanhada do componente de vínculo e acompanhamento territorial (CVAT):
+
+- dt\_ultimo\_procedimento e tp\_ultimo\_procedimento;
+- dt\_ultima\_pratica\_cuidado e tp\_ultima\_pratica\_cuidado;
+- dt\_penultima\_pratica\_cuidado e tp\_penultima\_pratica\_cuidado.
+
+:nr Inclusão de campos para as boas práticas dos indicadores C2 a C7:
+
+- :link[tb\_mrt\_desenv\_infantil]{id=RF-EDW.tb_mrt_desenv_infantil}: dt\_30\_dias\_vida, dt\_6\_meses\_vida, dt\_primeira\_conslt\_presencial, dt\_primeira\_visita\_acs\_tacs e dt\_segunda\_visita\_acs\_tacs;
+- :link[tb\_mrt\_diabetes]{id=RF-EDW.tb_mrt_diabetes}: dt\_ultima\_medicao\_peso\_altura;
+- :link[tb\_mrt\_gestante\_puerpera]{id=RF-EDW.tb_mrt_gestante_puerpera}: nu\_visitas\_puerperio\_acs\_tacs e nu\_consultas\_odonto\_cd\_tsb;
+- :link[tb\_mrt\_hipertensao]{id=RF-EDW.tb_mrt_hipertensao}: dt\_ultima\_medicao\_peso\_altura;
+- :link[tb\_mrt\_idoso]{id=RF-EDW.tb_mrt_idoso}: dt\_ultima\_consulta;
+- :link[tb\_mrt\_saude\_mulher]{id=RF-EDW.tb_mrt_saude_mulher}: dt\_ult\_solic\_hpv\_colo\_ut e dt\_ult\_aval\_hpv\_colo\_ut, com o exame molecular de detecção de HPV (02.02.10.025-1);
+- :link[tb\_mrt\_vacina]{id=RF-EDW.tb_mrt_vacina}: nu\_idade\_gestacional\_semanas, com a idade gestacional na aplicação da dTpa.
+
+:nr Alteração de regras de campos existentes:
+
+- Visitas domiciliares de hipertensão, diabetes e pessoa idosa (últimos 36 meses): passam a considerar apenas visitas de ACS ou TACS, e a penúltima visita passa a ser a visita mais recente feita 30 ou mais dias antes da última;
+- nu\_visitas\_dom\_24m da :link[tb\_mrt\_desenv\_infantil]{id=RF-EDW.tb_mrt_desenv_infantil} e nu\_visitas\_dom\_pre\_natal da :link[tb\_mrt\_gestante\_puerpera]{id=RF-EDW.tb_mrt_gestante_puerpera}: passam a considerar apenas visitas de ACS ou TACS;
+- nu\_consultas\_puerperio e dt\_ult\_consulta\_puerperio da :link[tb\_mrt\_gestante\_puerpera]{id=RF-EDW.tb_mrt_gestante_puerpera}: passam a considerar também os CID10 Z37 e Z38;
+- nu\_medicoes\_peso\_altura\_12m da :link[tb\_mrt\_idoso]{id=RF-EDW.tb_mrt_idoso}, nu\_medicoes\_peso\_altura da :link[tb\_mrt\_gestante\_puerpera]{id=RF-EDW.tb_mrt_gestante_puerpera} e nu\_medicoes\_peso\_altura\_24m da :link[tb\_mrt\_desenv\_infantil]{id=RF-EDW.tb_mrt_desenv_infantil}: passam a contar os dias com registro de peso e de altura, no mesmo atendimento ou em atendimentos diferentes.
+
+:nr Remoção de campos que deixaram de ser utilizados. Consultas e relatórios que utilizavam esses campos devem ser atualizados:
+
+- :link[tb\_mrt\_desenv\_infantil]{id=RF-EDW.tb_mrt_desenv_infantil}: dt\_primeira\_consulta, substituído por dt\_primeira\_conslt\_presencial, e dt\_primeira\_visita e dt\_segunda\_visita, substituídos por dt\_primeira\_visita\_acs\_tacs e dt\_segunda\_visita\_acs\_tacs;
+- :link[tb\_mrt\_gestante\_puerpera]{id=RF-EDW.tb_mrt_gestante_puerpera}: nu\_consultas\_odonto, substituído por nu\_consultas\_odonto\_cd\_tsb, e nu\_visitas\_dom\_puerperio, substituído por nu\_visitas\_puerperio\_acs\_tacs.
+
+### Principais alterações da v.5.6.3 para a v.5.6.4 do e-SUS APS:
+
+:nr Remoção do campo co\_fat\_cidadao\_pec da :link[tb\_ods\_cidadaos\_vinculados]{id=RF-EDW.tb_ods_cidadaos_vinculados}, pois o reprocessamento dos relatórios recria a `tb_fat_cidadao_pec` com novos códigos. Consultas e relatórios que utilizavam esse campo para relacionar o cidadão às tabelas fato devem utilizar o campo co\_cidadao, que corresponde ao campo de mesmo nome da `tb_fat_cidadao_pec`. Como um cidadão pode ter mais de um registro na `tb_fat_cidadao_pec`, deve ser considerado o registro com st\_deletar diferente de 1 e, havendo mais de um, o de maior co\_seq\_fat\_cidadao\_pec.
+
+### Principais alterações da v.5.6.1 para a v.5.6.2 do e-SUS APS:
+
+:nr Inclusão do campo co\_unico\_domicilio na :link[tb\_ods\_cidadaos\_vinculados]{id=RF-EDW.tb_ods_cidadaos_vinculados}, com o identificador único do domicílio ao qual o cidadão está vinculado no território.
+
+### Principais alterações da v.5.5.34 para a v.5.5.35 do e-SUS APS:
+
+:nr Inclusão do campo nu\_idade\_gestacional\_desfecho na :link[tb\_mrt\_gestante\_puerpera]{id=RF-EDW.tb_mrt_gestante_puerpera}, com a idade gestacional, em dias, na data do desfecho da gestação.
+
+### Principais alterações da v.5.5.31 para a v.5.5.32 do e-SUS APS:
+
+:nr Foi criada a seção :link{id=RF-EDW.data_mart}, que agrupa as tabelas derivadas e pré-computadas para consumo direto por telas, consultas e relatórios. As tabelas dessa camada utilizam o prefixo `tb_mrt_`.
+
+:nr Inclusão das tabelas do Data Mart:
+
+- :link[tb\_mrt\_condicoes\_saude]{id=RF-EDW.tb_mrt_condicoes_saude};
+- :link[tb\_mrt\_desenv\_infantil]{id=RF-EDW.tb_mrt_desenv_infantil};
+- :link[tb\_mrt\_diabetes]{id=RF-EDW.tb_mrt_diabetes};
+- :link[tb\_mrt\_gestante\_puerpera]{id=RF-EDW.tb_mrt_gestante_puerpera};
+- :link[tb\_mrt\_hipertensao]{id=RF-EDW.tb_mrt_hipertensao};
+- :link[tb\_mrt\_idoso]{id=RF-EDW.tb_mrt_idoso};
+- :link[tb\_mrt\_saude\_bucal]{id=RF-EDW.tb_mrt_saude_bucal};
+- :link[tb\_mrt\_saude\_mulher]{id=RF-EDW.tb_mrt_saude_mulher};
+- :link[tb\_mrt\_vacina]{id=RF-EDW.tb_mrt_vacina}.
+
+:nr Inclusão da :link[tb\_fat\_problema\_condicao]{id=RF-EDW.tb_fat_problema_condicao}, que unifica os registros de problemas e condições provenientes do atendimento individual, do atendimento odontológico e do atendimento domiciliar.
+
+:nr A seção "Visualizações" foi substituída pela seção :link{id=RF-EDW.ods}, que passa a agrupar as tabelas de estado operacional corrente integradas a partir da base transacional do PEC. As tabelas dessa camada utilizam o prefixo `tb_ods_`.
+
+:nr Renomeação da tabela `tb_acomp_cidadaos_vinculados` para :link[tb\_ods\_cidadaos\_vinculados]{id=RF-EDW.tb_ods_cidadaos_vinculados}. Consultas e relatórios que utilizavam o nome anterior devem ser atualizados.
+
+:nr Remoção das tabelas utilizadas pelos antigos relatórios operacionais. Consultas e relatórios que utilizavam essas tabelas devem ser atualizados:
+
+- `tb_fat_cidadao_territorio`;
+- `tb_fat_familia_territorio`;
+- `tb_fat_cnslddo_ciddo_fai_cid`;
+- `tb_fat_consolidado_cidadao_fai`;
+- `tb_fat_consolidado_cidadao_fci`;
+- `tb_fat_consolidado_cidadao_fvd`;
+- `tb_fat_rel_op_crianca`;
+- `tb_fat_rel_op_risco_cardio`.
+
+:nr Remoção de campos de controle que deixaram de ser utilizados:
+
+- :link[tb\_fat\_cad\_individual]{id=RF-EDW.tb_fat_cad_individual} e :link[tb\_fat\_cad\_domiciliar]{id=RF-EDW.tb_fat_cad_domiciliar}: st\_proc\_operacionais;
+- :link[tb\_fat\_visita\_domiciliar]{id=RF-EDW.tb_fat_visita_domiciliar}: st\_processado\_origem\_fcd;
+- :link[tb\_fat\_consolidado\_cidadao\_fp]{id=RF-EDW.tb_fat_consolidado_cidadao_fp}: st\_teste\_orelhinha e st\_teste\_olhinho.
+
+:nr Inclusão de campos na :link[tb\_ods\_cidadaos\_vinculados]{id=RF-EDW.tb_ods_cidadaos_vinculados}:
+
+- co\_tipo\_endereco\_tb\_cidadao: Código do tipo de endereço definido no "Cadastro Individual do Cidadão";
+- no\_dsei\_tb\_cidadao: Nome do DSEI definido no "Cadastro Individual do Cidadão";
+- no\_polo\_base\_tb\_cidadao: Nome do polo base definido no "Cadastro Individual do Cidadão";
+- no\_aldeia\_tb\_cidadao: Nome da aldeia definida no "Cadastro Individual do Cidadão";
+- nu\_familia\_tb\_cidadao: Número da família definido no "Cadastro Individual do Cidadão";
+- co\_tipo\_endereco\_domicilio: Código do tipo de endereço definido no "Cadastro Domiciliar e Territorial";
+- no\_dsei\_domicilio: Nome do DSEI definido no "Cadastro Domiciliar e Territorial";
+- no\_polo\_base\_domicilio: Nome do polo base definido no "Cadastro Domiciliar e Territorial";
+- no\_aldeia\_domicilio: Nome da aldeia definida no "Cadastro Domiciliar e Territorial".
+
 ### Principais alterações da v.5.5.25 para a v.5.5.26 do e-SUS APS:
 
 :nr Foram adicionados os campos st\_cidadao\_nao\_possui\_cpf e co\_dim\_just\_nao\_possui\_cpf na tabela fato de :link{id=RF-EDW.tb_fat_avaliacao_elegibilidade} (Avaliação da Elegibilidade).
@@ -113,7 +206,7 @@ Este documento relata as principais alterações entre as versões do DW.
 
 ### Principais alterações da v5.2.33 para a v.5.2.34 do e-SUS APS:
 
-:nr Inclusão da seção de :link{id=RF-EDW.visualizacoes}, com a nova :link{id=RF-EDW.acomp_cidadaos_vinculados}.
+:nr Inclusão da seção de "Visualizações", com a nova tabela `tb_acomp_cidadaos_vinculados`. A seção foi posteriormente substituída pelo :link{id=RF-EDW.ods} e a tabela renomeada para :link[tb\_ods\_cidadaos\_vinculados]{id=RF-EDW.tb_ods_cidadaos_vinculados}.
 
 ### Principais alterações da v5.2.16 para a v.5.2.17 do e-SUS APS:
 
@@ -121,7 +214,7 @@ Este documento relata as principais alterações entre as versões do DW.
 
 :nr Para contextualizar as informações da tabela `tb_fat_cuidado_compartilhado`, foram criadas as seguintes tabelas de dimensão: `tb_dim_conduta_cuidado`e `tb_dim_prioridade_cuidado`.
 
-:nr Inclusão do tipo de ficha "ESUS PEC Cuidado compartilhado" na `tb_dim_tipo_ficha`.
+:nr Inclusão do tipo de modelo de informação "ESUS PEC Cuidado compartilhado" na `tb_dim_tipo_ficha`.
 
 ### Principais alterações da v5.2.4 para a v.5.2.5 do e-SUS APS:
 

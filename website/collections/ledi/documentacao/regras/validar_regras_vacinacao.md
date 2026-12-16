@@ -278,6 +278,7 @@ Na tabela abaixo, é possível visualizar os imunobiológicos que podem ser regi
 | 14        | Vacina febre amarela                                                 | 1              | Rotina                                    | 8         | D             |
 | 14        | Vacina febre amarela                                                 | 1              | Rotina                                    | 9         | DU            |
 | 14        | Vacina febre amarela                                                 | 1              | Rotina                                    | 38        | REF           |
+| 14        | Vacina febre amarela                                                 | 1              | Rotina                                    | 10        | REV           |
 | 14        | Vacina febre amarela                                                 | 3              | Bloqueio                                  | 8         | D             |
 | 14        | Vacina febre amarela                                                 | 3              | Bloqueio                                  | 9         | DU            |
 | 14        | Vacina febre amarela                                                 | 3              | Bloqueio                                  | 38        | REF           |
@@ -677,6 +678,7 @@ Na tabela abaixo, é possível visualizar os imunobiológicos que podem ser regi
 | 57        | Vacina dTpa adulto                                                   | 2              | Especial                                  | 1         | D1            |
 | 57        | Vacina dTpa adulto                                                   | 2              | Especial                                  | 2         | D2            |
 | 57        | Vacina dTpa adulto                                                   | 2              | Especial                                  | 3         | D3            |
+| 57        | Vacina dTpa adulto                                                   | 2              | Especial                                  | 7         | R2            |
 | 57        | Vacina dTpa adulto                                                   | 2              | Especial                                  | 8         | D             |
 | 57        | Vacina dTpa adulto                                                   | 3              | Bloqueio                                  | 8         | D             |
 | 57        | Vacina dTpa adulto                                                   | 4              | Intensificação                            | 8         | D             |
@@ -700,6 +702,7 @@ Na tabela abaixo, é possível visualizar os imunobiológicos que podem ser regi
 | 67        | Vacina HPV quadrivalente                                             | 2              | Especial                                  | 1         | D1            |
 | 67        | Vacina HPV quadrivalente                                             | 2              | Especial                                  | 2         | D2            |
 | 67        | Vacina HPV quadrivalente                                             | 2              | Especial                                  | 3         | D3            |
+| 67        | Vacina HPV quadrivalente                                             | 2              | Especial                                  | 9         | DU            |
 | 67        | Vacina HPV quadrivalente                                             | 4              | Intensificação                            | 9         | DU            |
 | 67        | Vacina HPV quadrivalente                                             | 14             | Vacinação escolar                         | 9         | DU            |
 | 69        | Soro antibotulínico AB (bivalente)                                   | 7              | Soroterapia                               | 59        | P/T1          |
@@ -807,8 +810,10 @@ Na tabela abaixo, é possível visualizar os imunobiológicos que podem ser regi
 | 99        | Vacina COVID-19-RNAm, Pfizer (Comirnaty)  pediátrica                 | 6              | Campanha seletiva                         | 10        | REV           |
 | 100       | Vacina varíola símia (atenuada)                                      | 3              | Bloqueio                                  | 1         | D1            |
 | 100       | Vacina varíola símia (atenuada)                                      | 3              | Bloqueio                                  | 2         | D2            |
+| 100       | Vacina varíola símia (atenuada)                                      | 3              | Bloqueio                                  | 10        | REV           |
 | 100       | Vacina varíola símia (atenuada)                                      | 4              | Intensificação                            | 1         | D1            |
 | 100       | Vacina varíola símia (atenuada)                                      | 4              | Intensificação                            | 2         | D2            |
+| 100       | Vacina varíola símia (atenuada)                                      | 4              | Intensificação                            | 10        | REV           |
 | 102       | Vacina COVID-19-RNAm, Pfizer (Comirnaty)  pediátrica menor de 5 anos | 1              | Rotina                                    | 1         | D1            |
 | 102       | Vacina COVID-19-RNAm, Pfizer (Comirnaty)  pediátrica menor de 5 anos | 1              | Rotina                                    | 2         | D2            |
 | 102       | Vacina COVID-19-RNAm, Pfizer (Comirnaty)  pediátrica menor de 5 anos | 1              | Rotina                                    | 3         | D3            |
@@ -834,8 +839,10 @@ Na tabela abaixo, é possível visualizar os imunobiológicos que podem ser regi
 | 104       | Vacina dengue                                                        | 1              | Rotina                                    | 1         | D1            |
 | 104       | Vacina dengue                                                        | 1              | Rotina                                    | 2         | D2            |
 | 104       | Vacina dengue                                                        | 1              | Rotina                                    | 9         | DU            |
+| 104       | Vacina dengue                                                        | 1              | Rotina                                    | 10        | REV           |
 | 104       | Vacina dengue                                                        | 14             | Vacinação escolar                         | 1         | D1            |
 | 104       | Vacina dengue                                                        | 14             | Vacinação escolar                         | 2         | D2            |
+| 104       | Vacina dengue                                                        | 14             | Vacinação escolar                         | 10        | REV           |
 | 107       | Vacina Pneumo 20                                                     | 1              | Rotina                                    | 1         | D1            |
 | 107       | Vacina Pneumo 20                                                     | 1              | Rotina                                    | 2         | D2            |
 | 107       | Vacina Pneumo 20                                                     | 1              | Rotina                                    | 9         | DU            |
@@ -848,6 +855,7 @@ Na tabela abaixo, é possível visualizar os imunobiológicos que podem ser regi
 | 107       | Vacina Pneumo 20                                                     | 2              | Especial                                  | 32        | D1REV         |
 | 107       | Vacina Pneumo 20                                                     | 2              | Especial                                  | 33        | D2REV         |
 | 107       | Vacina Pneumo 20                                                     | 2              | Especial                                  | 34        | D3REV         |
+| 107       | Vacina Pneumo 20                                                     | 2              | Especial                                  | 35        | D4REV         |
 | 107       | Vacina Pneumo 20                                                     | 2              | Especial                                  | 38        | REF           |
 | 107       | Vacina Pneumo 20                                                     | 2              | Intensificação                            | 1         | D1            |
 | 107       | Vacina Pneumo 20                                                     | 2              | Intensificação                            | 2         | D2            |
@@ -878,6 +886,7 @@ Na tabela abaixo, é possível visualizar os imunobiológicos que podem ser regi
 | 112       | Vacina Covid-19-recombinante, Serum/Zalika                           | 6              | Campanha seletiva                         | 8         | D             |
 | 112       | Vacina Covid-19-recombinante, Serum/Zalika                           | 6              | Campanha seletiva                         | 10        | REV           |
 | 113       | Vacina chikungunya (recombinante e atenuada)                         | 5              | Campanha indiscriminada                   | 9         | DU            |
+| 113       | Vacina chikungunya (recombinante e atenuada)                         | 5              | Campanha indiscriminada                   | 10        | REV           |
 | 115       | Nirsevimabe 0,5ml                                                    | 2              | Especial                                  | 59        | P/T1          |
 | 116       | Nirsevimabe 1,0ml                                                    | 2              | Especial                                  | 59        | P/T1          |
 | 116       | Nirsevimabe 1,0ml                                                    | 2              | Especial                                  | 60        | P/T2          |         

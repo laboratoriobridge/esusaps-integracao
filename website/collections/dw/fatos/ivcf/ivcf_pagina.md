@@ -13,13 +13,13 @@ A tabela `tb_fat_ivcf` é populada sempre que registros de IVCF-20 são processa
 
 :nr A `tb_fat_ivcf` é preenchida quando são processados:
 
-- Registros oriundos de importação de sistemas terceiros ou outras instalações do PEC com fichas de atendimento individual, atendimento odontológico individual, atendimento de procedimentos e/ou visita domiciliar e territorial que possuam registro de IVCF-20;
+- Registros oriundos de importação de sistemas terceiros ou outras instalações do PEC com modelos de informação de atendimento individual, atendimento odontológico individual, atendimento de procedimentos e/ou visita domiciliar e territorial que possuam registro de IVCF-20;
 - Registro de um IVCF-20 em um atendimento individual;
 - Registro de um IVCF-20 em um atendimento odontológico individual;
 - Registro de um IVCF-20 em um atendimento de procedimentos;
-- Registro de um IVCF-20 em uma ficha de visita recebida do aplicativo e-SUS Território.
+- Registro de um IVCF-20 em um modelo de informação de visita recebido do aplicativo e-SUS Território.
 
-{/* Adicionar aqui a parte da FVDT / VD do e-SUS Território quando for integrado*/}
+<!-- Adicionar aqui a parte da FVDT / VD do e-SUS Território quando for integrado-->
 
 ## 3. Fatos
 
@@ -35,7 +35,7 @@ A tabela `tb_fat_ivcf` é populada sempre que registros de IVCF-20 são processa
 
 ### 3.2 Métricas dos Fatos
 
-Como as informações presentes nesta ficha são difíceis de serem representadas devido ao seu tamanho, as colunas da tabela receberam nomes genéricos, conforme apresentados na tabela abaixo.
+Como as informações presentes neste modelo de informação são difíceis de serem representadas devido ao seu tamanho, as colunas da tabela receberam nomes genéricos, conforme apresentados na tabela abaixo.
 
 | Coluna DW | Referência LEDI | Referência sistema |
 | --------- | --------------- | ------------------ |
@@ -62,7 +62,7 @@ Referências LEDI: :link[Ficha de Atendimento Odontológico Individual]{id=dicio
 
 | Coluna DW | Dimensão referência |
 | --------- | ------------------- |
-| co\_dim\_tipo\_ficha | Código de identificação do tipo de ficha. Campo `co_seq_dim_tipo_ficha` da `tb_dim_tipo_ficha` |
+| co\_dim\_tipo\_ficha | Código de identificação do tipo de modelo de informação. Campo `co_seq_dim_tipo_ficha` da `tb_dim_tipo_ficha` |
 | co\_dim\_municipio | Código de identificação do município. Campo `co_seq_dim_municipio` da `tb_dim_municipio` |
 | co\_dim\_unidade\_saude | Código de identificação da unidade de saúde do profissional responsável. Campo `co_seq_dim_unidade_saude` da `tb_dim_unidade_saude` |
 | co\_dim\_equipe | Código de identificação da equipe do profissional responsável. Campo `co_seq_dim_equipe` da `tb_dim_equipe` |

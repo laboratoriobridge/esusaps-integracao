@@ -42,6 +42,23 @@ const STATIC_REDIRECTS: Redirect[] = [
   // search.html era a busca própria do tema Jekyll (search.json + jQuery);
   // virou a busca local do @easyops-cn/docusaurus-search-local.
   {from: '/search.html', to: '/search'},
+
+  // Páginas que existem no site no ar mas já não existem no conteúdo atual
+  // do esus-aps-doc, porque foram renomeadas lá. Não dá pra derivar do
+  // conteúdo (o arquivo de origem não existe mais), mas a URL esteve no ar e
+  // tem sucessor documentado no changelog do DW, então o redirecionamento
+  // evita um 404 em link e favorito antigos.
+  //
+  // "até a versão 5.5.25 do e-SUS APS PEC existia uma seção denominada
+  // 'Visualizações', que foi substituída pelo conceito de ODS"
+  // (collections/dw/index.md).
+  {from: '/dw/visualizacoes/index.html', to: '/dw/ods'},
+  // "Renomeação da tabela `tb_acomp_cidadaos_vinculados` para
+  // tb_ods_cidadaos_vinculados" (collections/dw/principais_alteracoes.md).
+  {
+    from: '/dw/visualizacoes/acompanhamento_cidadaos_vinculados.html',
+    to: '/dw/ods/RF-EDW.tb_ods_cidadaos_vinculados',
+  },
 ];
 
 function main(): void {

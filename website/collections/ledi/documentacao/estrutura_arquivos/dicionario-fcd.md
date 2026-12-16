@@ -12,7 +12,7 @@ Lista de código dos animais no domicílio.
 
 | Tipo | Obrigatório | Mínimo | Máximo |
 |---| --- |---  | --- |
-|List\<Long\>|	Condicional| 0|	8|
+|List\<Long\>| Não| 0|	8|
 
 **Regras:**
 
@@ -57,7 +57,6 @@ Lista das famílias que residem no domicílio.
 **Regras:**
 
 - Só pode ser preenchido se o campo [tipoDeImovel](#12-tipodeimovel) = `01` Domicílio;
-- Não pode ser preenchido se o campo [stAtivo](#18-stativo) = `false`;
 - Não podem ser cadastradas famílias com o mesmo [numeroCnsResponsavel](#2-numerocnsresponsavel);
 - Não pode ser preenchido caso o campo [statusTermoRecusa](#8-statustermorecusa) = `true`.
 
@@ -216,7 +215,7 @@ Indica se o cadastro do imóvel está ativo.
 **Regras:** 
 
 - Só pode ser preenchido se o campo [fichaAtualizada](#5-fichaatualizada) = `true`.
-- Só pode ser `true` se não houver famílias no cadastro ou todas as famílias tiverem [stMudanca](#7-stmudanca) = `true`.
+- Só pode ser `false` se não houver famílias no cadastro ou todas as famílias tiverem [stMudanca](#7-stmudanca) = `true`.
 
 ### EnderecoLocalPermanencia
 

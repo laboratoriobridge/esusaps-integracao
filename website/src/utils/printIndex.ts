@@ -9,6 +9,21 @@ function normalizeUrl(url: string): string {
   return url.replace(/\/+$/, '') || '/';
 }
 
+/**
+ * Converte o pathname do browser (que inclui o baseUrl da versão, ex.
+ * `/6.0/Atual/docs/pec/`) para o formato dos `url` do índice de impressão,
+ * que scripts/contentGraph.ts calcula relativo à raiz do site (`/docs/pec`),
+ * sem saber em qual prefixo o build vai ser publicado.
+ *
+ * Sem isso, `findPrintNodeByUrl` só funciona no `npm run start` local
+ * (baseUrl `/`): em produção a página atual nunca era encontrada e a opção
+ * "Imprimir esta página e subpáginas" sumia do menu.
+ */
+export function stripBaseUrl(pathname: string, baseUrl: string): string {
+  if (baseUrl === '/' || !pathname.startsWith(baseUrl)) return pathname;
+  return `/${pathname.slice(baseUrl.length)}`;
+}
+
 export function findPrintNodeByUrl(nodes: PrintNode[], url: string): PrintNode | undefined {
   const target = normalizeUrl(url);
   for (const node of nodes) {
@@ -20,15 +35,15 @@ export function findPrintNodeByUrl(nodes: PrintNode[], url: string): PrintNode |
 }
 
 export interface PrintTarget {
+  // URL pronta pra carregar no browser, já com o baseUrl da versão (ver
+  // `withBaseUrl` nos chamadores) — diferente de `PrintNode.url`, que é
+  // relativa à raiz do site.
   url: string;
   title: string;
 }
 
-export function flattenPrintNode(node: PrintNode): PrintTarget[] {
-  return [
-    {url: node.url, title: node.title},
-    ...node.children.flatMap(flattenPrintNode),
-  ];
+export function flattenPrintNode(node: PrintNode): PrintNode[] {
+  return [node, ...node.children.flatMap(flattenPrintNode)];
 }
 
 export function buildNodeIndex(nodes: PrintNode[]): Map<string, PrintNode> {

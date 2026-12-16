@@ -16,7 +16,7 @@ A tabela `tb_fat_atendimento_odonto` é populada sempre que os dados de um :link
 
 :nr A `tb_fat_atendimento_odonto` é preenchida quando são processado(a)s:
 
-- Fichas de atendimento odontológico recebidas através da importação de sistemas terceiros ou outras instalações do PEC;
+- Modelos de informação de atendimento odontológico recebidos através da importação de sistemas terceiros ou outras instalações do PEC;
 - Registro de um atendimento odontológico;
 - Registro de uma escuta inicial com profissional de nível superior de odontologia;
 - Registro de um atendimento odontológico no CDS.
@@ -32,9 +32,10 @@ A tabela `tb_fat_atendimento_odonto` é populada sempre que os dados de um :link
 | nu\_prontuario          | :link[numProntuario]{id=dicionario-fao anchor=3-numprontuario} | Número do prontuário criptografado |
 | nu\_uuid\_ficha         | :link[uuidFicha]{id=dicionario-fao anchor=1-uuidficha} | Identificador universalmente único do registro |
 | nu\_uuid\_dado\_transp  | :link[uuidDadoSerializado]{id=camada-transporte anchor=1-uuiddadoserializado} | Identificador universalmente único da camada de transporte de dados. Caso o registro seja gerado dentro do PEC terá o mesmo valor do campo nu\_uuid\_ficha |
-| nu\_atendimento         | -               | Uma ficha pode conter mais de um atendimento esse campo é utilizado para ordenar os atendimentos dentro um mesmo envio |
+| nu\_atendimento         | -               | Um modelo de informação pode conter mais de um atendimento esse campo é utilizado para ordenar os atendimentos dentro um mesmo envio |
 | nu\_cpf\_cidadao        | :link[cpfCidadao]{id=dicionario-fao anchor=19-cpfcidadao} | CPF do cidadão |
 | nu\_cns                 | :link[cnsCidadao]{id=dicionario-fao anchor=2-cnscidadao} | CNS do cidadão |
+| st\_nao\_possui\_cpf    | :link[stCidadaoNaoPossuiCpf]{id=dicionario-fao anchor=29-stcidadaonaopossuicpf} | Indica se o cidadão não possui CPF |
 
 ### 3.2 Métricas dos Fatos
 
@@ -79,7 +80,6 @@ A tabela `tb_fat_atendimento_odonto` é populada sempre que os dados de um :link
 | dt\_inicial\_atendimento           | :link[dataHoraInicialAtendimento]{id=dicionario-fao anchor=17-datahorainicialatendimento} | Data e hora do início do atendimento no formato "YYYY-MM-DD HH:MM:SS.MMM"|
 | dt\_final\_atendimento             | :link[dataHoraFinalAtendimento]{id=dicionario-fao anchor=18-datahorafinalatendimento} | Data e hora do fim do atendimento no formato "YYYY-MM-DD HH:MM:SS.MMM" |
 | st\_conduta\_agendamento\_emulti   | :link[tiposEncamOdonto]{id=dicionario-fao anchor=8-tiposencamodonto} | Indica a conduta "Agendamento para eMulti" |
-| st\_nao\_possui\_cpf               | :link[stNaoPossuiCpf]{id=dicionario-fao anchor=29-stnaopossuicpf} | Indica se o cidadão não possui CPF |
 
 ## 4. Dimensões da tabela
 

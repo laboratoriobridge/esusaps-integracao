@@ -3,6 +3,7 @@ import {useLocation} from '@docusaurus/router';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import {usePluginData} from '@docusaurus/useGlobalData';
+import {useBaseUrlUtils} from '@docusaurus/useBaseUrl';
 import {type PrintNode, buildNodeIndex, collectSubtreeIds} from '@site/src/utils/printIndex';
 import {printPages} from '@site/src/utils/printPages';
 import PrintTree from '@site/src/components/PrintTree';
@@ -12,6 +13,7 @@ import styles from './styles.module.css';
 export default function PrintSelectorPage(): ReactNode {
   const printIndex = usePluginData('print-index-plugin') as PrintNode[];
   const {search} = useLocation();
+  const {withBaseUrl} = useBaseUrlUtils();
   const nodeIndex = useMemo(() => buildNodeIndex(printIndex), [printIndex]);
 
   // Chegando pelo link "Selecionar páginas para impressão" do PrintMenu
@@ -39,7 +41,9 @@ export default function PrintSelectorPage(): ReactNode {
     const targets = [...selected]
       .map((id) => nodeIndex.get(id))
       .filter((node): node is PrintNode => Boolean(node))
-      .map((node) => ({url: node.url, title: node.title}));
+      // `node.url` é relativa à raiz do site; o iframe de impressão precisa
+      // da URL real, com o baseUrl da versão publicada (ver printPages.ts).
+      .map((node) => ({url: withBaseUrl(node.url), title: node.title}));
     if (targets.length === 0) return;
     setPrinting(true);
     try {

@@ -55,6 +55,7 @@ website/
     contentGraph.ts              # árvore de navegação a partir do front matter
     anchorSlug.ts                # âncoras "à moda kramdown" -> github-slugger
     generate-jekyll-redirects.ts # mapa de URLs antigas (.html) -> novas
+    checkExternalLinks.mjs       # links externos do build (npm run check:links)
   src/
     remark/     # regras de conversão em tempo de build (ver abaixo)
     theme/      # breadcrumb + botão de impressão, paginação em pt-BR
@@ -85,6 +86,7 @@ sincronização não desfaz o ajuste. As regras se dividem em dois lugares:
 | `numberedItems` | `:nr` (numeração automática de itens) |
 | `pageVariables` | `:page{field=…}` (`{{ page.x }}` do Jekyll) |
 | `demoteNumberedHeadings` | `# 1. Objetivo` era numeração de seção, não título de página — rebaixa um nível para ganhar `id` próprio |
+| `noLiteralAutolinks` | desfaz o "autolink literal" do GFM: URL solta no texto volta a ser texto, como no kramdown |
 
 Uma sutileza que vale conhecer antes de mexer em nível de heading: o menu da
 direita é extraído por um plugin interno do `@docusaurus/mdx-loader` que roda
@@ -103,9 +105,16 @@ daqui.
 - `DOCS_STRICT_LINKS` vem **ligado** por padrão: as quatro collections são
   fechadas em si mesmas (nenhum `:link`/`:url` aponta pra fora), então um id
   não resolvido é erro de verdade e derruba o build.
-- Existe o selo de versão na navbar, herdado do cabeçalho Jekyll.
+- A navbar tem o **selo** de versão herdado do cabeçalho Jekyll, e não o
+  **seletor** de versões do esus-aps-doc (`src/components/VersionDropdown`).
+  O seletor de lá depende de infra de deploy que aqui ainda não existe: um
+  `versions.json` servido na raiz do domínio, uma landing e uma página de
+  histórico, publicados fora do build. Decidir isso faz parte do item 2 de
+  "em aberto" — o modelo de `v<versão>` deste repositório é o mesmo problema.
 - Não existe `scripts/migrate-jekyll/`: a conversão de Liquid → MDX já foi
   feita no esus-aps-doc; aqui só se sincroniza o resultado.
+- O logo da navbar/favicon continua sendo o que está no ar
+  (`img/logo-esus.png` da raiz). O esus-aps-doc já trocou pelo logo novo.
 
 ## Comandos
 
@@ -118,6 +127,7 @@ npm run build      # gera website/build
 npm run publish    # build + publica na raiz do repositório
 npm run generate:redirects   # regenera src/data/jekyllRedirects.json
 npm run typecheck
+npm run check:links          # links externos do build (4xx reprova; ver scripts/)
 ```
 
 Com Docker: `cd website && docker compose up`.
@@ -131,10 +141,19 @@ versão que se quer publicar (a tag/branch da release), não do HEAD: é o
 passo 2.1 do tutorial, "após a versão estar disponível no site da aps,
 atualizar a branch base ou dar fetch da tag".
 
-Durante a migração as collections vieram do HEAD da `docusaurus-migration`,
-que é onde o conteúdo convertido existe — daí `SITE_VERSION` estar à frente
-do que está no ar. No corte, sincronize do ponto certo e ajuste
-`SITE_VERSION` para a versão que vai ser publicada.
+A migração do esus-aps-doc já foi mergeada lá: o conteúdo convertido vive na
+**`producao`** (a branch default), não mais numa branch de migração. Até o
+corte as collections vêm do HEAD dela — daí `SITE_VERSION` estar à frente do
+que está no ar. No corte, sincronize do ponto certo e ajuste `SITE_VERSION`
+para a versão que vai ser publicada.
+
+Uma página que o esus-aps-doc **remove** some daqui na sincronização, mas a
+URL dela continua no ar até o corte. O gerador de redirecionamentos só enxerga
+arquivo que existe, então esse caso não é automático: quando o changelog
+documenta o sucessor (renomeação, seção substituída), entra à mão em
+`STATIC_REDIRECTS`; quando a página foi removida sem substituta, a URL passa a
+dar 404 — é o mesmo que o Jekyll faria ao publicar a versão que a removeu.
+Quem detecta os dois casos é a conferência de cobertura (ver "Estado atual").
 
 Atenção: o que se sincroniza é `website/collections/` (o Markdown já
 convertido), não `docs/_*` (o fonte Jekyll). Se uma correção foi feita no
@@ -146,6 +165,7 @@ npx tsx scripts/migrate-jekyll/index.ts --collection dw --only=principais_altera
 ```
 
 ```bash
+# a partir do ponto desejado do esus-aps-doc (producao, ou a tag da release)
 SRC=../esus-aps-doc/website/collections
 rm -rf website/collections/{integracao,ledi,dw,sistemas_externos}
 cp -r $SRC/{integracao,ledi,dw,sistemas_externos} website/collections/
@@ -156,16 +176,24 @@ find website/collections \( -name '*-piloto.*' -o -name 'dicionario-epa.*' \) -d
 
 ## Estado atual
 
-Já validado:
+Conteúdo e infraestrutura sincronizados do esus-aps-doc em `producao`
+(**LEDI 8.7.5**). Já validado:
 
-- `npm run build` e `npm run typecheck` passam; o build reporta um único
-  `onBrokenLinks` (o PDF do CADSUS, item 6 abaixo);
-- menu da direita das páginas de "principais alterações": 30 versões (LEDI)
-  e 21 versões (DW), uma entrada por versão e nada além disso;
-- 360 rotas geradas, cobrindo as 193 páginas hoje publicadas fora das
+- `npm run build` e `npm run typecheck` passam, sem nenhum aviso — link
+  interno quebrado e link markdown para arquivo inexistente agora derrubam o
+  build (`onBrokenLinks: 'throw'`), como no esus-aps-doc;
+- `npm run check:links`: 16 links externos, 0 quebrados (1 aviso de cadeia de
+  certificado em `rts.saude.gov.br`, que por desenho não reprova);
+- menu da direita das páginas de "principais alterações": 35 versões (LEDI) e
+  26 versões (DW), uma entrada por versão e nada além disso;
+- 383 rotas geradas, cobrindo as 193 páginas hoje publicadas fora das
   pastas `v<versão>` (mesma árvore de navegação, mesmos títulos);
-- 167 redirecionamentos de URL antiga (`.html`) para a nova, com origem e
-  destino conferidos contra o build — nenhuma URL hoje no ar fica órfã;
+- 178 redirecionamentos de URL antiga (`.html`) para a nova, com origem e
+  destino conferidos contra o build. Sobram 2 URLs no ar sem destino, as das
+  tabelas que o esus-aps-doc removeu sem substituta (item 6 abaixo);
+- semântica de índice de diretório conferida com um servidor estático: as
+  URLs antigas `.html` e as rotas novas com ponto no nome
+  (`RF-EDW.tb_…`) resolvem;
 - `CNAME` e `.nojekyll` saem no build (`website/static/`).
 
 Em aberto antes do corte:
@@ -184,17 +212,15 @@ Em aberto antes do corte:
 4. **Congelar a versão atual** em `v850/` antes do corte, seguindo o passo 1
    do tutorial — o processo de versionamento não muda com o Docusaurus.
 5. **Sincronizar a partir da versão liberada.** O conteúdo em
-   `collections/` está no **LEDI 8.7.0**, vindo do HEAD da
-   `docusaurus-migration`; o site no ar publica a **8.5.0**. Estar à frente
-   é o esperado (ver a seção de sincronização acima) — no corte, trazer o
-   conteúdo do ponto correspondente à versão liberada e acertar
-   `SITE_VERSION`.
-6. **Link do PDF de Especificação CADSUS.** Em
-   `ledi/documentacao/referencias/dicionario`, o link para
-   `Especificacao_CADSUS.pdf` está como HTML cru
-   (`<a href="Especificacao_CADSUS.pdf">`) no conteúdo do esus-aps-doc. HTML
-   cru não passa pelo webpack, então o arquivo não é empacotado e o link
-   aponta pra um caminho que não existe no build — é o único
-   `onBrokenLinks` que o build reporta. Voltar para link markdown
-   (`[![](img/pdf.jpg)](Especificacao_CADSUS.pdf "…")`, como estava antes)
-   resolve; é conteúdo, então a correção é no esus-aps-doc.
+   `collections/` está no **LEDI 8.7.5**, vindo do HEAD da `producao`; o site
+   no ar publica a **8.5.0**. Estar à frente é o esperado (ver a seção de
+   sincronização acima) — no corte, trazer o conteúdo do ponto correspondente
+   à versão liberada e acertar `SITE_VERSION`.
+6. **Duas URLs no ar sem destino.** O esus-aps-doc removeu
+   `tb_fat_consolidado_cidadao_fai` e `tb_fat_cnslddo_ciddo_fai_cid`
+   ("Remoção das tabelas utilizadas pelos antigos relatórios operacionais",
+   no changelog do DW) sem indicar substituta, então
+   `/dw/fatos/atendimento_individual/tb_fat_consolidado_cidadao_fai.html` e
+   `…/tb_fat_cnslddo_ciddo_fai_cid.html` passam a dar 404. Decidir entre
+   deixar 404 (o que o Jekyll faria) ou mandar para
+   `/dw/principais_alteracoes_dw`, onde a remoção está documentada.

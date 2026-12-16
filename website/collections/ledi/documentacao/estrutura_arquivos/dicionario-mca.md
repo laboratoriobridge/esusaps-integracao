@@ -156,7 +156,7 @@ CPF do cidadão.
 - Não pode ser preenchido se o campo [cnsCidadao](#2-cnscidadao) for preenchido.
 - Este campo é de preenchimento obrigatório apenas se o campo [cnsCidadao](#2-cnscidadao) não estiver preenchido.
 
-#### \#13 stNaoPossuiCpf
+#### \#13 stCidadaoNaoPossuiCpf
 
 Marcador que indica que o CPF do cidadão não existe ou não está disponível no momento do cadastro.
 
@@ -175,8 +175,8 @@ Justificativa para o cidadão não possuir ou não informar CPF.
 **Regras:** 
 
 - É permitido o envio apenas de justificativas que constam na listagem de referência;
-- Não pode ser preenchido se o campo [stNaoPossuiCpf](#13-stnaopossuicpf) = `false`;
-- É obrigatório se o campo [stNaoPossuiCpf](#13-stnaopossuicpf) = `true`.
+- Não pode ser preenchido se o campo [stCidadaoNaoPossuiCpf](#13-stcidadaonaopossuicpf) = `false`;
+- É obrigatório se o campo [stCidadaoNaoPossuiCpf](#13-stcidadaonaopossuicpf) = `true`.
 
 **Referências:** :link[justificativaNaoPossuiCpf]{id=dicionario anchor=justificativanaopossuicpf}.
 

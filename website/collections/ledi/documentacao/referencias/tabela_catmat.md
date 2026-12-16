@@ -361,6 +361,13 @@ parent: referencias
 | BR0270793 | Atenolol + Clortalidona | 25 + 12,5 mg | Comprimido | Comprimido |
 | BR0270792 | Atenolol + Clortalidona | 50 + 12,5 mg | Comprimido | Comprimido |
 | BR0270779 | Atenolol + Nifedipino | 50 + 20 mg | Comprimido | Comprimido |
+| BR0627540 | Atomoxetina | 100 mg | Cápsula | Cápsula |
+| BR0621014 | Atomoxetina | 10 mg | Cápsula | Cápsula |
+| BR0627539 | Atomoxetina | 18 mg | Cápsula | Cápsula |
+| BR0619660 | Atomoxetina | 25 mg | Cápsula | Cápsula |
+| BR0621040 | Atomoxetina | 40 mg | Cápsula | Cápsula |
+| BR0619726 | Atomoxetina | 60 mg | Cápsula | Cápsula |
+| BR0624530 | Atomoxetina | 80 mg | Cápsula | Cápsula |
 | BR0268080 | Atorvastatina Cálcica | 10 mg | Comprimido | Comprimido |
 | BR0268081 | Atorvastatina Cálcica | 20 mg | Comprimido | Comprimido |
 | BR0268082 | Atorvastatina Cálcica | 40 mg | Comprimido | Comprimido |
@@ -926,6 +933,11 @@ parent: referencias
 | BR0394910-1 | Cloreto de Sódio | 4,5 mg/g | Gel | Frasco 30 g |
 | BR0318943 | Cloreto de Sódio + Cloreto de Benzalcônio + Nafazolina | 9 + 0,1 + 0,5 mg/ml | Solução nasal | Frasco 30 ml |
 | BR0269881-2 | Clorexidina, Digliconato | 0,2 % | Solução tópica | Frasco 100 ml |
+| BR0297800 | Clorexidina, Digliconato | 0,5 % | Solução tópica | Frasco |
+| BR0296990 | Clorexidina, Digliconato | 1 % | Solução tópica | Frasco |
+| BR0330829 | Clorexidina, Digliconato | 1 % | Solução tópica spray | Frasco |
+| BR0269880 | Clorexidina, Digliconato | 2 % | Solução tópica | Frasco |
+| BR0376407 | Clorexidina, Digliconato | 4 % | Solução tópica | Frasco |
 | BR0270986 | Clorfenamina + Paracetamol + Fenilefrina | 4 + 400 + 4 mg | Comprimido | Comprimido |
 | BR0272780 | Cloroquina, Difosfato | 150 mg | Comprimido | Comprimido |
 | BR0272417 | Cloroquina, Difosfato | 250 mg | Comprimido | Comprimido |
@@ -1034,6 +1046,7 @@ parent: referencias
 | BR0332764 | Darunavir | 300 mg | Comprimido | Comprimido |
 | BR0393780 | Darunavir | 600 mg | Comp | Comprimido |
 | BR0393779 | Darunavir | 75 mg | Comprimido | Comprimido |
+| BR0467031 | Darunavir | 800 mg | Comprimido | Comprimido |
 | BR0412031 | Dasatinibe | 100 mg | Comprimido | Comprimido |
 | BR0359135 | Dasatinibe | 20 mg | Comprimido | Comprimido |
 | BR0359136 | Dasatinibe | 50 mg | Comprimido | Comprimido |
@@ -1092,6 +1105,8 @@ parent: referencias
 | BR0267645 | Dexclorfeniramina, Maleato | 2 mg | Comprimido | Comprimido |
 | BR0352129 | Dexclorfeniramina, Maleato | 6 mg | Drágea | Drágea |
 | BR0272896 | Dexclorfeniramina, Maleato + Betametasona, Valerato | 0,4 + 0,05 mg/ml | Xarope | Frasco 120 ml |
+| BR0461415 | Dexlansoprazol | 30 mg | Cápsula dura de liberação prolongada | Comprimido ou cápsula de liberação prolongada |
+| BR0450073 | Dexlansoprazol | 60 mg | Cápsula dura de liberação prolongada | Comprimido ou cápsula de liberação prolongada |
 | BR0352204 | Dexmedetomidina, Cloridrato | 100 mcg/ml | Solução injetável | Frasco-ampola 2 ml |
 | BR0392423 | Dexpantenol | 50 mg/g | Pomada | Bisnaga 10 g |
 | BR0299236-1 | Dexpantenol | 50 mg/g | Pomada | Bisnaga 20 g |
@@ -1224,6 +1239,8 @@ parent: referencias
 | BR0272602-3 | Dropropizina | 3 mg/ml | Xarope | Frasco 120 ml |
 | BR0402195 | Drospirenona + Etinilestradiol | 3 + 0,03 mg | Comprimido | Comprimido |
 | BR0407076 | Drospirenona + Etinilestradiol | 3 mg + 0,02 mg | Comprimido | Cartela |
+| BR0442521 | Dulaglutida | 1,5 mg/ml | Solução injetável | Seringa preenchida |
+| BR0437839 | Dulaglutida | 3 mg/ml | Solução injetável | Seringa preenchida |
 | BR0302442 | Duloxetina, Cloridrato | 30 mg | Comprimido | Cápsula |
 | BR0302443 | Duloxetina, Cloridrato | 60 mg | Cápsula | Cápsula |
 | BR0372204 | Dutasterida | 0,5 mg | Comprimido | Comprimido |
@@ -1337,6 +1354,8 @@ parent: referencias
 | BR0272790 | Etionamida | 250 mg | Comprimido | Comprimido |
 | BR0351480 | Etodolaco | 300 mg | Comprimido | Comprimido |
 | BR0351479 | Etodolaco | 400 mg | Comprimido | Comprimido |
+| BR0351478 | Etodolaco | 500 mg | Comprimido | Comprimido |
+| BR0483772 | Etodolaco | 600 mg | Comprimido | Comprimido |
 | BR0268181 | Etofibrato | 500 mg | Cápsula | Cápsula |
 | BR0270116 | Etomidato | 2 mg/ml | Solução injetável | Ampola 10 ml |
 | BR0393920 | Etonogestrel | 68 mcg | Adesivo transdérmico | Unidade |
@@ -1492,6 +1511,7 @@ parent: referencias
 | BR0267083 | Fluvastatina Sódica | 20 mg | Cápsula | Cápsula |
 | BR0267084 | Fluvastatina Sódica | 40 mg | Cápsula | Cápsula |
 | BR0341851 | Fluvoxamina, Maleato | 100 mg | Comprimido | Comprimido |
+| BR0341850 | Fluvoxamina, Maleato | 50 mg | Comprimido | Comprimido |
 | BR0284842 | Folitropina, Alfa Recombinante | 1050 ui | Pó + diluente | Seringa preenchida 2 ml |
 | BR0284840 | Folitropina, Alfa Recombinante | 150 ui | Pó liof inj (fr-amp ou ser preenc) | Frasco-ampola |
 | BR0397542 | Folitropina, Alfa Recombinante | (22 mcg) 300 ui | Solução injetável com sistema de aplicação | Unidade 0,5 ml |
@@ -1921,6 +1941,7 @@ parent: referencias
 | BR0332986 | Levofloxacino | 25 mg/ml | Solução injetável | Frasco 20 ml |
 | BR0305270 | Levofloxacino | 500 mg | Comprimido | Comprimido |
 | BR0332985 | Levofloxacino | 5 mg/ml | Solução injetável | Frasco 100 ml |
+| BR0437283 | Levofloxacino | 750 mg | Comprimido | Comprimido |
 | BR0268130-1 | Levomepromazina, Cloridrato | 40 mg/ml | Solução oral | Frasco 20 ml |
 | BR0268132 | Levomepromazina, Cloridrato | 5 mg/ml | Solução injetável | Ampola 5 ml |
 | BR0268129 | Levomepromazina, Maleato | 100 mg | Comprimido | Comprimido |
@@ -1937,6 +1958,7 @@ parent: referencias
 | BR0268609 | Levosimendana | 2,5 mg/ml | Solução injetável | Frasco-ampola 5 ml |
 | BR0268125 | Levotiroxina Sódica | 100 mcg | Comprimido | Comprimido |
 | BR0296650 | Levotiroxina Sódica | 112 mcg | Comprimido | Comprimido |
+| BR0465154 | Levotiroxina Sódica | 12,5 mcg | Comprimido | Comprimido |
 | BR0268860 | Levotiroxina Sódica | 125 mcg | Comprimido | Comprimido |
 | BR0431312 | Levotiroxina Sódica | 137 mcg | Comprimido | Comprimido |
 | BR0268126 | Levotiroxina Sódica | 150 mcg | Comprimido | Comprimido |
@@ -1946,6 +1968,7 @@ parent: referencias
 | BR0437374 | Levotiroxina Sódica | 37,5 mg | Comp | Comprimido |
 | BR0393161 | Levotiroxina Sódica | 38 mcg | Comprimido | Comprimido |
 | BR0268123 | Levotiroxina Sódica | 50 mcg | Comprimido | Comprimido |
+| BR0438280 | Levotiroxina Sódica | 62,5 mcg | Comprimido | Comprimido |
 | BR0268859 | Levotiroxina Sódica | 75 mcg | Comprimido | Comprimido |
 | BR0296649 | Levotiroxina Sódica | 88 mcg | Comprimido | Comprimido |
 | BR0269845-1 | Lidocaína, Cloridrato | 100 mg/ml | Solução tópica | Frasco 50 ml |
@@ -1992,6 +2015,9 @@ parent: referencias
 | BR0426207 | Lisinopril + Hidroclorotiazida | 10 mg + 12,5 mg | Comprimido | Comprimido |
 | BR0431099 | Lisinopril + Hidroclorotiazida | 15 mg + 12,5 mg + 7,5 mg | Cápsula | Cápsula |
 | BR0271170 | Lisinopril + Hidroclorotiazida | 20 mg + 12,5 mg | Comprimido | Comprimido |
+| BR0435062 | Lixisenatida | 10 mcg/dose | Solução injetável com caneta aplicadora | Tubete |
+| BR0435063 | Lixisenatida | 10 mcg/dose + 20 mcg/dose | Solução injetável com caneta aplicadora | Tubete |
+| BR0435158 | Lixisenatida | 20 mcg/dose | Solução injetável com caneta aplicadora | Tubete |
 | BR0273264 | Loperamida, Cloridrato | 2 mg | Comprimido | Comprimido |
 | BR0380545 | Lopinavir + Ritonavir | 100 + 25 mg | Comprimido | Cápsula |
 | BR0350588 | Lopinavir + Ritonavir | 133,3 + 33 mg | Cápsula | Cápsula |
@@ -2342,6 +2368,7 @@ parent: referencias
 | BR0266788-2 | Nistatina | 25.000 ui/g | Creme vaginal | Bisnaga 60 g |
 | BR0279297-1 | Nistatina + Óxido de Zinco | 100.000 + 200 ui + mg/g | Creme | Bisnaga 40 g |
 | BR0279297-2 | Nistatina + Óxido de Zinco | 100.000 + 200 ui + mg/g | Creme | Bisnaga 60 g |
+| BR0368640 | Nitazoxanida | 20 mg/ml | Pó para suspensão oral | Frasco |
 | BR0368612 | Nitazoxanida | 500 mg | Comprimido | Comprimido |
 | BR0349666 | Nitrato de Prata |  | Bastão | Bastão 5 g |
 | BR0291951 | Nitrato de Prata | 10 mg/ml | Solução oftálmica | Frasco 3 ml |
@@ -2706,7 +2733,11 @@ parent: referencias
 | BR0275118 | Prednisolona | 5 mg | Comprimido | Comprimido |
 | BR0267743 | Prednisona | 20 mg | Comprimido | Comprimido |
 | BR0267741 | Prednisona | 5 mg | Comprimido | Comprimido |
+| BR0388714 | Pregabalina | 100 mg | Cápsula | Cápsula |
 | BR0392111 | Pregabalina | 150 mg | Cápsula | Cápsula |
+| BR0388711 | Pregabalina | 25 mg | Cápsula | Cápsula |
+| BR0485309 | Pregabalina | 35 mg | Cápsula | Cápsula |
+| BR0388713 | Pregabalina | 50 mg | Cápsula | Cápsula |
 | BR0388712 | Pregabalina | 75 mg | Cápsula | Cápsula |
 | BR0269833 | Prilocaína + Felipressina | 3 % + 0,03 ui/ml | Solução injetável | Frasco 1,8 ml |
 | BR0272828 | Primaquina Difosfato | 15 mg | Comprimido | Comprimido |
@@ -2755,6 +2786,7 @@ parent: referencias
 | BR0272834 | Raloxifeno, Cloridrato | 60 mg | Comprimido | Comprimido |
 | BR0428050 | Raltegravir | 100 mg | Comprimido | Comprimido |
 | BR0353332 | Raltegravir | 400 mg | Comprimido | Comprimido |
+| BR0483783 | Ramelteona | 8 mg | Comprimido | Comprimido |
 | BR0276259 | Ramipril | 10 mg | Comprimido | Comprimido |
 | BR0276260 | Ramipril | 2,5 mg | Comprimido | Comprimido |
 | BR0276258 | Ramipril | 5 mg | Comprimido | Comprimido |
@@ -2806,7 +2838,8 @@ parent: referencias
 | BR0272837 | Rifampicina | 300 mg | Cápsula | Cápsula |
 | BR0461235 | Rifampicina + Isoniazida + Pirazinamida|75 mg + 50 mg + 150 mg|Comprimido orodispersível|Comprimido|
 | BR0364037 | Rifampicina 150 mg + Isoniazida 75 mg + Pirazinamida 400 mg + Etambutol 275 mg | 150 mg + 75 mg + 400 mg + 275 mg | Comprimido | Comprimido |
-| BR0470184 | Rifapentina|150 mg|Comprimido|Comprimido|
+| BR0470184 | Rifapentina | 150 mg | Comprimido | Comprimido |
+| BR0606841 | Rifapentina + Isoniazida | 300 mg + 300 mg | Comprimido | Comprimido |
 | BR0437357 | Rigotina | 13,5 mg | Adesivo transdérmico | Envelope |
 | BR0275944 | Rilmenidina | 1 mg | Comprimido | Comprimido |
 | BR0272838 | Riluzol | 50 mg | Comprimido | Comprimido |
@@ -2898,6 +2931,13 @@ parent: referencias
 | BR0268301-2 | Secnidazol | 30 mg/ml | Suspensão oral | Frasco 30 ml |
 | BR0268300 | Secnidazol | 500 mg | Comprimido | Comprimido |
 | BR0268072 | Selegilina, Cloridrato | 5 mg | Comprimido | Comprimido |
+| BR0611245 | Semaglutida | 0,68 mg/ml | Solução injetável com sistema de aplicação | Tubete |
+| BR0462141 | Semaglutida | 1,34 mg/ml | Solução injetável com sistema de aplicação | Tubete |
+| BR0478271 | Semaglutida | 14 mg | Comprimido | Comprimido |
+| BR0611246 | Semaglutida | 2,27 mg/ml | Solução injetável com sistema de aplicação | Tubete |
+| BR0611249 | Semaglutida | 3,2 mg/ml | Solução injetável com sistema de aplicação | Tubete |
+| BR0478272 | Semaglutida | 3 mg | Comprimido | Comprimido |
+| BR0478273 | Semaglutida | 7 mg | Comprimido | Comprimido |
 | BR0432573 | Senna Alexandrina Mill. | 50 mg | Cápsula | Cápsula |
 | BR0282889 | Senna Alexandrina Mill. + Cassia Fistula + Tamarindus Indica L. + Glycyrrhiza Glabra L. + Coriandrum Sativum |  | Cápsula | Cápsula |
 | BR0282889-1 | Senna Alexandrina Mill. + Cassia Fistula + Tamarindus Indica L. + Glycyrrhiza Glabra L. + Coriandrum Sativum |  | Geléia | Pote 260 g |
@@ -3073,6 +3113,8 @@ parent: referencias
 | BR0267415 | Teofilina | 100 mg | Comprimido | Comprimido |
 | BR0267416 | Teofilina | 200 mg | Cápsula | Cápsula |
 | BR0285953 | Teofilina | 300 mg | Cápsula | Cápsula |
+| BR0273604 | Terbinafina, Cloridrato | 10 mg/g | Creme | Bisnaga |
+| BR0273602 | Terbinafina, Cloridrato | 10 mg/ml | Solução tópica | Bisnaga |
 | BR0273599 | Terbinafina, Cloridrato | 250 mg | Comprimido | Comprimido |
 | BR0269817 | Terbutalina | 0,3 mg/ml | Xarope | Frasco 100 ml |
 | BR0269818 | Terbutalina | 0,5 mg/ml | Solução injetável | Ampola 1 ml |
@@ -3133,6 +3175,14 @@ parent: referencias
 | BR0383660 | Tiotrópio, Brometo | 2,5 mcg | Solução para inalação | Frasco 60 doses |
 | BR0390333 | Tipranavir | 100 mg/ml | Solução oral | Frasco 95 ml |
 | BR0313000 | Tipranavir | 250 mg | Cápsula | Cápsula |
+| BR0636904 | Tirzepatida | 10 mg/ml | Solução injetável | Frasco-ampola |
+| BR0632290 | Tirzepatida | 10 mg/ml | Solução injetável | Seringa preenchida |
+| BR0636905 | Tirzepatida | 15 mg/ml | Solução injetável | Frasco-ampola |
+| BR0636906 | Tirzepatida | 20 mg/ml | Solução injetável | Frasco-ampola |
+| BR0636907 | Tirzepatida | 25 mg/ml | Solução injetável | Frasco-ampola |
+| BR0636908 | Tirzepatida | 30 mg/ml | Solução injetável | Frasco-ampola |
+| BR0636903 | Tirzepatida | 5 mg/ml | Solução injetável | Frasco-ampola |
+| BR0632289 | Tirzepatida | 5 mg/ml | Solução injetável | Seringa preenchida |
 | BR0276961 | Tizanidina, Cloridrato | 2 mg | Comprimido | Comprimido |
 | BR0426892 | Tizanidina, Cloridrato | 4 mg | Comprimido | Comprimido |
 | BR0271581 | Tobramicina | 0,3 % | Solução oftálmica | Frasco 5 ml |
@@ -3304,6 +3354,10 @@ parent: referencias
 | BR0267424 | Verapamil, Cloridrato | 2,5 mg/ml | Solução injetável | Ampola 2 ml |
 | BR0267425 | Verapamil, Cloridrato | 80 mg | Comprimido | Comprimido |
 | BR0272853 | Vigabatrina | 500 mg | Comprimido | Comprimido |
+| BR0485183 | Vilazodona, Cloridrato | 10 mg | Comprimido | Comprimido |
+| BR0485186 | Vilazodona, Cloridrato | 10 mg + 20 mg | Comprimidos A + B | Comprimido |
+| BR0485184 | Vilazodona, Cloridrato | 20 mg | Comprimido | Comprimido |
+| BR0485185 | Vilazodona, Cloridrato | 40 mg | Comprimido | Comprimido |
 | BR0362802 | Vildagliptina | 50 mg | Comprimido | Comprimido |
 | BR0395437 | Vildagliptina + Metformina, Cloridrato | 50 + 1000 mg | Comprimido | Comprimido |
 | BR0357064 | Vildagliptina + Metformina, Cloridrato | 50 + 500 mg | Comprimido | Comprimido |

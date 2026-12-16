@@ -7,13 +7,55 @@ parent: layout_ab
 
 Este documento relata as principais alterações entre as últimas versões do LEDI APS:
 
+### Versão 8.7.5
+
+#### 1. Inclusão de fabricantes de imunobiológicos
+
+Inclusão dos fabricantes "SANOFI WINTHROP INDUSTRIE", "JIANGSU DESANO PHARMACEUTICAL CO. LTD.", "FARMARIN INDUSTRIA E COMERCIO LTDA." e "SAMTEC BIOTECNOLOGIA LTDA" na tabela de fabricantes.
+
+#### 2. Inclusão de medicamentos
+
+Inclusão de novos medicamentos na tabela de medicamentos CATMAT.
+
+### Versão 8.7.4
+
+#### 1. Inclusão de novos procedimentos SIGTAP
+
+Atualização da tabela de procedimentos SIGTAP, trazendo inclusões de procedimentos clínicos e administrativos: 03.01.04.024-9 - AVALIAÇÃO DE LESÕES E CONDIÇÕES DA PELE E ANEXOS POR DERMATOSCOPIA, 08.04.01.007-2 - TELEDIAGNÓSTICO SÍNCRONO PARA DERMATOSCOPIA, 08.04.02.006-0 - SOLICITAÇÃO DE TELEDIAGNÓSTICO ASSÍNCRONO EM DERMATOLOGIA, 03.01.04.025-7- MEDIÇÃO DA FORÇA MUSCULAR, 02.11.02.010-9 - COLETA DE ELETROCARDIOGRAMANA APS, 08.04.02.007-8 - SOLICITAÇÃO DE TELEDIAGNÓSTICO ASSÍNCRONO PARA ECG, 02.05.01.006-7 - USO DE DOPPLER PARA AVALIAÇÃO CLÍNICA NA ATENÇÃO PRIMÁRIA À SAÚDE.
+
+### Versão 8.7.3
+
+#### 1. Atualizações em regras vacinais
+
+Foram atualizadas as regras para aplicação do imunobiológico "Vacina HPV quadrivalente (cód. 67)", com a inclusão da dose única (DU) na estratégia Especial.
+
+#### 2. Atualização da tabela SIGTAP para competência de 09/2026
+
+Atualização da tabela de procedimentos SIGTAP para a competência de 09/2026, trazendo inclusões de procedimentos.
+
+### Versão 8.7.2
+
+#### 1. Novas regras vacinais
+
+Foram incluídas novas regras para aplicação dos imunobiológicos "Vacina dTpa adulto (cód. 57)", com a inclusão da dose de reforço R2 na estratégia Especial, e "Vacina Pneumo 20 (cód. 107)", com a inclusão da dose de revacinação D4REV na estratégia Especial.
+
+### Versão 8.7.1
+
+#### 1. Novas regras vacinais
+
+Inclusão da dose "Revacinação (REV)" para os imunobiológicos "Vacina febre amarela (cód. 14)", "Vacina varíola símia (atenuada) (cód. 100)", "Vacina dengue (atenuada) (cód. 104)" e "Vacina chikungunya (recombinante e atenuada) (cód. 113)".
+
+#### 2. Atualização da tabela SIGTAP para competência de 07/2026
+
+Atualização da tabela de procedimentos SIGTAP para a competência de 07/2026, trazendo inclusões de procedimentos.
+
 ### Versão 8.7.0
 
 #### 1. Inclusão de novo item "PNCT manutenção" em AC
 
 Foi incluído o item **"PNCT manutenção"** no campo **Práticas em saúde** da Atividade coletiva, também disponível nos relatórios de produção e em seus filtros personalizados.
 
-#### 2. Despriorização do CPF na Ficha de Avaliação de Elegibilidade
+#### 2. Priorização do CPF na Ficha de Avaliação de Elegibilidade
 
 Adição dos campos **"Cidadão não possui CPF"** e **"Justificativa"** na Ficha de Avaliação de Elegibilidade. O CPF permanece como identificador prioritário do cidadão. A exceção se aplica quando o cidadão não possui CPF, situação em que é obrigatório o preenchimento do campo de justificativa para validar o cadastro sem esse dado.
 
@@ -35,6 +77,10 @@ Foi incluído o item **Fornecimento de kit bucal** no campo **Práticas em saúd
 
 Adição dos campos "Justificativa" e "Cidadão não possui CPF" na relação de participantes da Ficha de Atividade Coletiva. O CPF permanece como chave principal e única para identificação do participante, sendo utilizado como critério primário em todos os casos. A exceção só se aplica quando o participante não possui CPF, situação em que é sugerido o preenchimento do campo de justificativa para validar o cadastro sem esse dado.
 
+#### 5. Substituição do conceito de "Ficha"
+
+Foi substituído o termo "ficha" por "modelo de informação" ou "registro" (a depender do contexto) em todas as páginas da documentação. Nomes de atributos ou valores do sistema em si não foram alterados.
+
 ### Versão 8.5.0
 
 #### 1. Suporte ao CNPJ alfanumérico
@@ -44,10 +90,6 @@ Foi realizada a adequação do LEDI para suportar o novo CNPJ alfanumérico, con
 #### 2. Priorização do CPF como chave principal na Ficha de Atendimento Domiciliar e Ficha de Visita Domiciliar e Territorial
 
 Adição dos campos "Justificativa" e "Cidadão não possui CPF" nas fichas mencionadas. O CPF permanece como chave principal e única para identificação do cidadão, sendo utilizado como critério primário em todos os casos. A exceção só se aplica quando o cidadão não possui CPF, situação em que é obrigatório o preenchimento do campo de justificativa para validar o cadastro sem esse dado.
-
-#### 3. Substituição do conceito de "Ficha"
-
-Foi substituído o termo "ficha" por "modelo de informação" ou "registro" (a depender do contexto) em todas as páginas da documentação. Nomes de atributos ou valores do sistema em si não foram alterados.
 
 ### Versão 8.4.2
 
@@ -73,7 +115,7 @@ Atualização das regras para o registro da aplicação do imunobiológico "Vaci
 
 #### 1. Priorização do CPF como identificador principal da pessoa
 
-Foram incluídos os campos `stNaoPossuiCpf` e `justificativaNaoPossuiCpf` nos modelos de dados do Cadastro Individual, Atendimento Individual, Atendimento Odontológico Individual, Procedimentos, Síndrome neurológica por Zika / Microcefalia, Marcadores de Consumo Alimentar e Vacinação para tornar o CPF o identificador principal da pessoa nos registros sendo que, caso não seja informado um CPF, uma justificativa deverá ser registrada.
+Foram incluídos os campos `justificativaNaoPossuiCpf` e, para indicar a ausência do CPF, o campo `stNaoPossuiCpf` nos modelos de dados do Cadastro Individual e Vacinação, e o campo `stCidadaoNaoPossuiCpf` nos modelos de dados do Atendimento Individual, Atendimento Odontológico Individual, Procedimentos, Síndrome neurológica por Zika / Microcefalia e Marcadores de Consumo Alimentar, para tornar o CPF o identificador principal da pessoa nos registros sendo que, caso não seja informado um CPF, uma justificativa deverá ser registrada.
 
 #### 2. Atualização do modelo de dados do Cadastro individual
 
@@ -352,7 +394,7 @@ Foi incluído o procedimento **ABPG042 - Orientação Individual em Saúde** nos
 
 Foi incluída a possibilidade de informar o registro de IVCF-20 em registros de atendimentos individuais, atendimentos odontológicos individuais e atendimentos de procedimento.
 
-{/* Esta alteração foi inserida no transport 6.3.1, mas como ela foi enviada em uma versão de produção de forma flagueada apenas para os pilotos, a documentação não foi integrada para que não fosse disponibilizada em produção não intencionalmente. */}
+<!-- Esta alteração foi inserida no transport 6.3.1, mas como ela foi enviada em uma versão de produção de forma flagueada apenas para os pilotos, a documentação não foi integrada para que não fosse disponibilizada em produção não intencionalmente. -->
 
 #### 2. Inclusão de procedimentos do subgrupo 04 - Telessaúde
 

@@ -277,9 +277,9 @@ CNS do cidadão que participou da atividade.
 **Regras:**
 
 - CNS validado de acordo com o algoritmo;
-- É de preenchimento obrigatório se :link[atividadeTipo]{id=dicionario-fac anchor=7-atividadetipo} for `5` ou `6` e [stNaoPossuiCpf](#10-stnaopossuicpf) = `true`;
+- É de preenchimento obrigatório se :link[atividadeTipo]{id=dicionario-fac anchor=7-atividadetipo} for `5` ou `6` e [stCidadaoNaoPossuiCpf](#10-stcidadaonaopossuicpf) = `true`;
 - Não pode ser preenchido se o campo [cpfParticipante](#9-cpfparticipante) for preenchido;
-- Só pode ser preenchido se o campo [stNaoPossuiCpf](#10-stnaopossuicpf) = `true`.
+- Só pode ser preenchido se o campo [stCidadaoNaoPossuiCpf](#10-stcidadaonaopossuicpf) = `true`.
 
 **Referência:** O algoritmo de validação está presente em :link{id=algoritmo_CNS}.
 
@@ -365,11 +365,11 @@ CPF do participante.
 **Regras:** 
 
 - Somente CPF válido será aceito;
-- É de preenchimento obrigatório se :link[atividadeTipo]{id=dicionario-fac anchor=7-atividadetipo} for `5` ou `6` e [stNaoPossuiCpf](#10-stnaopossuicpf) = `false`;
+- É de preenchimento obrigatório se :link[atividadeTipo]{id=dicionario-fac anchor=7-atividadetipo} for `5` ou `6` e [stCidadaoNaoPossuiCpf](#10-stcidadaonaopossuicpf) = `false`;
 - Não pode ser preenchido se o campo [cnsParticipante](#1-cnsparticipante) for preenchido;
-- Não pode ser preenchido se o campo [stNaoPossuiCpf](#10-stnaopossuicpf) = `true`.
+- Não pode ser preenchido se o campo [stCidadaoNaoPossuiCpf](#10-stcidadaonaopossuicpf) = `true`.
 
-#### \#10 stNaoPossuiCpf
+#### \#10 stCidadaoNaoPossuiCpf
 
 Marcador que indica que o CPF do participante não existe ou não está disponível no momento do cadastro.
 
@@ -388,8 +388,8 @@ Justificativa para o participante não possuir ou não informar CPF.
 **Regras:**
 
 - É permitido o envio apenas de justificativas que constam na listagem de referência;
-- Não pode ser preenchido se o campo [stNaoPossuiCpf](#10-stnaopossuicpf) = `false`;
-- É obrigatório se o campo [stNaoPossuiCpf](#10-stnaopossuicpf) = `true`.
+- Não pode ser preenchido se o campo [stCidadaoNaoPossuiCpf](#10-stcidadaonaopossuicpf) = `false`;
+- É obrigatório se o campo [stCidadaoNaoPossuiCpf](#10-stcidadaonaopossuicpf) = `true`.
 
 **Referências:** :link[justificativaNaoPossuiCpf]{id=dicionario anchor=justificativanaopossuicpf}.
 
@@ -481,4 +481,5 @@ Código CBO do profissional.
 | 01.01.05.002-0 | TERAPIA COMUNITÁRIA |
 | 03.07.01.007-4 | TRATAMENTO RESTAURADOR ATRAUMÁTICO (TRA/ART)	|
 | 01.01.05.004-6 | YOGA |
-_* Procedimentos pertencentes a competência **06/2026** do SIGTAP._
+| 03.11.01.007-5 | GRUPO DE APOIO AO LUTO |
+_* Procedimentos pertencentes a competência **07/2026** do SIGTAP._

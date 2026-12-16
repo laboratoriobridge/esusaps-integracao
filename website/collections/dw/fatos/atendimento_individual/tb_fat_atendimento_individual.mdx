@@ -15,7 +15,7 @@ A tabela `tb_fat_atendimento_individual` é populada sempre que os dados de um :
 
 :nr A `tb_fat_atendimento_individual` é preenchida quando são processado(a)s:
 
-- Fichas de atendimento individual recebidas através da importação de sistemas terceiros ou outras instalações do PEC;
+- Modelos de informação de atendimento individual recebidos através da importação de sistemas terceiros ou outras instalações do PEC;
 - Registro de um atendimento individual;
 - Registro de um atendimento de puericultura;
 - Registro de um atendimento de pré-natal;
@@ -33,9 +33,10 @@ A tabela `tb_fat_atendimento_individual` é populada sempre que os dados de um :
 | nu\_prontuario | :link[numeroProntuario]{id=dicionario-fai anchor=1-numeroprontuario} | Número do prontuário criptografado |
 | nu\_uuid\_ficha | :link[uuidFicha]{id=dicionario-fai anchor=3-uuidficha}  | Identificador universalmente único do registro |
 | nu\_uuid\_dado\_transp | :link[uuidDadoSerializado]{id=camada-transporte anchor=1-uuiddadoserializado} | Identificador universalmente único da camada de transporte de dados. Caso o registro seja gerado dentro do PEC terá o mesmo valor do campo nu\_uuid\_ficha | 
-| nu\_atendimento | - | Uma ficha pode conter mais de um atendimento esse campo é utilizado para ordenar os atendimentos dentro um mesmo envio |
+| nu\_atendimento | - | Um modelo de informação pode conter mais de um atendimento esse campo é utilizado para ordenar os atendimentos dentro um mesmo envio |
 | nu\_cpf\_cidadao | :link[cpfCidadao]{id=dicionario-fai anchor=24-cpfcidadao} | CPF do cidadão |
 | nu\_cns | :link[cnsCidadao]{id=dicionario-fai anchor=2-cnscidadao} | CNS do cidadão |
+| st\_nao\_possui\_cpf | :link[stCidadaoNaoPossuiCpf]{id=dicionario-fai anchor=33-stcidadaonaopossuicpf} | Indica se o cidadão não possui CPF |
 
 ### 3.2 Métricas dos Fatos
 
@@ -84,7 +85,6 @@ A tabela `tb_fat_atendimento_individual` é populada sempre que os dados de um :
 | st\_nasf\_avaliacao\_diagnostico  | - | Campo legado que indica se a Avaliação/Diagnóstico foi realizada por uma equipe Nasf durante o atendimento, substituído pelo st\_emulti\_aval\_diagnostico a partir da versão 5.5.0 do LEDI |
 | st\_nasf\_proce\_clin\_terapeutico | - | Campo legado que indica se Procedimentos Clínicos/Terapêuticos foram realizados por uma equipe Nasf durante o atendimento, substituído pelo st\_emulti\_proce\_clin\_terap a partir da versão 5.5.0 do LEDI  |
 | st\_nasf\_prescricao\_terapeutica | - | Campo legado que indica se a Prescrição Terapêutica foi realizada por uma equipe Nasf durante o atendimento, substituído pelo st\_emulti\_presc\_terapeutica a partir da versão 5.5.0 do LEDI |
-| st\_nao\_possui\_cpf | :link[stNaoPossuiCpf]{id=dicionario-fai anchor=33-stnaopossuicpf} | Indica se o cidadão não possui CPF |
 | ds\_filtro\_ciap\_motivo\_consulta | - | Agrupa as CIAPs registradas como motivo de consulta no atendimento |
 | ds\_filtro\_ciap\_plano | - | Agrupa as CIAPs registradas no plano do atendimento |
 | co\_mchat\_risco | - | Classificação de risco do M-CHAT (Checklist para Autismo em Crianças) |

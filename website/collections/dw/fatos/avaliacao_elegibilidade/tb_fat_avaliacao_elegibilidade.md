@@ -13,7 +13,7 @@ A tabela `tb_fat_avaliacao_elegibilidade` é populada sempre que os dados de uma
 
 :nr A `tb_fat_avaliacao_elegibilidade` é preenchida quando são processado(a)s:
 
-- Fichas de avaliação de elegibilidade recebidas através da importação de sistemas terceiros ou outras instalações do PEC e-SUS-APS;
+- Modelos de informação de avaliação de elegibilidade recebidos através da importação de sistemas terceiros ou outras instalações do PEC e-SUS-APS;
 - Registro de uma avaliação de elegibilidade para atenção domiciliar no CDS ou no aplicativo e-SUS Atenção Domiciliar.
 
 ## 3. Fatos
@@ -31,6 +31,7 @@ A tabela `tb_fat_avaliacao_elegibilidade` é populada sempre que os dados de uma
 | nu\_cpf\_cuidador | - | CPF do cuidador |
 | co\_fat\_cidadao\_pec | - | Campo `co_seq_fat_cidadao_pec` da `tb_fat_cidadao_pec` |
 | co\_fat\_cidadao\_pec\_cuidador | - | Campo `co_seq_fat_cidadao_pec` da `tb_fat_cidadao_pec` referente ao cuidador |
+| st\_cidadao\_nao\_possui\_cpf | :link[stCidadaoNaoPossuiCpf]{id=dicionario-fae anchor=38-stcidadaonaopossuicpf} | Indica se o cidadão não possui CPF |
 
 ### 3.2 Métricas dos fatos
 
@@ -85,7 +86,6 @@ A tabela `tb_fat_avaliacao_elegibilidade` é populada sempre que os dados de uma
 | no\_referencia\_residencia | :link[pontoReferencia]{id=dicionario-fae anchor=12-pontoreferencia} | Ponto de referência do endereço de residência |
 | nu\_telefone\_residencia | :link[telefoneResidencia]{id=dicionario-fae anchor=9-telefoneresidencia} | Telefone de residência do cidadão |
 | nu\_telefone\_contato | :link[telefoneContato]{id=dicionario-fae anchor=8-telefonecontato} | Telefone de contato do cidadão |
-| st\_cidadao\_nao\_possui\_cpf | :link[stCidadaoNaoPossuiCpf]{id=dicionario-fae anchor=38-stcidadaonaopossuicpf} | Indica se o cidadão não possui CPF |
 
 Os seguintes campos da tabela armazenam valores criptografados:
 
@@ -112,7 +112,7 @@ Os seguintes campos da tabela armazenam valores criptografados:
 | Coluna DW | Dimensão referência |
 | --------- | ------------------- |
 | co\_dim\_municipio | Código de identificação do município. Campo `co_seq_dim_municipio` da `tb_dim_municipio` |
-| co\_dim\_tipo\_ficha | Código de identificação do tipo de ficha. Campo `co_seq_dim_tipo_ficha` da `tb_dim_tipo_ficha` |
+| co\_dim\_tipo\_ficha | Código de identificação do tipo de modelo de informação. Campo `co_seq_dim_tipo_ficha` da `tb_dim_tipo_ficha` |
 | co\_dim\_profissional\_1 | Código de identificação do profissional responsável. Campo `co_seq_dim_profissional` da `tb_dim_profissional` |
 | co\_dim\_profissional\_2 | Código de identificação do profissional auxiliar. Campo `co_seq_dim_profissional` da `tb_dim_profissional` |
 | co\_dim\_cbo\_1 | Código de identificação do CBO profissional responsável. Campo `co_seq_dim_cbo` da `tb_dim_cbo` |

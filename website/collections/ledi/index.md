@@ -15,8 +15,12 @@ Este documento descreve os atributos utilizados no **LEDI APS**:
 
 | Versão PEC e-SUS APS | Versão do LEDI APS compatível                                       | Datas de liberação   |
 |----------------------|---------------------------------------------------------------------|----------------------|
-| 5.5.26 ou superior   | :link[LEDI APS 8.7.0]{id=layout_ab}                               | 13/08/2026           |
-| 5.5.25 ou superior   | [LEDI APS 8.6.0](https://integracao.esusaps.bridge.ufsc.tech/v860/) | 30/07/2026           |
+| 5.6.2 ou superior    | :link[LEDI APS 8.7.5]{id=layout_ab}                               | 05/11/2026           |
+| 5.5.35 ou superior   | [LEDI APS 8.7.4](https://integracao.esusaps.bridge.ufsc.tech/v874/) | 22/10/2026           |
+| 5.5.34 ou superior   | [LEDI APS 8.7.3](https://integracao.esusaps.bridge.ufsc.tech/v873/) | 08/10/2026           |
+| 5.5.32 ou superior   | [LEDI APS 8.7.2](https://integracao.esusaps.bridge.ufsc.tech/v872/) | 24/09/2026           |
+| 5.5.30 ou superior   | [LEDI APS 8.7.1](https://integracao.esusaps.bridge.ufsc.tech/v871/) | 10/09/2026           |
+| 5.5.26 ou superior   | [LEDI APS 8.7.0](https://integracao.esusaps.bridge.ufsc.tech/v870/) | 13/08/2026           |
 | 5.5.23 ou superior   | [LEDI APS 8.5.0](https://integracao.esusaps.bridge.ufsc.tech/v850/) | 16/07/2026           |
 | 5.5.21 ou superior   | [LEDI APS 8.4.2](https://integracao.esusaps.bridge.ufsc.tech/v842/) | 02/07/2026           |
 | 5.4.38 ou superior   | [LEDI APS 7.4.2](https://integracao.esusaps.bridge.ufsc.tech/v742/) | 14/05/2026           |

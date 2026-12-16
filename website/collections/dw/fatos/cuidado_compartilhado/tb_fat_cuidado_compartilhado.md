@@ -13,7 +13,7 @@ A tabela `tb_fat_cuidado_compartilhado` é populada sempre que os dados de um :l
 
 :nr A `tb_fat_cuidado_compartilhado` é preenchida quando são processado(a)s:
 
-- Fichas de cuidado compartilhado recebidas através da importação de sistemas terceiros ou outras instalações do PEC e-SUS-APS;
+- Modelos de informação de cuidado compartilhado recebidos através da importação de sistemas terceiros ou outras instalações do PEC e-SUS-APS;
 - Registro de um cuidado compartilhado em um atendimento individual;
 - Registro de um cuidado compartilhado em um atendimento odontológico individual;
 - Registro de uma evolução na discussão de caso de um cuidado compartilhado.
@@ -28,9 +28,9 @@ A tabela `tb_fat_cuidado_compartilhado` é populada sempre que os dados de um :l
 | nu\_uuid\_evolucao | :link[uuidEvolucao]{id=dicionario-fcc anchor=1-uuidevolucao} | Identificador universalmente único do registro de evolução |
 | co\_sequencial\_evolucao | :link[coSequencialEvolucao]{id=dicionario-fcc anchor=5-cosequencialevolucao} | Código sequencial que ordena as evoluções de um Cuidado Compartilhado | 
 | nu\_uuid\_cuidado\_compartilhado | :link[uuidCuidadoCompartilhado]{id=dicionario-fcc anchor=12-uuidcuidadocompartilhado}  | Identificador universalmente único do registro de Cuidado Compartilhado |
-| nu\_uuid\_ficha\_origem | :link[uuidFichaOrigem]{id=dicionario-fcc anchor=18-uuidfichaorigem} | Identificador universalmente único do registro da ficha que originou o Cuidado Compartilhado | 
+| nu\_uuid\_ficha\_origem | :link[uuidFichaOrigem]{id=dicionario-fcc anchor=18-uuidfichaorigem} | Identificador universalmente único do registro do modelo de informação que originou o Cuidado Compartilhado | 
 | nu\_uuid\_dado\_transp | - | Identificador universalmente único da camada de transporte de dados. Caso o registro seja gerado dentro do PEC terá o mesmo valor do campo nu\_uuid\_ficha |
-| tp\_dado\_transp\_ficha\_origem | :link[tpDadoTranspFichaOrigem]{id=dicionario-fcc anchor=19-tpdadotranspfichaorigem} | Tipo da ficha que originou o Cuidado Compartilhado |
+| tp\_dado\_transp\_ficha\_origem | :link[tpDadoTranspFichaOrigem]{id=dicionario-fcc anchor=19-tpdadotranspfichaorigem} | Tipo do modelo de informação que originou o Cuidado Compartilhado |
 | nu\_cns\_cidadao | :link[cnsCidadao]{id=dicionario-fcc anchor=8-cnscidadao} | CNS do cidadão |
 | nu\_cpf\_cidadao | :link[cpfCidadao]{id=dicionario-fcc anchor=9-cpfcidadao} | CPF do cidadão |
 | co\_fat\_cidadao\_pec | - | Campo `co_seq_fat_cidadao_pec` da `tb_fat_cidadao_pec` |

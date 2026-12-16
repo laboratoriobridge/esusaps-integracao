@@ -119,7 +119,7 @@ Data de realização do "Exame de fundo de olho (02.11.06.010-0 - Fundoscopia)".
 
 **Referências:**
 
-**1.** O código deste exame é compatível com a competência 06/2026 da tabela do SIGTAP, disponível em: [Tabela unificada SIGTAP](http://sigtap.datasus.gov.br/tabela-unificada/app/sec/procedimento/publicados/consultar).
+**1.** O código deste exame é compatível com a competência 09/2026 da tabela do SIGTAP, disponível em: [Tabela unificada SIGTAP](http://sigtap.datasus.gov.br/tabela-unificada/app/sec/procedimento/publicados/consultar).
 
 **2.** A data deve ser apresentada seguindo o padrão [Epoch](https://pt.wikipedia.org/wiki/Era_Unix), convertido em milissegundos . Para realizar a conversão, pode ser utilizado o conversor [Epoch Converter](https://www.epochconverter.com/).
 
@@ -151,7 +151,7 @@ Data de realização do "Teste da orelhinha - PEATE (02.11.07.027-0 - Potencial 
 
 **Referências:**
 
-**1.** O código deste exame é compatível com a competência 06/2026 da tabela do SIGTAP, disponível em: [Tabela unificada SIGTAP](http://sigtap.datasus.gov.br/tabela-unificada/app/sec/procedimento/publicados/consultar).
+**1.** O código deste exame é compatível com a competência 09/2026 da tabela do SIGTAP, disponível em: [Tabela unificada SIGTAP](http://sigtap.datasus.gov.br/tabela-unificada/app/sec/procedimento/publicados/consultar).
 
 **2.** A data deve ser apresentada seguindo o padrão [Epoch](https://pt.wikipedia.org/wiki/Era_Unix), convertido em milissegundos . Para realizar a conversão, pode ser utilizado o conversor [Epoch Converter](https://www.epochconverter.com/).
 
@@ -183,7 +183,7 @@ Data de realização do exame de imagem "US transfontanela (02.05.02.017-8 - Ult
 
 **Referências:**
 
-**1.** O código deste exame é compatível com a competência 06/2026 da tabela do SIGTAP, disponível em: [Tabela unificada SIGTAP](http://sigtap.datasus.gov.br/tabela-unificada/app/sec/procedimento/publicados/consultar).
+**1.** O código deste exame é compatível com a competência 09/2026 da tabela do SIGTAP, disponível em: [Tabela unificada SIGTAP](http://sigtap.datasus.gov.br/tabela-unificada/app/sec/procedimento/publicados/consultar).
 
 **2.** A data deve ser apresentada seguindo o padrão [Epoch](https://pt.wikipedia.org/wiki/Era_Unix), convertido em milissegundos . Para realizar a conversão, pode ser utilizado o conversor [Epoch Converter](https://www.epochconverter.com/).
 
@@ -215,7 +215,7 @@ Data de realização do exame de imagem "Tomografia computadorizada (02.06.01.00
 
 **Referências:**
 
-**1.** O código deste exame é compatível com a competência 06/2026 da tabela do SIGTAP, disponível em: [Tabela unificada SIGTAP](http://sigtap.datasus.gov.br/tabela-unificada/app/sec/procedimento/publicados/consultar).
+**1.** O código deste exame é compatível com a competência 09/2026 da tabela do SIGTAP, disponível em: [Tabela unificada SIGTAP](http://sigtap.datasus.gov.br/tabela-unificada/app/sec/procedimento/publicados/consultar).
 
 **2.** A data deve ser apresentada seguindo o padrão [Epoch](https://pt.wikipedia.org/wiki/Era_Unix), convertido em milissegundos . Para realizar a conversão, pode ser utilizado o conversor [Epoch Converter](https://www.epochconverter.com/).
 
@@ -247,7 +247,7 @@ Data de realização do exame de imagem "Ressonância magnética (02.07.01.006-4
 
 **Referências:**
 
-**1.** O código deste exame é compatível com a competência 06/2026 da tabela do SIGTAP, disponível em: [Tabela unificada SIGTAP](http://sigtap.datasus.gov.br/tabela-unificada/app/sec/procedimento/publicados/consultar).
+**1.** O código deste exame é compatível com a competência 09/2026 da tabela do SIGTAP, disponível em: [Tabela unificada SIGTAP](http://sigtap.datasus.gov.br/tabela-unificada/app/sec/procedimento/publicados/consultar).
 
 **2.** A data deve ser apresentada seguindo o padrão [Epoch](https://pt.wikipedia.org/wiki/Era_Unix), convertido em milissegundos . Para realizar a conversão, pode ser utilizado o conversor [Epoch Converter](https://www.epochconverter.com/).
 
@@ -291,7 +291,7 @@ CPF do responsável do cidadão.
 - Somente CPF válido será aceito;
 - Não pode ser preenchido se o campo [cnsResponsavelFamiliar](#6-cnsresponsavelfamiliar) for preenchido.
 
-#### \#21 stNaoPossuiCpf
+#### \#21 stCidadaoNaoPossuiCpf
 
 Marcador que indica que o CPF do cidadão não existe ou não está disponível no momento do cadastro.
 
@@ -310,7 +310,7 @@ Justificativa para o cidadão não possuir ou não informar CPF.
 **Regras:** 
 
 - É permitido o envio apenas de justificativas que constam na listagem de referência;
-- Não pode ser preenchido se o campo [stNaoPossuiCpf](#21-stnaopossuicpf) = `false`;
-- É obrigatório se o campo [stNaoPossuiCpf](#21-stnaopossuicpf) = `true`.
+- Não pode ser preenchido se o campo [stCidadaoNaoPossuiCpf](#21-stcidadaonaopossuicpf) = `false`;
+- É obrigatório se o campo [stCidadaoNaoPossuiCpf](#21-stcidadaonaopossuicpf) = `true`.
 
 **Referências:** :link[justificativaNaoPossuiCpf]{id=dicionario anchor=justificativanaopossuicpf}.

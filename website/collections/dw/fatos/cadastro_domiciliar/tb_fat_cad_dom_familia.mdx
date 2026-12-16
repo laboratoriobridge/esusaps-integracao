@@ -15,7 +15,7 @@ A tabela `tb_fat_cad_dom_familia` é populada para cada família registrada em u
 
 :nr A `tb_fat_cad_dom_familia` é preenchida quando são processados:
 
-- Fichas de cadastro domiciliar com famílias recebidas através da importação de sistemas terceiros, de outras instalações do PEC e-SUS-APS ou do aplicativo e-SUS Território;
+- Modelos de informação de cadastro domiciliar com famílias recebidos através da importação de sistemas terceiros, de outras instalações do PEC e-SUS-APS ou do aplicativo e-SUS Território;
 - Registro de um cadastro domiciliar com famílias no CDS, Acompanhamento do Território ou Reterritorialização.
 
 ## 3. Fatos
@@ -26,13 +26,13 @@ A tabela `tb_fat_cad_dom_familia` é populada para cada família registrada em u
 | ---------- | --------------- | ------------------ |
 | co\_seq\_fat\_cad\_dom\_familia | - | Código de identificação sequencial criado automaticamente pelo sistema |
 | nu\_uuid\_ficha | :link[uuid]{id=dicionario-fcd anchor=10-uuid} | Identificador universalmente único do registro |
-| nu\_uuid\_ficha\_origem | :link[uuidFichaOriginadora]{id=dicionario-fcd anchor=11-uuidfichaoriginadora} | UUID da ficha de origem do domicílio |
+| nu\_uuid\_ficha\_origem | :link[uuidFichaOriginadora]{id=dicionario-fcd anchor=11-uuidfichaoriginadora} | UUID do modelo de informação de origem do domicílio |
 | nu\_uuid\_dado\_transp | :link[uuidDadoSerializado]{id=camada-transporte anchor=1-uuiddadoserializado} | Identificador universalmente único da camada de transporte de dados |
 | co\_fat\_cad\_domiciliar | - | Campo `co_seq_fat_cad_domiciliar` da `tb_fat_cad_domiciliar` ao qual esta família pertence |
 | co\_fat\_cidadao\_pec | - | Campo `co_seq_fat_cidadao_pec` da `tb_fat_cidadao_pec` referente ao responsável familiar |
 | nu\_cns\_responsavel | :link[numeroCnsResponsavel]{id=dicionario-fcd anchor=2-numerocnsresponsavel} | CNS do responsável familiar |
 | st\_recusa\_cadastro | :link[statusTermoRecusa]{id=dicionario-fcd anchor=8-statustermorecusa} | Indica se houve recusa ao cadastramento |
-| st\_normaliza\_ficha\_cadastros | - | Flag de controle de normalização da ficha de cadastros |
+| st\_normaliza\_ficha\_cadastros | - | Flag de controle de normalização do modelo de informação de cadastros |
 | nu\_cpf\_responsavel | :link[cpfResponsavel]{id=dicionario-fcd anchor=8-cpfresponsavel} | CPF do responsável familiar |
 | nu\_prontuario | :link[numeroProntuario]{id=dicionario-fcd anchor=4-numeroprontuario} | Número do prontuário do responsável familiar |
 

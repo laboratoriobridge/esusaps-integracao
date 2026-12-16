@@ -15,7 +15,7 @@ A tabela `tb_fat_vacinacao` é populada sempre que os dados de um registro de :l
 
 :nr A `tb_fat_vacinacao` é preenchida quando são processado(a)s:
 
-- Fichas de vacinação recebidas através da importação de sistemas terceiros, outras instalações do PEC e-SUS-APS ou do aplicativo e-SUS Vacinação;
+- Modelos de informação de vacinação recebidos através da importação de sistemas terceiros, outras instalações do PEC e-SUS-APS ou do aplicativo e-SUS Vacinação;
 - Registro de um atendimento de vacinação no CDS;
 - Registro de um atendimento de vacinação no módulo de vacinação do PEC e-SUS-APS.
 
@@ -32,7 +32,7 @@ A tabela `tb_fat_vacinacao` é populada sempre que os dados de um registro de :l
 | nu\_cns | :link[cnsCidadao]{id=dicionario-fv anchor=3-cnscidadao} | CNS do cidadão |
 | nu\_cpf\_cidadao | :link[cpfCidadao]{id=dicionario-fv anchor=12-cpfcidadao} | CPF do cidadão |
 | nu\_prontuario | :link[numProntuario]{id=dicionario-fv anchor=2-numprontuario} | Número do prontuário do cidadão criptografado |
-| nu\_atendimento | - | Número sequencial do atendimento na ficha. Uma ficha pode conter mais de um atendimento, esse campo é utilizado para ordenar os atendimentos dentro um mesmo envio |
+| nu\_atendimento | - | Número sequencial do atendimento no modelo de informação. Um modelo de informação pode conter mais de um atendimento, esse campo é utilizado para ordenar os atendimentos dentro um mesmo envio |
 | dt\_inicial\_atendimento | :link[dataHoraInicialAtendimento]{id=dicionario-fv anchor=10-datahorainicialatendimento} | Data e hora de início do atendimento no formato YYYY-MM-DD HH:MM:SS.MMM |
 | dt\_final\_atendimento | :link[dataHoraFinalAtendimento]{id=dicionario-fv anchor=11-datahorafinalatendimento} | Data e hora de término do atendimento no formato YYYY-MM-DD HH:MM:SS.MMM |
 

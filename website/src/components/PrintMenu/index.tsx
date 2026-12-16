@@ -3,7 +3,14 @@ import clsx from 'clsx';
 import {useLocation} from '@docusaurus/router';
 import Link from '@docusaurus/Link';
 import {usePluginData} from '@docusaurus/useGlobalData';
-import {findPrintNodeByUrl, flattenPrintNode, type PrintNode} from '@site/src/utils/printIndex';
+import {useBaseUrlUtils} from '@docusaurus/useBaseUrl';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import {
+  findPrintNodeByUrl,
+  flattenPrintNode,
+  stripBaseUrl,
+  type PrintNode,
+} from '@site/src/utils/printIndex';
 import {printCurrentPage, printPages} from '@site/src/utils/printPages';
 
 import styles from './styles.module.css';
@@ -11,10 +18,14 @@ import styles from './styles.module.css';
 export default function PrintMenu(): ReactNode {
   const {pathname} = useLocation();
   const printIndex = usePluginData('print-index-plugin') as PrintNode[];
+  const {siteConfig} = useDocusaurusContext();
+  const {withBaseUrl} = useBaseUrlUtils();
   const [open, setOpen] = useState(false);
   const [printing, setPrinting] = useState(false);
 
-  const currentNode = findPrintNodeByUrl(printIndex, pathname);
+  // As URLs do índice são relativas à raiz do site; o pathname traz o
+  // baseUrl da versão publicada (`/6.0/Atual/...`). Ver stripBaseUrl.
+  const currentNode = findPrintNodeByUrl(printIndex, stripBaseUrl(pathname, siteConfig.baseUrl));
   const subpageCount = currentNode ? currentNode.children.length : 0;
 
   async function handlePrintWithChildren() {
@@ -22,7 +33,12 @@ export default function PrintMenu(): ReactNode {
     setOpen(false);
     setPrinting(true);
     try {
-      await printPages(flattenPrintNode(currentNode));
+      await printPages(
+        flattenPrintNode(currentNode).map((node) => ({
+          url: withBaseUrl(node.url),
+          title: node.title,
+        })),
+      );
     } finally {
       setPrinting(false);
     }

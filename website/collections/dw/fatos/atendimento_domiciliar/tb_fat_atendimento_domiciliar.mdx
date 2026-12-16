@@ -15,7 +15,7 @@ A tabela `tb_fat_atendimento_domiciliar` é populada sempre que os dados de um :
 
 :nr A `tb_fat_atendimento_domiciliar` é preenchida quando são processado(a)s:
 
-- Fichas de atendimento domiciliar recebidas através da importação de sistemas terceiros ou outras instalações do PEC;
+- Modelos de informação de atendimento domiciliar recebidos através da importação de sistemas terceiros ou outras instalações do PEC;
 - Registros de atendimento domiciliar realizados no CDS ou no aplicativo e-SUS Atenção Domiciliar.
 
 ## 3. Fatos
@@ -30,7 +30,8 @@ A tabela `tb_fat_atendimento_domiciliar` é populada sempre que os dados de um :
 | co\_fat\_cidadao\_pec | - | Campo `co_seq_fat_cidadao_pec` da `tb_fat_cidadao_pec` |
 | nu\_cns | :link[cnsCidadao]{id=dicionario-fad anchor=2-cnscidadao} | CNS do cidadão |
 | nu\_cpf\_cidadao | :link[cpfCidadao]{id=dicionario-fad anchor=12-cpfcidadao} | CPF do cidadão |
-| nu\_atendimento | - | Número sequencial do atendimento na ficha |
+| nu\_atendimento | - | Número sequencial do atendimento no modelo de informação |
+| st\_nao\_possui\_cpf | :link[stCidadaoNaoPossuiCpf]{id=dicionario-fad anchor=17-stcidadaonaopossuicpf}| Indica se o cidadão não possui CPF |
 
 ### 3.2 Métricas dos fatos
 
@@ -64,7 +65,7 @@ A tabela `tb_fat_atendimento_domiciliar` é populada sempre que os dados de um :
 | ds\_filtro\_cids | - | Campo de filtro com os CIDs registrados no atendimento |
 | ds\_filtro\_ciaps | - | Campo de filtro com os CIAPs registrados no atendimento |
 | ds\_filtro\_procedimentos | - | Campo de filtro com os procedimentos registrados no atendimento |
-| st\_nao\_possui\_cpf | -| Indica se o cidadão não possui CPF |
+
 
 ## 4. Dimensões da tabela
 
@@ -79,6 +80,7 @@ A tabela `tb_fat_atendimento_domiciliar` é populada sempre que os dados de um :
 | co\_dim\_tipo\_atendimento | Código do tipo de atendimento. Campo `co_seq_dim_tipo_atendimento` da `tb_dim_tipo_atendimento` |
 | co\_dim\_modalidade\_ad | Código da modalidade de atenção domiciliar. Campo `co_seq_dim_modalidade_ad` da `tb_dim_modalidade_ad` |
 | co\_dim\_conduta\_ad | Código da conduta de atenção domiciliar. Campo `co_seq_dim_conduta_ad` da `tb_dim_conduta_ad` |
+| co_dim_just_nao_possui_cpf | Código da justificativa para não informar CPF. Campo `co_seq_dim_just_nao_possui_cpf` da `tb_dim_just_nao_possui_cpf` |
 
 ### 4.2 Dimensões comuns a todas as tabelas fato do atendimento domiciliar
 

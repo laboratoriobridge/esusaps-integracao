@@ -28,5 +28,5 @@ A tabela `tb_fat_consolidado_cidadao_fao` é populada sempre que os dados de um 
 
 | Coluna DW                         | Dimensão referência |
 | --------------------------------- | ------------------- |
-| co\_dim\_tempo\_ultima\_ficha     | Responsável por armazenar as datas de processamento da última ficha de maneira estruturada |
+| co\_dim\_tempo\_ultima\_ficha     | Responsável por armazenar as datas de processamento do último modelo de informação de maneira estruturada |
 | co\_dim\_tempo\_ult\_aval\_multi  | Responsável por armazenar a data da última avaliação multiprofissional de maneira estruturada. Campo `co_seq_dim_tempo` da `tb_dim_tempo` |

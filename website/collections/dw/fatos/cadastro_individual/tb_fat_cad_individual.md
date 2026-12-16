@@ -13,7 +13,7 @@ A tabela `tb_fat_cad_individual` é populada sempre que os dados de um :link[Cad
 
 :nr A `tb_fat_cad_individual` é preenchida quando são processado(a)s:
 
-- Fichas de cadastro individual recebidas através da importação de sistemas terceiros,  outras instalações do PEC e-SUS-APS ou aplicativo e-SUS Território;
+- Modelos de informação de cadastro individual recebidos através da importação de sistemas terceiros,  outras instalações do PEC e-SUS-APS ou aplicativo e-SUS Território;
 - Registro da criação de um cadastro individual no CDS ou no módulo Cadastro individual,
 - Registro de atualização de um cadastro individual no CDS, módulo de Cadastro individual, Acompanhamento do Território, Reterritorialização ou Unificação de prontuários.
 
@@ -25,7 +25,7 @@ A tabela `tb_fat_cad_individual` é populada sempre que os dados de um :link[Cad
 | ---------- | --------------- | ------------------ |
 | co\_seq\_fat\_cad\_individual | - | Código de identificação sequencial criado automaticamente pelo sistema |
 | nu\_uuid\_ficha | :link[uuid]{id=dicionario-fci anchor=9-uuid} | Identificador universalmente único do registro |
-| nu\_uuid\_ficha\_origem | :link[uuidFichaOriginadora]{id=dicionario-fci anchor=10-uuidfichaoriginadora} | Identificador universalmente único da ficha de origem do cadastro |
+| nu\_uuid\_ficha\_origem | :link[uuidFichaOriginadora]{id=dicionario-fci anchor=10-uuidfichaoriginadora} | Identificador universalmente único do modelo de informação de origem do cadastro |
 | nu\_uuid\_dado\_transp | :link[uuidDadoSerializado]{id=camada-transporte anchor=1-uuiddadoserializado} | Identificador universalmente único da camada de transporte de dados. Caso o registro seja gerado dentro do PEC terá o mesmo valor do campo nu\_uuid\_ficha |
 | nu\_cns | :link[cnsCidadao]{id=dicionario-fci anchor=9-cnscidadao} | CNS do cidadão |
 | nu\_cpf\_cidadao | :link[cpfCidadao]{id=dicionario-fci anchor=25-cpfcidadao} | CPF do cidadão criptografado |
@@ -113,11 +113,10 @@ A tabela `tb_fat_cad_individual` é populada sempre que os dados de um :link[Cad
 | no\_acompanhado\_instituicao | :link[outraInstituicaoQueAcompanha]{id=dicionario-fci anchor=4-outrainstituicaoqueacompanha} | Nome da instituição que acompanha o cidadão |
 | no\_visita\_familiar\_parentesco | :link[grauParentescoFamiliarFrequentado]{id=dicionario-fci anchor=1-grauparentescofamiliarfrequentado} | Grau de parentesco do familiar visitado frequentemente |
 | st\_cidadao\_aldeado | - | Indica se o cidadão reside em aldeia indígena |
-| st\_ficha\_inativa | - | Indica se a ficha de cadastro está inativa |
+| st\_ficha\_inativa | - | Indica se o modelo de informação de cadastro está inativo |
 | st\_gerado\_automaticamente | - | Indica se o registro foi gerado automaticamente pelo sistema |
 | st\_processo\_cidadao | - | Indica o processamento do cadastro no contexto do processo do cidadão |
 | st\_processo\_linha\_tempo | - | Indica o processamento do cadastro na linha do tempo do cidadão |
-| st\_proc\_operacionais | - | Indica dados de processamento operacional do cadastro |
 
 Os seguintes campos da tabela armazenam valores criptografados:
 
@@ -177,7 +176,7 @@ Os seguintes campos da tabela armazenam valores criptografados:
 | Coluna DW | Dimensão referência |
 | --------- | ------------------- |
 | co\_dim\_municipio | Código de identificação do município. Campo `co_seq_dim_municipio` da `tb_dim_municipio` |
-| co\_dim\_tipo\_ficha | Código de identificação do tipo de ficha. Campo `co_seq_dim_tipo_ficha` da `tb_dim_tipo_ficha` |
+| co\_dim\_tipo\_ficha | Código de identificação do tipo de modelo de informação. Campo `co_seq_dim_tipo_ficha` da `tb_dim_tipo_ficha` |
 | co\_dim\_profissional | Código de identificação do profissional responsável. Campo `co_seq_dim_profissional` da `tb_dim_profissional` |
 | co\_dim\_unidade\_saude | Código de identificação da unidade de saúde do profissional responsável. Campo `co_seq_dim_unidade_saude` da `tb_dim_unidade_saude` |
 | co\_dim\_equipe | Código de identificação da equipe do profissional responsável. Campo `co_seq_dim_equipe` da `tb_dim_equipe` |

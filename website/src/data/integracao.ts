@@ -12,7 +12,7 @@
  * site Jekyll no ar ainda publica a 8.5.0. Ressincronizar o conteúdo e
  * subir este número são o mesmo passo; ver ../../MIGRACAO.md.
  */
-export const SITE_VERSION = '8.7.0';
+export const SITE_VERSION = '8.7.5';
 
 export const COLLECTION_LABELS: Record<string, string> = {
   integracao: 'Integração e-SUS APS',

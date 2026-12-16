@@ -11,7 +11,7 @@ parent: referencias
 | ------ | ---- | ----------- | ----- |
 | major | Integer | Sim | Valor único = 8 |
 | minor | Integer | Sim | Valor único = 7 |
-| revision | Integer | Sim | Valor único = 0 |
+| revision | Integer | Sim | Valor único = 5 |
 
 #### Padrão de versionamento
 

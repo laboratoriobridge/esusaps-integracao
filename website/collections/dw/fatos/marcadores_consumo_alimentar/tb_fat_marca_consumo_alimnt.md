@@ -13,7 +13,7 @@ A tabela `tb_fat_marca_consumo_alimnt` é populada sempre que os dados de um :li
 
 :nr A `tb_fat_marca_consumo_alimnt` é preenchida quando são processado(a)s:
 
-- Fichas de marcadores de consumo alimentar recebidas através da importação de sistemas terceiros ou outras instalações do PEC;
+- Modelos de informação de marcadores de consumo alimentar recebidos através da importação de sistemas terceiros ou outras instalações do PEC;
 - Registro de um atendimento que teve registro de marcador de consumo alimentar no **Objetivo**;
 - Registro de um Marcador de consumo alimentar no CDS.
 
@@ -30,10 +30,11 @@ A tabela `tb_fat_marca_consumo_alimnt` é populada sempre que os dados de um :li
 | nu\_cpf\_cidadao | :link[cpfCidadao]{id=dicionario-mca anchor=12-cpfcidadao} | CPF do cidadão |
 | nu\_cns | :link[cnsCidadao]{id=dicionario-mca anchor=2-cnscidadao} | CNS do cidadão |
 | no\_nome | - | Nome do cidadão (armazenado criptografado) |
+| st\_nao\_possui\_cpf | :link[stCidadaoNaoPossuiCpf]{id=dicionario-mca anchor=13-stcidadaonaopossuicpf} | Indica se o cidadão não possui CPF |
 
 ### 3.2 Métricas dos Fatos
 
-Como as informações presentes nesta ficha são difíceis de serem representadas devido ao seu tamanho, as colunas da tabela receberam nomes genéricos, conforme apresentados na tabela abaixo.
+Como as informações presentes neste modelo de informação são difíceis de serem representadas devido ao seu tamanho, as colunas da tabela receberam nomes genéricos, conforme apresentados na tabela abaixo.
 
 | Colunas DW | Referência LEDI | Referência sistema |
 | ---------- | --------------- | ------------------ |
@@ -81,14 +82,13 @@ Como as informações presentes nesta ficha são difíceis de serem representada
 | nu\_resp\_2\_anos\_ou\_mais\_7 | :link[PerguntaQuestionarioCriancasComMaisDoisAnos]{id=dicionario-mca anchor=perguntaquestionariocriancascommaisdoisanos} | Ontem você consumiu: Bebidas adoçadas (refrigerante, suco de caixinha, suco em pó, água de coco de caixinha, xaropes de guaraná / groselha ou suco de fruta com adição de açúcar) |
 | nu\_resp\_2\_anos\_ou\_mais\_8 | :link[PerguntaQuestionarioCriancasComMaisDoisAnos]{id=dicionario-mca anchor=perguntaquestionariocriancascommaisdoisanos} | Ontem você consumiu: Macarrão instantâneo, salgadinhos de pacote ou biscoitos salgados |
 | nu\_resp\_2\_anos\_ou\_mais\_9 | :link[PerguntaQuestionarioCriancasComMaisDoisAnos]{id=dicionario-mca anchor=perguntaquestionariocriancascommaisdoisanos} | Ontem você consumiu: Biscoito recheado, doces ou guloseimas (balas, pirulitos, chiclete, caramelo, gelatina) |
-| st\_nao\_possui\_cpf | :link[stNaoPossuiCpf]{id=dicionario-mca anchor=13-stnaopossuicpf} | Indica se o cidadão não possui CPF |
 
 ## 4. Dimensões da tabela
 
 | Coluna DW | Dimensão referência | 
 | --------- | ------------------- | 
 | co\_dim\_municipio | Código de identificação do município. Campo `co_seq_dim_municipio` da `tb_dim_municipio` |
-| co\_dim\_tipo\_ficha | Código de identificação do tipo de ficha. Campo `co_seq_dim_tipo_ficha` da `tb_dim_tipo_ficha` | 
+| co\_dim\_tipo\_ficha | Código de identificação do tipo de modelo de informação. Campo `co_seq_dim_tipo_ficha` da `tb_dim_tipo_ficha` | 
 | co\_dim\_profissional | Código de identificação do profissional responsável. Campo `co_seq_dim_profissional` da `tb_dim_profissional` | 
 | co\_dim\_cbo | Código de identificação do CBO profissional responsável. Campo `co_seq_dim_cbo` da `tb_dim_cbo` | 
 | co\_dim\_unidade\_saude | Código de identificação da unidade de sáude do profissional responsável. Campo `co_seq_dim_unidade_saude` da `tb_dim_unidade_saude` |

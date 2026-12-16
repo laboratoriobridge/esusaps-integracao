@@ -11,7 +11,7 @@ A tabela `tb_dim_cidacao_pec_grupo` é utilizada para identificar todas as refer
 
 ## 2. Regras
 
-:nr É criado um registro sempre que há um tipo de identificação diferente para o cidadão, ou seja, se no mesmo registro existir CNS, CPF e estiver relacionado a uma Ficha de Cadastro Individual, serão gerados 3 registros nessa tabela.
+:nr É criado um registro sempre que há um tipo de identificação diferente para o cidadão, ou seja, se no mesmo registro existir CNS, CPF e estiver relacionado a um Modelo de Informação de Cadastro Individual, serão gerados 3 registros nessa tabela.
 
 ## 3. Campos da tabela
 

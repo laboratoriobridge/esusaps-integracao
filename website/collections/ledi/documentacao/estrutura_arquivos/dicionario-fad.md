@@ -161,7 +161,7 @@ Código dos procedimentos registrados no atendimento.
 - Podem ser informados os procedimentos pertencentes aos grupos `01 - Ações de promoção e prevenção em saúde`, `02 - Procedimentos com finalidade diagnóstica`, `03 - Procedimentos clínicos`, `04 - Procedimentos cirúrgicos` ou ao subgrupo `04 - Telessaúde`, pertencente ao grupo `08 - Ações complementares da atenção à saúde`;
 - Não pode ser preenchido com o procedimento `03.01.05.010-4 - Visita domiciliar pós-óbito`. Esta informação deve ser registrada através do campo [tipoAtendimento](#7-tipoatendimento), opção `9 - Visita domiciliar pós-óbito`.
 
-**Referência:** Tabela do SIGTAP, competência 06/2026 disponível em: [Tabela Unificada SIGTAP](http://sigtap.datasus.gov.br/tabela-unificada/app/sec/procedimento/publicados/consultar).
+**Referência:** Tabela do SIGTAP, competência 07/2026 disponível em: [Tabela Unificada SIGTAP](http://sigtap.datasus.gov.br/tabela-unificada/app/sec/procedimento/publicados/consultar).
 
 Observação: Inserir o código do procedimento SIGTAP sem ponto ou hífen, ex: `0214010015`.
 
@@ -332,7 +332,7 @@ Indicador se o problema ou condição foi avaliado durante o atendimento.
 | Paracentese | 23 |
 | Medicação parenteral | 24 |
 
-#### \#17 stNaoPossuiCpf
+#### \#17 stCidadaoNaoPossuiCpf
 
 Marcador que indica que o CPF do cidadão não existe ou não está disponível no momento do cadastro.
 
@@ -351,7 +351,7 @@ Justificativa para o cidadão não possuir ou não informar CPF.
 **Regras:** 
 
 - É permitido o envio apenas de justificativas que constam na listagem de referência;
-- Não pode ser preenchido se o campo [stNaoPossuiCpf](#17-stnaopossuicpf) = `false`;
-- É obrigatório se o campo [stNaoPossuiCpf](#17-stnaopossuicpf) = `true`;
+- Não pode ser preenchido se o campo [stCidadaoNaoPossuiCpf](#17-stcidadaonaopossuicpf) = `false`;
+- É obrigatório se o campo [stCidadaoNaoPossuiCpf](#17-stcidadaonaopossuicpf) = `true`;
 
 **Referências:** :link[justificativaNaoPossuiCpf]{id=dicionario anchor=justificativanaopossuicpf}.

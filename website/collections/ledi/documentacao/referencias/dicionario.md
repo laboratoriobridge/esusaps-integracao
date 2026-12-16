@@ -476,106 +476,110 @@ parent: referencias
 
 ### coRndsFabricante
 
-| Código RNDS | Descrição                                            |
-| ----------- | ---------------------------------------------------- |
-|       36271 | ABBOTT-HOLAN                                         |
-|       42507 | ADIUM                                                |
-|       33713 | AMYIN                                                |
-|       29909 | ASTRAZENECA                                          |
-|         161 | AVENTIS                                              |
-|       33502 | BAV-NORDIC                                           |
-|         608 | BAXTER                                               |
-|         239 | BAYER CO                                             |
-|       18190 | BB-NCIPD                                             |
-|       26513 | BEHRING                                              |
-|       44805 | BEIJING                                              |
-|        2769 | BERNA                                                |
-|         168 | BERNE                                                |
-|       35979 | BHARAT                                               |
-|         166 | BIKEN                                                |
-|       16763 | BIOFARMA                                             |
-|       28425 | BIOGENESIS BAGO SAUDE ANIMAL LTDA                    |
-|       13219 | BIOGENESIS-BAGO S/A                                  |
-|       17934 | BIOLOGICAL                                           |
-|         712 | BIOMERIEUX                                           |
-|       44618 | BIONTECH                                             |
-|        3521 | BIOVET                                               |
-|       28738 | BOEHRINGER                                           |
-|         152 | BUTANTAN                                             |
-|       42489 | CATALENT                                             |
-|         162 | CHIRON SPA                                           |
-|       28290 | PFIZER-BELGICA                                       |
-|       45686 | CORIXA-GSK                                           |
-|        1913 | CPPI                                                 |
-|       10534 | CRUCELL                                              |
-|        2260 | CSL                                                  |
-|        1659 | CYANAMID                                             |
-|         156 | DADO B.                                              |
-|       37646 | EMERGENT                                             |
-|       30357 | EQUIPLEX                                             |
-|       27816 | EUBIOLOGI                                            |
-|         151 | F.A.P.                                               |
-|       31101 | FARMACE                                              |
-|         169 | FINLAY                                               |
-|         149 | FIOCRUZ                                              |
-|         150 | FUNED                                                |
-|       35977 | GAMALEYA                                             |
-|          38 | GAMALEYA-SPUTNIK-V                                   |
-|       43499 | GC-BIOPHARMA                                         |
-|       28289 | GLAXO-BIO                                            |
-|         160 | GREENCROSS                                           |
-|       12551 | GRIFOLS                                              |
-|       27880 | GSK-BRASIL                                           |
-|       43202 | GSK-FRANCA                                           |
-|       43175 | GSK-SRL                                              |
-|        9406 | HALEXISTAR                                           |
-|        2560 | HEBER                                                |
-|       39262 | IDT BIOLOGIKA                                        |
-|        2250 | IIMUNO                                               |
-|         235 | INCQS                                                |
-|       18189 | INTERVAX                                             |
-|         141 | IVB                                                  |
-|       30587 | JANSSEN                                              |
-|       44781 | JUBILANT                                             |
-|       28211 | KAMADA                                               |
-|       12572 | KEDRION                                              |
-|       43897 | KI BIOPHARMA                                         |
-|         164 | LGCHEMICAL                                           |
-|       22942 | LGLIFE                                               |
-|         165 | MERCK                                                |
-|       42931 | MERCK SHARP & DOHME FARMACEUTICA LTDA - SAO PAULO/SP |
-|       25538 | MERCK-CAMPI                                          |
-|       26313 | MERCK-GO                                             |
-|       27883 | MERCK-RJ                                             |
-|        2901 | MERIAL                                               |
-|       44779 | MIBE                                                 |
-|       35978 | MODERNA BIOTECH                                      |
-|       42430 | MODERNA SWITZERLAND GMBH                             |
-|       42932 | MSD-LLC                                              |
-|       10885 | NI                                                   |
-|        2355 | NOVARTIS                                             |
-|       28303 | PANACEA                                              |
-|       44329 | PATHEON                                              |
-|         142 | PFIZER                                               |
-|       45086 | PFIZER-IRLANDA                                       |
-|       42488 | ROVI-PHARMA                                          |
-|       28251 | SANMEDLEY                                            |
-|        2862 | SANPASTEUR                                           |
-|         163 | SERUM-INDIA                                          |
-|         167 | SEVAC                                                |
-|       13688 | SHANTHA                                              |
-|       42490 | SINOVAC BIOTECH CO LTD                               |
-|       29501 | SINOVAC LIFE SCIENCE CO LTD                          |
-|       42655 | SK-BIOSCEN                                           |
-|         159 | SMITHKLINE                                           |
-|       39263 | TAKEDA                                               |
-|       45240 | TAKEDA-JAPAO                                         |
-|         153 | TECPAR                                               |
-|       28283 | VINS                                                 |
-|       11347 | VIRBAC                                               |
-|        2263 | WYETH-LTDA                                           |
-|       45915 | SINOVAC DALIAN VACCINE TECHNOLOGY CO., LTD.          |
-|       47619 | LIBBS                                                |
+| Código RNDS | Sigla              | Descrição                                                    |
+| ----------- | ------------------ | ------------------------------------------------------------ |
+|       36271 | ABBOTT-HOLAN       | ABBOTT BIOLOGICALS B.V. WEESP HOLANDA                        |
+|       42507 | ADIUM              | ADIUM LABORATORIO FARMACEUTICO                               |
+|       33713 | AMYIN              | AMYIN OHIO LLC                                               |
+|       29909 | ASTRAZENECA        | ASTRAZENECA AB                                               |
+|         161 | AVENTIS            | AVENTIS PASTEUR S.A.                                         |
+|       33502 | BAV-NORDIC         | BAVARIAN NORDIC A/S                                          |
+|         608 | BAXTER             | BAXTER VACCINE AKTIENGESELLSCHAFT                            |
+|         239 | BAYER              | BAYER CORPORATION - BIOLOGICAL PRODUCTS                      |
+|       18190 | BB-NCIPD           | BB-NCIPD LTD.                                                |
+|       26513 | BEHRING            | CSL BEHRING COMERCIO DE PRODUTOS FARMACEUTICOS LTDA          |
+|       44805 | BEIJING            | BEIJING INSTITUTE OF BIOLOGICAL PRODUCTS CO., LTD.           |
+|        2769 | BERNA              | BERNA BIOTECH KOREA CORPORATION                              |
+|         168 | BERNE              | SWISS SERUM AND VACCINES INSTITUTE BERNE                     |
+|       35979 | BHARAT             | BHARAT BIOTECH                                               |
+|         166 | BIKEN              | FUNDACAO INVEST. DE INFERM. MICROB. DA UNIVERSIDADE DE OSAKA |
+|       16763 | BIOFARMA           | BIOFARMA                                                     |
+|       28425 | BIOGENESIS         | BIOGENESIS BAGO SAUDE ANIMAL LTDA                            |
+|       13219 | BIOGENESIS         | BIOGENESIS-BAGO S/A                                          |
+|       17934 | BIOLOGICAL         | BIOLOGICAL E. LIMITED                                        |
+|         712 | BIOMERIEUX         | BIO LAB MERIEUX                                              |
+|       44618 | BIONTECH           | BIONTECH MANUFACTURING GMBH                                  |
+|        3521 | BIOVET             | BIOVET                                                       |
+|       28738 | BOEHRINGER         | BOEHRINGER INGELHEIM ANIMAL HEALTH                           |
+|         152 | BUTANTAN           | INSTITUTO BUTANTAN                                           |
+|       42489 | CATALENT           | CATALENT INDIANA, LLC                                        |
+|         162 | CHIRON SPA         | NOVARTIS/CHIRON S.P.A. VACCINES                              |
+|       28290 | PFIZER-BELGICA     | PFIZER MANUFACTURING BELGIUM NV - BELGICA                    |
+|       45686 | CORIXA-GSK         | CORIXA CORPORATION DBA GLAXOSMITHKLINE VACCINES              |
+|        1913 | CPPI               | CENTRO DE PRODUCAO E PESQUISA DE IMUNOBIOLOGICOS             |
+|       10534 | CRUCELL            | CRUCELL SWEDEN AB                                            |
+|        2260 | CSL                | CSL BEHRING GMBH                                             |
+|        1659 | CYANAMID           | AMERICAN CYANAMID COMPANY                                    |
+|         156 | DADO B.            | DADE BEHRING MARBUG GMBH                                     |
+|       37646 | EMERGENT           | EMERGENT BIOSOLUTIONS INC.                                   |
+|       30357 | EQUIPLEX           | EQUIPLEX INDUSTRIA FARMACEUTICA LTDA                         |
+|       27816 | EUBIOLOGI          | EUBIOLOGICS CO., LTD.                                        |
+|         151 | F.A.P.             | FUNDACAO ATAULPHO DE PAIVA                                   |
+|       31101 | FARMACE            | FARMACE INDUSTRIA QUIMICO-FARMACEUTICA CEARENSE LTDA         |
+|         169 | FINLAY             | FINLAY VACUNAS Y SUEROS                                      |
+|         149 | FIOCRUZ            | FUNDACAO OSWALDO CRUZ                                        |
+|         150 | FUNED              | FUNDACAO EZEQUIEL DIAS                                       |
+|       35977 | GAMALEYA           | INSTITUTO GAMALEYA                                           |
+|          38 | GAMALEYA-SPUTNIK-V | GAMALEYA-SPUTNIK-V                                           |
+|       43499 | GC-BIOPHARMA       | GC BIOPHARMA CORP.                                           |
+|       28289 | GLAXO-BIO          | GLAXOSMITHKLINE BIOLOGICALS S.A. - BELGICA                   |
+|         160 | GREENCROSS         | GREEN CROSS - PHARMACEUTICAL B. M. CORP.                     |
+|       12551 | GRIFOLS            | GRIFOLS BRASIL LTDA                                          |
+|       27880 | GSK-BRASIL         | GLAXOSMITHKLINE BRASIL LTDA.                                 |
+|       43202 | GSK-FRANCA         | GLAXOSMITHKLINE BIOLOGICALS S.A. - FRANCA                    |
+|       43175 | GSK-SRL            | GLAXOSMITHKLINE VACCINES S.R.L                               |
+|        9406 | HALEXISTAR         | HALEX ISTAR INDUSTRIA FARMACEUTICA                           |
+|        2560 | HEBER              | HEBER BIOTEC                                                 |
+|       39262 | IDT BIOLOGIKA      | IDT BIOLOGIKA GMBH                                           |
+|        2250 | IIMUNO             | INSTITUTE OF IMMUNOLOGY - CROACIA                            |
+|         235 | INCQS              | INSTITUTO NACIONAL DE CONTROLE DE QUALIDADE EM SAUDE         |
+|       18189 | INTERVAX           | INTERVAX LTDA.                                               |
+|         141 | IVB                | INSTITUTO VITAL BRAZIL S.A                                   |
+|       30587 | JANSSEN            | JANSSEN PHARMACEUTICA NV                                     |
+|       44781 | JUBILANT           | JUBILANT HOLLISTERSTIER LLC                                  |
+|       28211 | KAMADA             | KAMADA LTD.                                                  |
+|       12572 | KEDRION            | KEDRION BIOPHARMA                                            |
+|       43897 | KI BIOPHARMA       | KI BIOPHARMA LLC LIMITED.                                    |
+|         164 | LGCHEMICAL         | LG CHEMICAL INVESTIMENT LTD                                  |
+|       22942 | LGLIFE             | LG LIFE SCIENCES LTDA                                        |
+|         165 | MERCK              | MERCK SHARP DOHME CO., INC.                                  |
+|       42931 | MERCK-SP           | MERCK SHARP & DOHME FARMACEUTICA LTDA - SAO PAULO/SP         |
+|       25538 | MERCK-CAMPI        | MERCK SHARP & DOHME FARMACEUTICA - CAMPINAS/SP               |
+|       26313 | MERCK-GO           | MERCK SHARP E DOHME FARMACEUTICA LTDA / GO                   |
+|       27883 | MERCK-RJ           | MERCK S/A - RJ                                               |
+|        2901 | MERIAL             | MERIAL MEXICO, SA BECV                                       |
+|       44779 | MIBE               | MIBE GMBH ARZNEIMITTEL BRECHNA                               |
+|       35978 | MODERNA            | MODERNA BIOTECH                                              |
+|       42430 | MODERNA            | MODERNA SWITZERLAND GMBH                                     |
+|       42932 | MSD-LLC            | MERCK SHARP & DOHME LLC                                      |
+|       10885 | NI                 | NI                                                           |
+|        2355 | NOVARTIS           | NOVARTIS PHARMA SERVICES INC.                                |
+|       28303 | PANACEA            | PANACEA BIOTEC LTD                                           |
+|       44329 | PATHEON            | PATHEON MANUFATURING SERVICES LLC                            |
+|         142 | PFIZER             | LABORATORIOS PFIZER LTDA                                     |
+|       45086 | PFIZER-IRLANDA     | PFIZER IRELAND PHARMACEUTICALS                               |
+|       42488 | ROVI-PHARMA        | ROVI PHARMA INDUSTRIAL SERVICES S.A.                         |
+|       28251 | SANMEDLEY          | SANOFI MEDLEY FARMACEUTICA LTDA                              |
+|        2862 | SANPASTEUR         | SANOFI PASTEUR                                               |
+|         163 | SERUM-INDIA        | SERUM INSTITUTE OF INDIA LTD.                                |
+|         167 | SEVAC              | SEVAC S.A.                                                   |
+|       13688 | SHANTHA            | SHANTHA BIOTECHNICS                                          |
+|       42490 | SINOVAC            | SINOVAC BIOTECH CO. LTD                                      |
+|       29501 | SINOVAC            | SINOVAC LIFE SCIENCE CO., LTD                                |
+|       42655 | SK-BIOSCEN         | SK BIOSCIENCE CO., LTD                                       |
+|         159 | SMITHKLINE         | GLAXOSMITHKLINE BEECHAM                                      |
+|       39263 | TAKEDA             | TAKEDA PHARMA LTDA.                                          |
+|       45240 | TAKEDA-JAPAO       | TAKEDA GMBH                                                  |
+|         153 | TECPAR             | INSTITUTO DE TECNOLOGIA DO PARANA                            |
+|       28283 | VINS               | VINS BIOPRODUCTS LIMITED                                     |
+|       11347 | VIRBAC             | VIRBAC S.A                                                   |
+|        2263 | WYETH-LTDA         | WYETH INDUSTRIA FARMACEUTICA LTDA                            |
+|       45915 | SINOVAC            | SINOVAC (DALIAN) VACCINE TECHNOLOGY CO., LTD.                |
+|       47619 | LIBBS              | LIBBS FARMACEUTICA LTDA.                                     |
+|       47574 | SANOFI-WIN         | SANOFI WINTHROP INDUSTRIE                                    |
+|       46263 | JIANGSU-DESA       | JIANGSU DESANO PHARMACEUTICAL CO. LTD.                       |
+|       30426 | FARMARIN           | FARMARIN INDUSTRIA E COMERCIO LTDA.                          |
+|       30425 | SAMTEC             | SAMTEC BIOTECNOLOGIA LTDA                                    |
 
 ### JustificativaNaoPossuiCpf
 
@@ -1085,9 +1089,7 @@ parent: referencias
 
 ### etnia
 
-A coluna "Código CADSUS" é uma referência ao código utilizado no manual <a href="Especificacao_CADSUS.pdf" title="Clique para visualizar o documento de Especificação Técnica para integração PIX/PDQ">
-![](img/pdf.jpg)
-</a>.
+A coluna "Código CADSUS" é uma referência ao código utilizado no manual [![](img/pdf.jpg)](Especificacao_CADSUS.pdf "Clique para visualizar o documento de Especificação Técnica para integração PIX/PDQ").
 
 | Código | Código CADSUS | Descrição                                                                            |
 | ------ | ------------- | ------------------------------------------------------------------------------------ |
@@ -1697,26 +1699,26 @@ A coluna "Código CADSUS" é uma referência ao código utilizado no manual <a h
 | ------ | --------- | ----------- | -------- |
 | 5 | QUILOMBOLA | 000601 | Ativo |
 | 6 | POPULAÇÃO PRIVADA DE LIBERDADE | 001501 | Ativo |
-| 10 | OUTROS GRUPOS | 999999 | Inativo |
+| 10 | OUTROS | 999999 | Inativo |
 | 13 | FUNCIONÁRIO DO SISTEMA DE PRIVAÇÃO DE LIBERDADE | 001401 | Ativo |
 | 31 | CAMINHONEIRO | 001002 | Ativo |
 | 32 | COLETIVO RODOVIÁRIO PASSAGEIROS URBANO E DE LONGO CURSO | 001003 | Ativo |
 | 33 | TRABALHADORES PORTUÁRIOS | 001301 | Ativo |
 | 34 | HEMOGLOBINOPATIA GRAVE | 000101 | Ativo |
-| 35 | NEOPLASIAS | 000102 | Inativo |
+| 35 | NEOPLASIAS | 000117 | Inativo |
 | 36 | DIABETES MELLITUS | 000103 | Ativo |
 | 37 | PNEUMOPATIAS CRÔNICAS GRAVES | 000104 | Ativo |
 | 38 | DOENÇA RENAL CRÔNICA | 000105 | Ativo |
-| 39 | DOENÇAS CARDIOVASCULARES E CEREBROVASCULARES | 000106 | Inativo |
+| 39 | DOENÇAS CARDIOVASCULARES E CEREBROVASCULARES | 000116 | Inativo |
 | 40 | HIPERTENSÃO DE DIFÍCIL CONTROLE OU COM COMPLICAÇÕES/LESÃO DE ÓRGÃO ALVO | 000107 | Ativo |
-| 41 | INDIVÍDUOS TRANSPLANTADOS DE ÓRGÃO SÓLIDO | 000108 | Inativo |
+| 41 | INDIVÍDUOS TRANSPLANTADOS DE ÓRGÃO SÓLIDO | 000117 | Inativo |
 | 42 | OBESIDADE GRAVE (IMC≥40) | 000109 | Ativo |
-| 43 | PESSOAS DE 18 A 64 ANOS | 000201 | Inativo |
-| 44 | PESSOAS DE 65 A 69 ANOS | 000202 | Inativo |
-| 45 | PESSOAS DE 70 A 74 ANOS | 000203 | Inativo |
-| 46 | PESSOAS DE 75 A 79 ANOS | 000204 | Inativo |
-| 47 | PESSOAS DE 80 ANOS OU MAIS | 000205 | Inativo |
-| 48 | PESSOAS DE 60 ANOS OU MAIS, INSTITUCIONALIZADAS | 000301 | Inativo |
+| 43 | PESSOAS DE 18 A 64 ANOS | 000210 | Inativo |
+| 44 | PESSOAS DE 65 A 69 ANOS | 000210 | Inativo |
+| 45 | PESSOAS DE 70 A 74 ANOS | 000210 | Inativo |
+| 46 | PESSOAS DE 75 A 79 ANOS | 000210 | Inativo |
+| 47 | PESSOAS DE 80 ANOS OU MAIS | 000210 | Inativo |
+| 48 | PESSOAS DE 60 ANOS OU MAIS, INSTITUCIONALIZADAS | 000210 | Inativo |
 | 49 | MARINHA DO BRASIL - MB | 000401 | Ativo |
 | 50 | EXÉRCITO BRASILEIRO - EB | 000402 | Ativo |
 | 51 | FORÇA AÉREA BRASILEIRA - FAB | 000403 | Ativo |
@@ -1728,7 +1730,7 @@ A coluna "Código CADSUS" é uma referência ao código utilizado no manual <a h
 | 57 | POLICIAL FEDERAL | 000506 | Ativo |
 | 58 | POLICIAL MILITAR | 000507 | Ativo |
 | 59 | RIBEIRINHA | 000602 | Ativo |
-| 60 | POVOS INDÍGENAS EM TERRAS INDÍGENAS | 000701 | Inativo |
+| 60 | POVOS INDÍGENAS EM TERRAS INDÍGENAS | 000703 | Inativo |
 | 61 | ENSINO BÁSICO | 000801 | Ativo |
 | 62 | ENSINO SUPERIOR | 000802 | Ativo |
 | 63 | AUXILIAR DE VETERINÁRIO | 000901 | Ativo |
@@ -1768,12 +1770,12 @@ A coluna "Código CADSUS" é uma referência ao código utilizado no manual <a h
 | 97 | AUXILIAR DE ENFERMAGEM | 000927 | Ativo |
 | 98 | TÉCNICO DE ODONTOLOGIA | 000928 | Ativo |
 | 99 | ACADÊMICOS/ESTUDANTES EM ESTÁGIO EM ESTABELECIMENTOS DE SAÚDE | 000929 | Ativo |
-| 100 | OUTROS IMUNOCOMPROMETIDOS | 000111 | Inativo |
-| 101 | INDIVÍDUOS TRANSPLANTADOS DE MEDULA ÓSSEA | 000112 | Inativo |
+| 100 | OUTROS IMUNOCOMPROMETIDOS | 000117 | Inativo |
+| 101 | INDIVÍDUOS TRANSPLANTADOS DE MEDULA ÓSSEA | 000117 | Inativo |
 | 102 | CIRROSE HEPÁTICA | 000114 | Inativo |
 | 103 | DOENÇA NEUROLÓGICA CRÔNICA | 000115 | Ativo |
 | 104 | DOENÇA CARDIOVASCULAR | 000116 | Ativo |
-| 105 | PESSOAS DE 12 A 17 ANOS | 000206 | Inativo |
+| 105 | PESSOAS DE 12 A 17 ANOS | 000210 | Inativo |
 | 106 | OUTROS PROFISSIONAIS DE SAÚDE | 000926 | Inativo |
 | 107 | AGENTE DE COMBATE A ENDEMIAS - ACE | 000930 | Ativo |
 | 108 | AGENTE COMUNITÁRIO DE SAÚDE - ACS | 000931 | Ativo |
@@ -1782,12 +1784,12 @@ A coluna "Código CADSUS" é uma referência ao código utilizado no manual <a h
 | 111 | TRABALHADORES DE LIMPEZA URBANA E MANEJO DE RESÍDUOS SÓLIDOS | 001701 | Ativo |
 | 112 | GESTANTE | 001801 | Ativo |
 | 113 | PUÉRPERA | 001901 | Ativo |
-| 114 | PESSOAS DE 5 A 11 ANOS | 000207 | Inativo |
-| 115 | CRIANÇAS QUILOMBOLAS | 000603 | Inativo |
-| 116 | CRIANÇAS RIBEIRINHAS | 000604 | Inativo |
-| 117 | CRIANÇAS INDÍGENAS | 000702 | Inativo |
-| 118 | PESSOAS DE 3 A 4 ANOS | 000208 | Inativo |
-| 119 | PESSOAS DE 6 MESES A 2 ANOS | 000209 | Inativo |
+| 114 | PESSOAS DE 5 A 11 ANOS | 000210 | Inativo |
+| 115 | CRIANÇAS QUILOMBOLAS | 000601 | Inativo |
+| 116 | CRIANÇAS RIBEIRINHAS | 000602 | Inativo |
+| 117 | CRIANÇAS INDÍGENAS | 000704 | Inativo |
+| 118 | PESSOAS DE 3 A 4 ANOS | 000210 | Inativo |
+| 119 | PESSOAS DE 6 MESES A 2 ANOS | 000210 | Inativo |
 | 120 | IMUNOCOMPROMETIDOS | 000117 | Ativo |
 | 121 | FAIXA ETÁRIA | 000210 | Ativo |
 | 122 | POVOS INDÍGENAS VIVENDO EM TERRAS INDÍGENAS | 000703 | Ativo |
@@ -1802,6 +1804,7 @@ A coluna "Código CADSUS" é uma referência ao código utilizado no manual <a h
 | 131 | ERROS INATOS DA IMUNIDADE (EII) | 000123 | Ativo |
 | 132 | DOENÇA HEPÁTICA CRÔNICA | 000119 | Ativo |
 | 133 | POPULAÇÃO RURAL | 002001 | Ativo |
+| 134 | TRABALHADORES DOS CORREIOS | 002101 | Ativo |
 
 
 ### tipoResultadoExame

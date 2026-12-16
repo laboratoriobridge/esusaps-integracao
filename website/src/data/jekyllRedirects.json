@@ -1,5 +1,45 @@
 [
   {
+    "from": "/dw/data_mart/origem_dos_dados.html",
+    "to": "/dw/data_mart/RF-EDW.data_mart.origem_dados"
+  },
+  {
+    "from": "/dw/data_mart/tb_mrt_condicoes_saude.html",
+    "to": "/dw/data_mart/RF-EDW.tb_mrt_condicoes_saude"
+  },
+  {
+    "from": "/dw/data_mart/tb_mrt_desenv_infantil.html",
+    "to": "/dw/data_mart/RF-EDW.tb_mrt_desenv_infantil"
+  },
+  {
+    "from": "/dw/data_mart/tb_mrt_diabetes.html",
+    "to": "/dw/data_mart/RF-EDW.tb_mrt_diabetes"
+  },
+  {
+    "from": "/dw/data_mart/tb_mrt_gestante_puerpera.html",
+    "to": "/dw/data_mart/RF-EDW.tb_mrt_gestante_puerpera"
+  },
+  {
+    "from": "/dw/data_mart/tb_mrt_hipertensao.html",
+    "to": "/dw/data_mart/RF-EDW.tb_mrt_hipertensao"
+  },
+  {
+    "from": "/dw/data_mart/tb_mrt_idoso.html",
+    "to": "/dw/data_mart/RF-EDW.tb_mrt_idoso"
+  },
+  {
+    "from": "/dw/data_mart/tb_mrt_saude_bucal.html",
+    "to": "/dw/data_mart/RF-EDW.tb_mrt_saude_bucal"
+  },
+  {
+    "from": "/dw/data_mart/tb_mrt_saude_mulher.html",
+    "to": "/dw/data_mart/RF-EDW.tb_mrt_saude_mulher"
+  },
+  {
+    "from": "/dw/data_mart/tb_mrt_vacina.html",
+    "to": "/dw/data_mart/RF-EDW.tb_mrt_vacina"
+  },
+  {
     "from": "/dw/dimensoes/dim_agrupador_filtro.html",
     "to": "/dw/dimensoes/RF-EDW.dim_agrupador_filtro"
   },
@@ -392,14 +432,6 @@
     "to": "/dw/fatos/atendimento_individual/RF-EDW.tb_fat_atendimento_individual"
   },
   {
-    "from": "/dw/fatos/atendimento_individual/tb_fat_cnslddo_ciddo_fai_cid.html",
-    "to": "/dw/fatos/atendimento_individual/RF-EDW.tb_fat_cnslddo_ciddo_fai_cid"
-  },
-  {
-    "from": "/dw/fatos/atendimento_individual/tb_fat_consolidado_cidadao_fai.html",
-    "to": "/dw/fatos/atendimento_individual/RF-EDW.tb_fat_consolidado_cidadao_fai"
-  },
-  {
     "from": "/dw/fatos/atendimento_odontologico/tb_fat_atend_odonto_encaminham.html",
     "to": "/dw/fatos/atendimento_odontologico/RF-EDW.tb_fat_atend_odonto_encaminham"
   },
@@ -484,6 +516,10 @@
     "to": "/dw/fatos/oci/RF-EDW.tb_fat_solicitacao_oci"
   },
   {
+    "from": "/dw/fatos/problemas_condicoes/tb_fat_problema_condicao.html",
+    "to": "/dw/fatos/problemas_condicoes/RF-EDW.tb_fat_problema_condicao"
+  },
+  {
     "from": "/dw/fatos/procedimentos/tb_fat_consolidado_cidadao_fp.html",
     "to": "/dw/fatos/procedimentos/RF-EDW.tb_fat_consolidado_cidadao_fp"
   },
@@ -512,12 +548,20 @@
     "to": "/dw/fatos/visita_domiciliar/RF-EDW.tb_fat_visita_domiciliar"
   },
   {
+    "from": "/dw/ods/tb_ods_cidadaos_vinculados.html",
+    "to": "/dw/ods/RF-EDW.tb_ods_cidadaos_vinculados"
+  },
+  {
     "from": "/dw/principais_alteracoes.html",
     "to": "/dw/principais_alteracoes_dw"
   },
   {
     "from": "/dw/visualizacoes/acompanhamento_cidadaos_vinculados.html",
-    "to": "/dw/visualizacoes/RF-EDW.acomp_cidadaos_vinculados"
+    "to": "/dw/ods/RF-EDW.tb_ods_cidadaos_vinculados"
+  },
+  {
+    "from": "/dw/visualizacoes/index.html",
+    "to": "/dw/ods"
   },
   {
     "from": "/ledi/documentacao/api_transmissao/api_transmissao_registro_LEDI.html",

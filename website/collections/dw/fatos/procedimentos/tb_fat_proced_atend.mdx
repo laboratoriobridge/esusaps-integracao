@@ -23,9 +23,10 @@ A tabela `tb_fat_proced_atend` é populada quando os dados de um :link[procedime
 | nu\_prontuario | :link[numProntuario]{id=dicionario-fp anchor=1-numprontuario} | Número do prontuário criptografado |
 | nu\_uuid\_ficha | :link[uuidFicha]{id=dicionario-fp anchor=1-uuidficha}  | Identificador universalmente único do registro |
 | nu\_uuid\_dado\_transp | :link[uuidDadoSerializado]{id=camada-transporte anchor=1-uuiddadoserializado} | Identificador universalmente único da camada de transporte de dados. Caso o registro seja gerado dentro do PEC terá o mesmo valor do campo nu\_uuid\_ficha |
-| nu\_atendimento | - | Uma ficha pode conter mais de um atendimento esse campo é utilizado para ordenar os atendimentos dentro um mesmo envio |
+| nu\_atendimento | - | Um modelo de informação pode conter mais de um atendimento esse campo é utilizado para ordenar os atendimentos dentro um mesmo envio |
 | nu\_cpf\_cidadao | :link[cpfCidadao]{id=dicionario-fp anchor=3-cpfcidadao} | CPF do cidadão |
 | nu\_cns | :link[cnsCidadao]{id=dicionario-fp anchor=2-cnscidadao} | CNS do cidadão |
+| st\_nao\_possui\_cpf | :link[stCidadaoNaoPossuiCpf]{id=dicionario-fp anchor=14-stcidadaonaopossuicpf} | Indica se o cidadão não possui CPF |
 
 ### 2.2 Métricas dos Fatos
 
@@ -48,7 +49,6 @@ A tabela `tb_fat_proced_atend` é populada quando os dados de um :link[procedime
 | ds\_filtro\_procedimento | :link[procedimentos]{id=dicionario-fp anchor=9-procedimentos} | Agrupa todos os procedimentos registrados no atendimento |
 | dt\_inicial\_atendimento | :link[dataHoraInicialAtendimento]{id=dicionario-fp anchor=10-datahorainicialatendimento} | Data e hora do início do atendimento no formato "YYYY-MM-DD HH:MM:SS.MMM"|
 | dt\_final\_atendimento | :link[dataHoraFinalAtendimento]{id=dicionario-fp anchor=11-datahorafinalatendimento} | Data e hora do fim do atendimento no formato "YYYY-MM-DD HH:MM:SS.MMM" |
-| st\_nao\_possui\_cpf | :link[stNaoPossuiCpf]{id=dicionario-fp anchor=14-stnaopossuicpf} | Indica se o cidadão não possui CPF |
 
 ## 3. Dimensões da tabela
 

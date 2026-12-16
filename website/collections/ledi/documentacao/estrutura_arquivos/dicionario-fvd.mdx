@@ -71,7 +71,7 @@ Número do prontuário do cidadão na UBS.
 **Regras:**
 
 * Somente letras e números;
-* Não deve ser preenchido se o campo [tipoDeImovel](#11-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI.
+* Não deve ser preenchido se o campo [tipoDeImovel](#13-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI.
 
 #### \#3 cnsCidadao
 CNS do cidadão.
@@ -83,13 +83,38 @@ CNS do cidadão.
 **Regras:**
 
 - Validado pelo algoritmo;
-- Não deve ser preenchido se o campo [tipoDeImovel](#11-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
+- Não deve ser preenchido se o campo [tipoDeImovel](#13-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
 - Para visita periódica ou visita domiciliar para controle vetorial preencher este campo com o CNS do responsável familiar;
-- Não pode ser preenchido se o campo [cpfCidadao](#14-cpfcidadao) for preenchido.
+- Não pode ser preenchido se o campo [cpfCidadao](#16-cpfcidadao) for preenchido.
 
 **Referência:** O algoritmo de validação está presente em :link{id=algoritmo_CNS}.
 
-#### \#4 dtNascimento
+#### \#4 stCidadaoNaoPossuiCpf
+
+Marcador que indica que o CPF do cidadão não existe ou não está disponível no momento do cadastro.
+
+| Tipo | Obrigatório | Mínimo | Máximo |
+| ---- | ----------- | ------ | ------ |
+|Boolean | Não |- |- |
+
+#### \#5 justificativaNaoPossuiCpf
+
+Justificativa para o cidadão não possuir ou não informar CPF.
+
+| Tipo | Obrigatório | Mínimo | Máximo |
+| ---- | ----------- | ------ | ------ |
+|Long  | Condicional |- |- |
+
+**Regras:** 
+
+- É permitido o envio apenas de justificativas que constam na listagem de referência;
+- Não pode ser preenchido se o campo [stCidadaoNaoPossuiCpf](#4-stcidadaonaopossuicpf) = `false`;
+- É obrigatório se o campo [stCidadaoNaoPossuiCpf](#4-stcidadaonaopossuicpf) = `true`;
+- Não é validado se o campo [stCidadaoNaoPossuiCpf](#4-stcidadaonaopossuicpf) = `null`.
+
+**Referências:** :link[justificativaNaoPossuiCpf]{id=dicionario anchor=justificativanaopossuicpf}.
+
+#### \#6 dtNascimento
 Data de nascimento do cidadão.
 
 | Tipo | Obrigatório | Mínimo | Máximo |
@@ -99,18 +124,18 @@ Data de nascimento do cidadão.
 **Regras:**
 
 * Não pode ser posterior à :link[dataAtendimento]{id=headerTransport anchor=5-dataatendimento} e anterior a 130 anos a partir da :link[dataAtendimento]{id=headerTransport anchor=5-dataatendimento};
-* Não deve ser preenchido se o campo [tipoDeImovel](#11-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
-* É de preenchimento obrigatório somente se [tipoDeImovel](#11-tipodeimovel) = `01` Domicílio, `07` Abrigo, `08` Instituição de longa permanência para idosos, `09` Unidade prisional, `10` Unidade de medida sócio educativa, `11` Delegacia ou `99` Outros **e** pelo menos uma das condições a seguir seja obedecida:
+* Não deve ser preenchido se o campo [tipoDeImovel](#13-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
+* É de preenchimento obrigatório somente se [tipoDeImovel](#13-tipodeimovel) = `01` Domicílio, `07` Abrigo, `08` Instituição de longa permanência para idosos, `09` Unidade prisional, `10` Unidade de medida sócio educativa, `11` Delegacia ou `99` Outros **e** pelo menos uma das condições a seguir seja obedecida:
 
 	- Campo "CNS do cidadão";
 	- Campo "Sexo";
-	- Campo [motivosVisita](#7-motivosvisita) possuir qualquer opção dos grupos `#BUSCA_ATIVA` ou `#ACOMPANHAMENTO` inserida;
-	- Campo [motivosVisita](#7-motivosvisita) possuir pelo menos uma das opções `25` Egresso de internação ou `31` Orientação / Prevenção inseridas;
-	- Pelo menos um dos campos [pesoAcompanhamentoNutricional](#12-pesoacompanhamentonutricional) e [alturaAcompanhamentoNutricional](#13-alturaacompanhamentonutricional) for preenchido.
+	- Campo [motivosVisita](#9-motivosvisita) possuir qualquer opção dos grupos `#BUSCA_ATIVA` ou `#ACOMPANHAMENTO` inserida;
+	- Campo [motivosVisita](#9-motivosvisita) possuir pelo menos uma das opções `25` Egresso de internação ou `31` Orientação / Prevenção inseridas;
+	- Pelo menos um dos campos [pesoAcompanhamentoNutricional](#14-pesoacompanhamentonutricional) e [alturaAcompanhamentoNutricional](#15-alturaacompanhamentonutricional) for preenchido.
 
 **Referência:** A data deve ser apresentada seguindo o padrão [Epoch](https://pt.wikipedia.org/wiki/Era_Unix), convertido em milissegundos . Para realizar a conversão, pode ser utilizado o conversor [Epoch Converter](https://www.epochconverter.com/).
 
-#### \#5 sexo
+#### \#7 sexo
 Código do sexo do cidadão.
 
 | Tipo | Obrigatório | Mínimo | Máximo |
@@ -119,25 +144,25 @@ Código do sexo do cidadão.
 
 **Regras:**
 
-* Não deve ser preenchido se o campo [tipoDeImovel](#11-tipodeimovel) = `02` Comércio, `03` Terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
-* É de preenchimento obrigatório somente se [tipoDeImovel](#11-tipodeimovel) =`01` Domicílio, `07` Abrigo, `08` Instituição de longa permanência para idosos, `09` Unidade prisional, `10` Unidade de medida sócio educativa, `11` Delegacia ou `99` Outros **e** pelo menos uma das condições a seguir seja obedecida:
+* Não deve ser preenchido se o campo [tipoDeImovel](#13-tipodeimovel) = `02` Comércio, `03` Terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
+* É de preenchimento obrigatório somente se [tipoDeImovel](#13-tipodeimovel) =`01` Domicílio, `07` Abrigo, `08` Instituição de longa permanência para idosos, `09` Unidade prisional, `10` Unidade de medida sócio educativa, `11` Delegacia ou `99` Outros **e** pelo menos uma das condições a seguir seja obedecida:
 
 	- Campo "CNS do cidadão";
 	- Campo "Data de nascimento";
-	- Campo [motivosVisita](#7-motivosvisita) possuir qualquer opção dos grupos `#BUSCA_ATIVA` ou `#ACOMPANHAMENTO` inserida;
-	- Campo [motivosVisita](#7-motivosvisita) possuir pelo menos uma das opções `25` Egresso de internação ou `31` Orientação / Prevenção inseridas;
-	- Pelo menos um dos campos [pesoAcompanhamentoNutricional](#12-pesoacompanhamentonutricional) e [alturaAcompanhamentoNutricional](#13-alturaacompanhamentonutricional) estiver preenchido.
+	- Campo [motivosVisita](#9-motivosvisita) possuir qualquer opção dos grupos `#BUSCA_ATIVA` ou `#ACOMPANHAMENTO` inserida;
+	- Campo [motivosVisita](#9-motivosvisita) possuir pelo menos uma das opções `25` Egresso de internação ou `31` Orientação / Prevenção inseridas;
+	- Pelo menos um dos campos [pesoAcompanhamentoNutricional](#14-pesoacompanhamentonutricional) e [alturaAcompanhamentoNutricional](#15-alturaacompanhamentonutricional) estiver preenchido.
 
 **Referência:** :link[Sexo]{id=dicionario anchor=sexo}.
 
-#### \#6 statusVisitaCompartilhadaOutroProfissional
+#### \#8 statusVisitaCompartilhadaOutroProfissional
 Marcador que indica se a visita foi compartilhada com outro profissional.
 
 | Tipo | Obrigatório | Mínimo | Máximo |
 | ---- | ----------- | ------ | ------ |
 | Boolean | Não | - | - |
 
-#### \#7 motivosVisita
+#### \#9 motivosVisita
 Código dos motivos da visita.
 
 | Tipo | Obrigatório | Mínimo | Máximo |
@@ -146,8 +171,8 @@ Código dos motivos da visita.
 
 **Regras:**
 
-- Não deve ser preenchido caso o campo [desfecho](#8-desfecho) = `3` Ausente ou `2` Visita Recusada;
-- Se o campo [tipoDeImovel](#11-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI, então as opções selecionadas deste campo só podem ser:
+- Não deve ser preenchido caso o campo [desfecho](#10-desfecho) = `3` Ausente ou `2` Visita Recusada;
+- Se o campo [tipoDeImovel](#13-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI, então as opções selecionadas deste campo só podem ser:
 
 	- `1` Cadastramento / Atualização;
 	- `34` Ação educativa;
@@ -158,11 +183,11 @@ Código dos motivos da visita.
 	- `31` Orientação / Prevenção;
 	- `28` Outros.
 
-- As opções `5 (Gestante)` e `6 (Puérpera)` não podem ser informadas se o [Sexo](#5-sexo) = `0 (masculino)`.
+- As opções `5 (Gestante)` e `6 (Puérpera)` não podem ser informadas se o [Sexo](#7-sexo) = `0 (masculino)`.
 
 **Referência:** :link[MotivoVisita]{id=dicionario anchor=motivovisita}.
 
-#### \#8 desfecho
+#### \#10 desfecho
 Código dos resultados da ação de visita.
 
 | Tipo | Obrigatório | Mínimo | Máximo |
@@ -171,7 +196,7 @@ Código dos resultados da ação de visita.
 
 **Referência:** :link[Desfecho]{id=dicionario anchor=desfecho}.
 
-#### \#9 microarea
+#### \#11 microArea
 
 Microárea na qual o cidadão se encontra.
 
@@ -179,16 +204,16 @@ Microárea na qual o cidadão se encontra.
 | ---- | ----------- | ------ | ------ |
 | String | Condicional | 2 | 2 |
 
-**Regra:** Não deve ser preenchido se o campo [stForaArea](#10-stforaarea) = `true`. Caso contrário, o preenchimento é obrigatório.
+**Regra:** Não deve ser preenchido se o campo [stForaArea](#12-stforaarea) = `true`. Caso contrário, o preenchimento é obrigatório.
 
-#### \#10 stForaArea
+#### \#12 stForaArea
 Marcador que indica que o cidadão está fora da área.
 
 | Tipo | Obrigatório | Mínimo | Máximo |
 | ---- | ----------- | ------ | ------ |
 | Boolean | Não | - | - |
 
-#### \#11 tipoDeImovel
+#### \#13 tipoDeImovel
 Indica o tipo de imóvel do domicílio.
 
 | Tipo | Obrigatório | Mínimo | Máximo |
@@ -197,7 +222,7 @@ Indica o tipo de imóvel do domicílio.
 
 **Referência:** :link[tipoDeImovel]{id=dicionario anchor=tipodeimovel}.
 
-#### \#12 pesoAcompanhamentoNutricional
+#### \#14 pesoAcompanhamentoNutricional
 Peso do cidadão em Quilogramas.
 
 | Tipo | Obrigatório | Mínimo | Máximo |
@@ -209,10 +234,10 @@ Peso do cidadão em Quilogramas.
 * Apenas números e ponto (`.`);
 * Máximo de 3 casas decimais;
 * Valor mínimo 0.5 e máximo 500;
-* Não deve ser preenchido se o campo [tipoDeImovel](#11-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
-* Não deve ser preenchido caso o campo [desfecho](#8-desfecho) = `3` Ausente ou `2` Visita Recusada.
+* Não deve ser preenchido se o campo [tipoDeImovel](#13-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
+* Não deve ser preenchido caso o campo [desfecho](#10-desfecho) = `3` Ausente ou `2` Visita Recusada.
 
-#### \#13 alturaAcompanhamentoNutricional
+#### \#15 alturaAcompanhamentoNutricional
 Altura do cidadão em centímetros.
 
 | Tipo | Obrigatório | Mínimo | Máximo |
@@ -224,10 +249,10 @@ Altura do cidadão em centímetros.
 * Apenas números e ponto (`.`);
 * Máximo de 1 casa decimal;
 * Valor mínimo 20 e máximo 250;
-* Não deve ser preenchido se o campo [tipoDeImovel](#11-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
-* Não deve ser preenchido caso o campo [desfecho](#8-desfecho) = `3` Ausente ou `2` Visita Recusada.
+* Não deve ser preenchido se o campo [tipoDeImovel](#13-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
+* Não deve ser preenchido caso o campo [desfecho](#10-desfecho) = `3` Ausente ou `2` Visita Recusada.
 
-#### \#14 cpfCidadao
+#### \#16 cpfCidadao
 
 CPF do cidadão.
 
@@ -238,11 +263,11 @@ CPF do cidadão.
 **Regras:** 
 
 - Somente CPF válido será aceito;
-- Não deve ser preenchido se o campo [tipoDeImovel](#11-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
+- Não deve ser preenchido se o campo [tipoDeImovel](#13-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
 - Para visita periódica ou visita domiciliar para controle vetorial preencher este campo com o CPF do responsável familiar;
 - Não pode ser preenchido se o campo [cnsCidadao](#3-cnscidadao) for preenchido.
 
-#### \#15 pressaoSistolica
+#### \#17 pressaoSistolica
 
 Pressão sistólica do cidadão.
 
@@ -252,12 +277,12 @@ Pressão sistólica do cidadão.
 
 **Regras:** 
 
-- Caso este campo seja preenchido, torna-se obrigatório o preenchimento do campo [pressaoDiastolica](#16-pressaodiastolica);
+- Caso este campo seja preenchido, torna-se obrigatório o preenchimento do campo [pressaoDiastolica](#18-pressaodiastolica);
 - Valor mínimo 0 e máximo 999;
-- Não deve ser preenchido se o campo [tipoDeImovel](#11-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
-- Não deve ser preenchido caso o campo [desfecho](#8-desfecho) = `3` Ausente ou `2` Visita Recusada.
+- Não deve ser preenchido se o campo [tipoDeImovel](#13-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
+- Não deve ser preenchido caso o campo [desfecho](#10-desfecho) = `3` Ausente ou `2` Visita Recusada.
 
-#### \#16 pressaoDiastolica
+#### \#18 pressaoDiastolica
 
 Pressão diastólica do cidadão.
 
@@ -267,12 +292,12 @@ Pressão diastólica do cidadão.
 
 **Regras:** 
 
-- Caso este campo seja preenchido, torna-se obrigatório o preenchimento do campo [pressaoSistolica](#15-pressaosistolica).
+- Caso este campo seja preenchido, torna-se obrigatório o preenchimento do campo [pressaoSistolica](#17-pressaosistolica).
 - Valor mínimo 0 e máximo 999;
-- Não deve ser preenchido se o campo [tipoDeImovel](#11-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
-- Não deve ser preenchido caso o campo [desfecho](#8-desfecho) = `3` Ausente ou `2` Visita Recusada.
+- Não deve ser preenchido se o campo [tipoDeImovel](#13-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
+- Não deve ser preenchido caso o campo [desfecho](#10-desfecho) = `3` Ausente ou `2` Visita Recusada.
 
-#### \#17 temperatura
+#### \#19 temperatura
 Aferição de temperatura do cidadão.
 
 | Tipo | Obrigatório | Mínimo | Máximo |
@@ -283,10 +308,10 @@ Aferição de temperatura do cidadão.
 
 - Este campo só aceita valores entre 20 e 45;
 - Máximo de 1 casa decimal;
-- Não deve ser preenchido se o campo [tipoDeImovel](#11-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
-- Não deve ser preenchido caso o campo [desfecho](#8-desfecho) = `3` Ausente ou `2` Visita Recusada.
+- Não deve ser preenchido se o campo [tipoDeImovel](#13-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
+- Não deve ser preenchido caso o campo [desfecho](#10-desfecho) = `3` Ausente ou `2` Visita Recusada.
 
-#### \#18 glicemia
+#### \#20 glicemia
 Glicemia capilar do cidadão em mg/dL.
 
 | Tipo | Obrigatório | Mínimo | Máximo |
@@ -296,11 +321,11 @@ Glicemia capilar do cidadão em mg/dL.
 **Regras:** 
 
 - Este campo só aceita valores entre 0 e 800;
-- Caso este campo seja preenchido, torna-se obrigatório o preenchimento do campo [tipoGlicemia](#19-tipoglicemia);
-- Não deve ser preenchido se o campo [tipoDeImovel](#11-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
-- Não deve ser preenchido caso o campo [desfecho](#8-desfecho) = `3` Ausente ou `2` Visita Recusada.
+- Caso este campo seja preenchido, torna-se obrigatório o preenchimento do campo [tipoGlicemia](#21-tipoglicemia);
+- Não deve ser preenchido se o campo [tipoDeImovel](#13-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
+- Não deve ser preenchido caso o campo [desfecho](#10-desfecho) = `3` Ausente ou `2` Visita Recusada.
 
-#### \#19 tipoGlicemia
+#### \#21 tipoGlicemia
 Momento da coleta da glicemia capilar.
 
 | Tipo | Obrigatório | Mínimo | Máximo |
@@ -309,13 +334,13 @@ Momento da coleta da glicemia capilar.
 
 **Regras:** 
 
-- Caso este campo seja preenchido, torna-se obrigatório o preenchimento do campo [glicemia](#18-glicemia);
-- Não deve ser preenchido se o campo [tipoDeImovel](#11-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
-- Não deve ser preenchido caso o campo [desfecho](#8-desfecho) = `3` Ausente ou `2` Visita Recusada.
+- Caso este campo seja preenchido, torna-se obrigatório o preenchimento do campo [glicemia](#20-glicemia);
+- Não deve ser preenchido se o campo [tipoDeImovel](#13-tipodeimovel) = `02` comércio, `03` terreno baldio, `04` Ponto Estratégico, `05` Escola, `06` Creche, `12` Estabelecimento religioso ou `13` CASAI;
+- Não deve ser preenchido caso o campo [desfecho](#10-desfecho) = `3` Ausente ou `2` Visita Recusada.
 
 **Referência:** :link[TipoGlicemiaCapilar]{id=dicionario anchor=tipoglicemiacapilar}.
 
-#### \#20 latitude
+#### \#22 latitude
 
 Informação da latitude do imóvel onde a visita foi realizada.
 
@@ -325,10 +350,10 @@ Informação da latitude do imóvel onde a visita foi realizada.
 
 **Regras**
 
-- É de preenchimento obrigatório se o campo [longitude](#21-longitude) for preenchido;
+- É de preenchimento obrigatório se o campo [longitude](#23-longitude) for preenchido;
 - Os valores são limitados por -90 a 90 e apresentam até 8 casas decimais.
 
-#### \#21 longitude
+#### \#23 longitude
 
 Informação da longitude do imóvel onde a visita foi realizada.
 
@@ -338,10 +363,10 @@ Informação da longitude do imóvel onde a visita foi realizada.
 
 **Regras:**
 
-- É de preenchimento obrigatório se o campo [latitude](#20-latitude) for preenchido;
+- É de preenchimento obrigatório se o campo [latitude](#22-latitude) for preenchido;
 - Os valores são limitados por -180 a 180 e apresentam até 8 casas decimais.
 
-#### \#22 uuidOrigemCadastroDomiciliar
+#### \#24 uuidOrigemCadastroDomiciliar
 
 Código UUID Origem do registro de cadastro domiciliar onde a visita foi realizada.
 
@@ -353,33 +378,8 @@ Código UUID Origem do registro de cadastro domiciliar onde a visita foi realiza
 
 **Referência:** Para ver a referência sobre o UUID, acesse: [UUID Wikipedia](https://en.wikipedia.org/wiki/Universally_unique_identifier).
 
-#### \#23 ivcf
+#### \#25 ivcf
 
 <LediIvcfCampo />
 
 <LediIvcfSecao />
-
-#### \#24 stNaoPossuiCpf
-
-Marcador que indica que o CPF do cidadão não existe ou não está disponível no momento do cadastro.
-
-| Tipo | Obrigatório | Mínimo | Máximo |
-| ---- | ----------- | ------ | ------ |
-|Boolean | Não |- |- |
-
-#### \#25 justificativaNaoPossuiCpf
-
-Justificativa para o cidadão não possuir ou não informar CPF.
-
-| Tipo | Obrigatório | Mínimo | Máximo |
-| ---- | ----------- | ------ | ------ |
-|Long  | Condicional |- |- |
-
-**Regras:** 
-
-- É permitido o envio apenas de justificativas que constam na listagem de referência;
-- Não pode ser preenchido se o campo [stNaoPossuiCpf](#24-stnaopossuicpf) = `false`;
-- É obrigatório se o campo [stNaoPossuiCpf](#24-stnaopossuicpf) = `true`;
-- Não é validado se o campo [stNaoPossuiCpf](#24-stnaopossuicpf) = `null`.
-
-**Referências:** :link[justificativaNaoPossuiCpf]{id=dicionario anchor=justificativanaopossuicpf}.

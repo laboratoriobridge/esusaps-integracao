@@ -6,6 +6,7 @@ import remarkResolveDocLinks from './src/remark/resolveDocLinks';
 import remarkNumberedItems from './src/remark/numberedItems';
 import remarkDemoteNumberedHeadings from './src/remark/demoteNumberedHeadings';
 import remarkPageVariables from './src/remark/pageVariables';
+import remarkNoLiteralAutolinks from './src/remark/noLiteralAutolinks';
 import {
   COLLECTIONS,
   DEFAULT_COLLECTION,
@@ -46,8 +47,11 @@ function printIndexPlugin(): Plugin<unknown> {
 // a sintaxe `:link{...}`/`:nr` em nós de diretiva no mdast). Repetido em cada
 // instância de plugin-content-docs, já que o Docusaurus não tem um
 // `remarkPlugins` global — só por instância (docs/blog/pages).
+// remarkNoLiteralAutolinks vem antes do resolveDocLinks (ver o comentário
+// dele).
 const collectionRemarkPlugins = [
   remarkDirective,
+  remarkNoLiteralAutolinks,
   remarkDemoteNumberedHeadings,
   remarkResolveDocLinks,
   remarkNumberedItems,
@@ -60,6 +64,28 @@ const collectionRemarkPlugins = [
 // é o único ponto de extensão anterior a ele (ver @docusaurus/mdx-loader
 // processor.js).
 const beforeDefaultRemarkPlugins = [remarkPageVariables];
+
+// Este repositório publica o site na RAIZ do domínio (ver CNAME), mas também
+// congela cada versão liberada numa pasta própria (`v8.5/`, `v8.7/`, ... — as
+// mesmas que hoje guardam o HTML do Jekyll). Um build congelado precisa saber
+// o prefixo onde vai ser servido, então origem e prefixo vêm do ambiente, como
+// no esus-aps-doc. Os defaults são os da publicação atual: site na raiz.
+//
+// DOC_SITE_URL  origem do domínio publicado — vira canonical/sitemap/OG
+// DOC_BASE_URL  prefixo onde o site será servido, ex. `/v8.7/`
+const DOC_SITE_URL = process.env.DOC_SITE_URL ?? 'https://integracao.esusaps.bridge.ufsc.tech';
+
+// O Docusaurus exige baseUrl com barra no começo e no fim, e falha no build
+// com uma mensagem de schema pouco óbvia quando falta uma delas — normalizar
+// aqui evita que um `DOC_BASE_URL=v8.7` quebre o deploy só na hora do build.
+function normalizeBaseUrl(value: string | undefined): string {
+  if (!value) return '/';
+  const trimmed = value.trim();
+  if (trimmed === '' || trimmed === '/') return '/';
+  return `/${trimmed.replace(/^\/+/, '').replace(/\/+$/, '')}/`;
+}
+
+const DOC_BASE_URL = normalizeBaseUrl(process.env.DOC_BASE_URL);
 
 // Uma instância de plugin-content-docs por collection, exceto a default
 // (essa usa a instância do preset classic, configurada abaixo).
@@ -100,22 +126,40 @@ const config: Config = {
   // continuam usando o parser MDX de verdade.
   markdown: {
     format: 'detect',
+
+    // Link Markdown para arquivo .md/.mdx que não existe: erro, pelo mesmo
+    // motivo do onBrokenLinks abaixo (o padrão do Docusaurus é só avisar).
+    hooks: {
+      onBrokenMarkdownLinks: 'throw',
+    },
   },
 
-  // Domínio onde o site Jekyll está publicado hoje (ver CNAME na raiz do
-  // repositório) — usado como canonical/sitemap/OG.
-  url: 'https://integracao.esusaps.bridge.ufsc.tech',
-  baseUrl: '/',
+  // Ver DOC_SITE_URL/DOC_BASE_URL acima: o mesmo código é publicado na raiz
+  // do domínio e, a cada release, numa pasta `v<versão>` dele.
+  url: DOC_SITE_URL,
+  baseUrl: DOC_BASE_URL,
+
+  // O `future.v4` liga o "siteStorageNamespacing", que sufixa toda chave de
+  // localStorage com um hash de url+baseUrl (ver createSiteStorage em
+  // @docusaurus/core/lib/server/storage.js). Isso existe para isolar SITES
+  // DIFERENTES que dividem um domínio — aqui é o mesmo site publicado também
+  // em `v<versão>/`. Com o namespace ligado, cada pasta dessas ganharia um
+  // storage próprio: o tema escolhido na raiz não valeria em /v8.7/, nem a
+  // sidebar recolhida. Desligar devolve a chave sem sufixo (`theme`),
+  // compartilhada por todas.
+  storage: {
+    namespace: false,
+  },
 
   organizationName: 'laboratoriobridge',
   projectName: 'esusaps-integracao',
 
-  // 'warn' em vez de 'throw' porque o conteúdo referencia assets com
-  // extensões que o webpack do Docusaurus não empacota por padrão
-  // (ex. .xml/.xsd cru via link markdown comum) — não é erro de conteúdo.
-  // Links entre documentos, esses sim, já falham cedo: são resolvidos por
-  // id em src/remark/resolveDocLinks.ts, que roda em modo estrito.
-  onBrokenLinks: 'warn',
+  // Link interno quebrado derruba o build, como o html-proofer fazia no
+  // Jekyll (rake test) e como no esus-aps-doc. As exceções de lá não se
+  // aplicam aqui: :url_ignore listava só links externos (esses ficam com
+  // `npm run check:links`, que o Docusaurus não verifica), e :file_ignore
+  // ignorava a página "Gerar PDF" (pdf.html), que virou /print.
+  onBrokenLinks: 'throw',
 
   // Conteúdo Jekyll usa <a name="x"> (ou <legend id="x">) como alvo de
   // âncora em prosa, não heading — o checker do Docusaurus só reconhece
