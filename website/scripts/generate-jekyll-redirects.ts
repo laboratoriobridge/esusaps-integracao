@@ -43,11 +43,10 @@ const STATIC_REDIRECTS: Redirect[] = [
   // virou a busca local do @easyops-cn/docusaurus-search-local.
   {from: '/search.html', to: '/search'},
 
-  // Páginas que existem no site no ar mas já não existem no conteúdo atual
-  // do esus-aps-doc, porque foram renomeadas lá. Não dá pra derivar do
-  // conteúdo (o arquivo de origem não existe mais), mas a URL esteve no ar e
-  // tem sucessor documentado no changelog do DW, então o redirecionamento
-  // evita um 404 em link e favorito antigos.
+  // Páginas que estiveram no ar e já não existem no conteúdo do esus-aps-doc,
+  // porque foram renomeadas lá. Não dá pra derivar do conteúdo (o arquivo de
+  // origem não existe mais), mas o sucessor está documentado no changelog do
+  // DW, então o redirecionamento evita um 404 em link e favorito antigos.
   //
   // "até a versão 5.5.25 do e-SUS APS PEC existia uma seção denominada
   // 'Visualizações', que foi substituída pelo conceito de ODS"

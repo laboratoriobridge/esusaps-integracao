@@ -209,16 +209,20 @@ Em aberto antes do corte:
    `v<versão>`.
 4. **Congelar a versão atual** em `v850/` antes do corte, seguindo o passo 1
    do tutorial — o processo de versionamento não muda com o Docusaurus.
-5. **Sincronizar a partir da versão liberada.** O conteúdo em
-   `collections/` está no **LEDI 8.7.5**, vindo do HEAD da `producao`; o site
-   no ar publica a **8.5.0**. Estar à frente é o esperado (ver a seção de
-   sincronização acima) — no corte, trazer o conteúdo do ponto correspondente
-   à versão liberada e acertar `SITE_VERSION`.
-6. **Duas URLs no ar sem destino.** O esus-aps-doc removeu
-   `tb_fat_consolidado_cidadao_fai` e `tb_fat_cnslddo_ciddo_fai_cid`
-   ("Remoção das tabelas utilizadas pelos antigos relatórios operacionais",
-   no changelog do DW) sem indicar substituta, então
-   `/dw/fatos/atendimento_individual/tb_fat_consolidado_cidadao_fai.html` e
-   `…/tb_fat_cnslddo_ciddo_fai_cid.html` passam a dar 404. Decidir entre
-   deixar 404 (o que o Jekyll faria) ou mandar para
-   `/dw/principais_alteracoes_dw`, onde a remoção está documentada.
+5. **Sincronizar a partir da versão liberada.** O LEDI já bate: `collections/`
+   e o site no ar estão os dois na **8.7.5**. O DW, não — o conteúdo vindo do
+   HEAD da `producao` inclui a seção "Principais alterações da v.5.6.7 para a
+   v.5.6.8", e o PEC no ar é a **5.6.2**. É daí que vêm as tabelas
+   `tb_fat_problema_condicao`, `tb_mrt_*` novas e as remoções do item 6. Estar
+   à frente é o esperado (ver a seção de sincronização acima) — no corte,
+   trazer o conteúdo do ponto correspondente à versão liberada e acertar
+   `SITE_VERSION`.
+6. **Duas URLs no ar sem destino** (consequência direta do item 5). A seção
+   5.6.8 do changelog do DW anuncia a "Remoção das tabelas utilizadas pelos
+   antigos relatórios operacionais", e o esus-aps-doc já apagou as páginas de
+   `tb_fat_consolidado_cidadao_fai` e `tb_fat_cnslddo_ciddo_fai_cid` — mas o
+   site no ar, que publica a 5.6.2, ainda as serve e ainda as lista na sidebar.
+   Com o conteúdo sincronizado do HEAD, essas duas URLs dão 404; sincronizando
+   do ponto da versão liberada, elas voltam a existir e nenhuma URL fica
+   órfã. Decidido deixar dar 404 enquanto o conteúdo estiver à frente — é o
+   que o Jekyll faria ao publicar a versão que remove as páginas.
