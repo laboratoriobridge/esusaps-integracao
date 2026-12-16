@@ -10,7 +10,7 @@
   <meta name="description" content="1. Objetivo">
 
   <link rel="stylesheet" href="/css/main.css">
-  <link rel="canonical" href="http://0.0.0.0:4000/dw/fatos/atividade_coletiva/tb_fat_atvdd_coletiva_part.html">
+  <link rel="canonical" href="https://integracao.esusaps.bridge.ufsc.tech/dw/fatos/atividade_coletiva/tb_fat_atvdd_coletiva_part.html">
   <link rel="icon" type="image/png" href="/img/logo-esus.png">
 
   <script src="//code.jquery.com/jquery-3.1.0.min.js"></script>  
@@ -29,7 +29,7 @@
       <img src="/img/logo-esus.png" alt="e-SUS">
       <span class="title-text">Integração e-SUS APS PEC</span>
       
-        <span class="label">versão 8.5.0</span>
+        <span class="label">versão 8.7.5</span>
       
     </a>
 
@@ -184,7 +184,7 @@
     <p class="post-meta">
       <a class="btn" href="/pdf.html?include=/dw/fatos/atividade_coletiva/tb_fat_atvdd_coletiva_part.html"><i class="icon-pdf"></i> Gerar PDF desta página</a>
       
-        <span class="label" title="Data da última modificação">Alterado em 12/08/2026</span>
+        <span class="label" title="Data da última modificação">Alterado em 11/09/2026</span>
       
     </p>
   </header>
@@ -243,6 +243,11 @@
 <td>nu_cpf_participante</td>
 <td><a href="/ledi/documentacao/estrutura_arquivos/dicionario-fac.html#9-cpfparticipante">cpfParticipante</a></td>
 <td>CPF do participante</td>
+</tr>
+<tr>
+<td>st_nao_possui_cpf</td>
+<td><a href="/ledi/documentacao/estrutura_arquivos/dicionario-fac.html#10-stcidadaonaopossuicpf">stCidadaoNaoPossuiCpf</a></td>
+<td>Indica se o participante não possui CPF</td>
 </tr>
 </tbody></table>
 
@@ -305,6 +310,10 @@
 <td>co_dim_participante_sexo</td>
 <td>Código do sexo do participante. Campo <code>co_seq_dim_faixa_sexo</code> da <code>tb_dim_sexo</code></td>
 </tr>
+<tr>
+<td>co_dim_just_nao_possui_cpf</td>
+<td>Código da justificativa de não possuir CPF. Campo <code>co_seq_dim_just_nao_possui_cpf</code> da <code>tb_dim_just_nao_possui_cpf</code></td>
+</tr>
 </tbody></table>
 
 <h2 id="4-2-dimens-es-comuns-a-todas-as-tabelas-fato-da-atividade-coletiva">4.2 Dimensões comuns a todas as tabelas fato da atividade coletiva</h2>
@@ -321,7 +330,7 @@
 </tr>
 <tr>
 <td>co_dim_tipo_ficha</td>
-<td>Código de identificação do tipo de ficha. Campo <code>co_seq_dim_tipo_ficha</code> da <code>tb_dim_tipo_ficha</code></td>
+<td>Código de identificação do tipo de modelo de informação. Campo <code>co_seq_dim_tipo_ficha</code> da <code>tb_dim_tipo_ficha</code></td>
 </tr>
 <tr>
 <td>co_dim_profissional</td>
