@@ -113,8 +113,6 @@ daqui.
   "em aberto" — o modelo de `v<versão>` deste repositório é o mesmo problema.
 - Não existe `scripts/migrate-jekyll/`: a conversão de Liquid → MDX já foi
   feita no esus-aps-doc; aqui só se sincroniza o resultado.
-- O logo da navbar/favicon continua sendo o que está no ar
-  (`img/logo-esus.png` da raiz). O esus-aps-doc já trocou pelo logo novo.
 
 ## Comandos
 
