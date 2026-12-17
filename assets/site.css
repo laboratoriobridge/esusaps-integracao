@@ -1,0 +1,473 @@
+/*
+ * Estilo da landing da raiz do domínio. Intencionalmente sem build e sem
+ * dependência externa: é uma página estática publicada por rsync, fora do
+ * ciclo do Docusaurus.
+ * Paleta e tipografia acompanham o tema do site do Docusaurus para a
+ * transição da raiz para a doc não parecer troca de produto.
+ */
+
+:root {
+  --ground: #ffffff;
+  --surface: #ffffff;
+  --surface-sunk: #f4f6f9;
+  --ink: #2f3742;
+  --ink-soft: #56606e;
+  --muted: #78828f;
+  --rule: #e3e8ee;
+  --accent: #1f5fd0;
+  --accent-ink: #17458f;
+  --accent-soft: #eaf1fd;
+  --shadow: 0 1px 3px rgba(31, 41, 55, .06), 0 6px 18px -12px rgba(31, 41, 55, .25);
+  color-scheme: light;
+}
+
+/* Três estados, como no Docusaurus: sem `data-theme` no <html> vale a
+   preferência do sistema; com o atributo, vale a escolha explícita. O
+   :not([data-theme="light"]) faz a escolha "claro" ganhar de um sistema
+   escuro; o bloco [data-theme="dark"] faz "escuro" ganhar de um sistema
+   claro. O script no <head> do index.html normalmente já resolve tudo em
+   `data-theme`, mas a media query cobre o caso de JS desligado. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --ground: #10151c;
+    --surface: #171e28;
+    --surface-sunk: #1d2531;
+    --ink: #e6ebf2;
+    --ink-soft: #c3cddb;
+    --muted: #8d9bad;
+    --rule: #2a3442;
+    --accent: #74a6ff;
+    --accent-ink: #a8c6ff;
+    --accent-soft: #1a2740;
+    --shadow: 0 1px 3px rgba(0, 0, 0, .4), 0 6px 18px -12px rgba(0, 0, 0, .8);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ground: #10151c;
+  --surface: #171e28;
+  --surface-sunk: #1d2531;
+  --ink: #e6ebf2;
+  --ink-soft: #c3cddb;
+  --muted: #8d9bad;
+  --rule: #2a3442;
+  --accent: #74a6ff;
+  --accent-ink: #a8c6ff;
+  --accent-soft: #1a2740;
+  --shadow: 0 1px 3px rgba(0, 0, 0, .4), 0 6px 18px -12px rgba(0, 0, 0, .8);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+
+/* ---------- cabeçalho ---------- */
+
+.site-head {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: 1.75rem 0;
+}
+
+.site-head img {
+  width: 54px;
+  height: 48px;
+  flex: none;
+}
+
+.site-head h1 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  letter-spacing: -.005em;
+}
+
+.site-head a {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.theme-toggle {
+  margin-left: auto;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: none;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  background: var(--surface-sunk);
+  border-color: var(--rule);
+}
+
+.theme-toggle svg { display: block; }
+
+/* Só o ícone do modo ativo aparece; os outros dois ficam fora do fluxo.
+   Trocar por CSS, e não removendo nós, mantém o botão do mesmo tamanho e
+   evita reflow ao alternar. */
+.theme-toggle svg { display: none; }
+:root[data-theme-choice="system"] .theme-toggle .icon-system,
+:root[data-theme-choice="light"] .theme-toggle .icon-light,
+:root[data-theme-choice="dark"] .theme-toggle .icon-dark { display: block; }
+
+/* Sem JS nenhum atributo é escrito: mostra o ícone de sistema, que é o
+   comportamento real da página nesse caso. */
+:root:not([data-theme-choice]) .theme-toggle .icon-system { display: block; }
+
+/* ---------- landing ---------- */
+
+.lede {
+  max-width: 42rem;
+  margin: 0 0 2.25rem;
+  color: var(--ink-soft);
+}
+
+.current {
+  display: block;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 6px;
+  box-shadow: var(--shadow);
+  padding: 1.5rem 1.75rem;
+  text-decoration: none;
+  color: inherit;
+  transition: box-shadow .15s ease, transform .15s ease;
+}
+
+.current:hover,
+.current:focus-visible {
+  box-shadow: 0 2px 6px rgba(31, 41, 55, .08), 0 12px 28px -14px rgba(31, 41, 55, .35);
+  transform: translateY(-1px);
+}
+
+.current .tag {
+  display: block;
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.current .num {
+  display: block;
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--accent);
+  line-height: 1.2;
+  margin-top: .15rem;
+}
+
+.current .desc {
+  display: block;
+  color: var(--ink-soft);
+  font-size: .95rem;
+  margin-top: .35rem;
+}
+
+.also {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+}
+
+.also-item {
+  display: flex;
+  align-items: baseline;
+  gap: .6rem;
+  background: var(--surface-sunk);
+  border-radius: 6px;
+  padding: .95rem 1.25rem;
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: 500;
+  border: 1px solid transparent;
+}
+
+.also-item:hover,
+.also-item:focus-visible {
+  border-color: var(--rule);
+}
+
+.also-item small {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.site-foot {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: .82rem;
+}
+
+a:focus-visible,
+.current:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .current { transition: none; }
+  .current:hover, .current:focus-visible { transform: none; }
+}
+
+/* ---------- histórico de versões ---------- */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.voltar {
+  display: inline-block;
+  color: var(--muted);
+  font-size: .9rem;
+  text-decoration: none;
+  margin-bottom: .5rem;
+}
+
+.voltar:hover { color: var(--accent); }
+
+.page-title {
+  margin: 0 0 .5rem;
+  font-size: 1.75rem;
+  font-weight: 600;
+  letter-spacing: -.01em;
+}
+
+.hist-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem;
+  margin: 0 0 1.5rem;
+}
+
+.hist-busca {
+  flex: 1 1 18rem;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 0 .75rem;
+  color: var(--muted);
+}
+
+.hist-busca:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.hist-busca input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  padding: .6rem 0;
+}
+
+.hist-acoes {
+  display: flex;
+  gap: .5rem;
+}
+
+.botao {
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: .88rem;
+  padding: .5rem .85rem;
+  cursor: pointer;
+}
+
+.botao:hover {
+  background: var(--surface-sunk);
+  color: var(--ink);
+}
+
+.hist-vazio {
+  color: var(--muted);
+  margin: 1rem 0;
+}
+
+/* Linha de versão (6.x, 5.x...): o cartão de fora. */
+.linha {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  margin-bottom: 1rem;
+}
+
+.linha > summary,
+.minor > summary {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .25rem .75rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.linha > summary::-webkit-details-marker,
+.minor > summary::-webkit-details-marker { display: none; }
+
+/* Seta própria, girando ao abrir: a nativa varia demais entre navegadores. */
+.linha > summary::before,
+.minor > summary::before {
+  content: "";
+  flex: none;
+  align-self: center;
+  width: .45rem;
+  height: .45rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform .15s ease;
+  color: var(--muted);
+  margin-right: .15rem;
+}
+
+.linha[open] > summary::before,
+.minor[open] > summary::before { transform: rotate(45deg); }
+
+.linha > summary {
+  padding: 1.1rem 1.5rem;
+}
+
+.linha-nome {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.linha-meta,
+.minor-meta {
+  color: var(--muted);
+  font-size: .88rem;
+}
+
+.linha-corpo {
+  padding: 0 1.5rem 1.1rem;
+}
+
+/* Minor (5.4, 5.3...): faixa dentro da linha. */
+.minor {
+  border-top: 1px solid var(--rule);
+}
+
+.minor > summary {
+  padding: .8rem 0;
+}
+
+.minor-nome {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.minor > summary:hover .minor-nome,
+.linha > summary:hover .linha-nome { text-decoration: underline; }
+
+.patches {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr));
+  gap: .5rem;
+}
+
+.minor .patches { padding-left: 1.35rem; }
+
+.patches-diretas { padding-top: .25rem; }
+
+.patch a {
+  display: block;
+  text-align: center;
+  padding: .45rem .5rem;
+  border-radius: 6px;
+  background: var(--surface-sunk);
+  border: 1px solid transparent;
+  color: var(--accent);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+}
+
+.patch a:hover,
+.patch a:focus-visible {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* "Última atualização do branch" é texto, não número: ocupa duas colunas e
+   fica visualmente secundária. */
+.patch-branch { grid-column: span 2; }
+
+.patch-branch a {
+  background: none;
+  border: 1px dashed var(--rule);
+  color: var(--ink-soft);
+  font-weight: 400;
+  font-size: .9rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .linha > summary::before,
+  .minor > summary::before { transition: none; }
+}
+
+/* Site de integração: o item "Em construção" começa escondido (não há pasta
+   /producao/ aqui), e o display: flex dos itens venceria o atributo hidden. */
+[hidden] {
+  display: none !important;
+}

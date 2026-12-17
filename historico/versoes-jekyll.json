@@ -1,0 +1,448 @@
+{
+  "_comentario": "Versões em Jekyll do site de integração (LEDI APS 2.0 a 8.7.4), cada uma congelada na pasta /vXXX/ da raiz. Lista congelada: a 8.7.5 foi a primeira publicada no Docusaurus (ver /versions.json).",
+  "linhas": [
+    {
+      "linha": "8.x",
+      "minors": [
+        {
+          "minor": "8.7",
+          "patches": [
+            {
+              "label": "8.7.4",
+              "href": "/v874/"
+            },
+            {
+              "label": "8.7.0",
+              "href": "/v870/"
+            }
+          ]
+        },
+        {
+          "minor": "8.5",
+          "patches": [
+            {
+              "label": "8.5.0",
+              "href": "/v850/"
+            }
+          ]
+        },
+        {
+          "minor": "8.4",
+          "patches": [
+            {
+              "label": "8.4.2",
+              "href": "/v842/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "linha": "7.x",
+      "minors": [
+        {
+          "minor": "7.4",
+          "patches": [
+            {
+              "label": "7.4.2",
+              "href": "/v742/"
+            },
+            {
+              "label": "7.4.1",
+              "href": "/v741/"
+            },
+            {
+              "label": "7.4.0",
+              "href": "/v740/"
+            }
+          ]
+        },
+        {
+          "minor": "7.3",
+          "patches": [
+            {
+              "label": "7.3.7",
+              "href": "/v737/"
+            },
+            {
+              "label": "7.3.6",
+              "href": "/v736/"
+            },
+            {
+              "label": "7.3.5",
+              "href": "/v735/"
+            },
+            {
+              "label": "7.3.4",
+              "href": "/v734/"
+            },
+            {
+              "label": "7.3.3",
+              "href": "/v733/"
+            },
+            {
+              "label": "7.3.2",
+              "href": "/v732/"
+            },
+            {
+              "label": "7.3.1",
+              "href": "/v731/"
+            },
+            {
+              "label": "7.3.0",
+              "href": "/v730/"
+            }
+          ]
+        },
+        {
+          "minor": "7.2",
+          "patches": [
+            {
+              "label": "7.2.3",
+              "href": "/v723/"
+            },
+            {
+              "label": "7.2.2",
+              "href": "/v722/"
+            },
+            {
+              "label": "7.2.1",
+              "href": "/v721/"
+            },
+            {
+              "label": "7.2.0",
+              "href": "/v720/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "linha": "6.x",
+      "minors": [
+        {
+          "minor": "6.3",
+          "patches": [
+            {
+              "label": "6.3.9",
+              "href": "/v639/"
+            },
+            {
+              "label": "6.3.8",
+              "href": "/v638/"
+            },
+            {
+              "label": "6.3.7",
+              "href": "/v637/"
+            },
+            {
+              "label": "6.3.5",
+              "href": "/v635/"
+            },
+            {
+              "label": "6.3.4",
+              "href": "/v634/"
+            },
+            {
+              "label": "6.3.3",
+              "href": "/v633/"
+            },
+            {
+              "label": "6.3.2",
+              "href": "/v632/"
+            },
+            {
+              "label": "6.3.0",
+              "href": "/v630/"
+            }
+          ]
+        },
+        {
+          "minor": "6.2",
+          "patches": [
+            {
+              "label": "6.2.0",
+              "href": "/v620/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "linha": "5.x",
+      "minors": [
+        {
+          "minor": "5.6",
+          "patches": [
+            {
+              "label": "5.6.4",
+              "href": "/v564/"
+            },
+            {
+              "label": "5.6.3",
+              "href": "/v563/"
+            },
+            {
+              "label": "5.6.2",
+              "href": "/v562/"
+            },
+            {
+              "label": "5.6.1",
+              "href": "/v561/"
+            },
+            {
+              "label": "5.6.0",
+              "href": "/v560/"
+            }
+          ]
+        },
+        {
+          "minor": "5.5",
+          "patches": [
+            {
+              "label": "5.5.0",
+              "href": "/v550/"
+            }
+          ]
+        },
+        {
+          "minor": "5.4",
+          "patches": [
+            {
+              "label": "5.4.0",
+              "href": "/v540/"
+            }
+          ]
+        },
+        {
+          "minor": "5.3",
+          "patches": [
+            {
+              "label": "5.3.0",
+              "href": "/v530/"
+            }
+          ]
+        },
+        {
+          "minor": "5.2",
+          "patches": [
+            {
+              "label": "5.2.0",
+              "href": "/v520/"
+            }
+          ]
+        },
+        {
+          "minor": "5.0",
+          "patches": [
+            {
+              "label": "5.0.5",
+              "href": "/v505/"
+            },
+            {
+              "label": "5.0.4",
+              "href": "/v504/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "linha": "4.x",
+      "minors": [
+        {
+          "minor": "4.4",
+          "patches": [
+            {
+              "label": "4.4.3",
+              "href": "/v443/"
+            },
+            {
+              "label": "4.4.2",
+              "href": "/v442/"
+            },
+            {
+              "label": "4.4.1",
+              "href": "/v441/"
+            },
+            {
+              "label": "4.4.0",
+              "href": "/v440/"
+            }
+          ]
+        },
+        {
+          "minor": "4.3",
+          "patches": [
+            {
+              "label": "4.3.9",
+              "href": "/v439/"
+            },
+            {
+              "label": "4.3.8",
+              "href": "/v438/"
+            },
+            {
+              "label": "4.3.7",
+              "href": "/v437/"
+            },
+            {
+              "label": "4.3.6",
+              "href": "/v436/"
+            },
+            {
+              "label": "4.3.5",
+              "href": "/v435/"
+            },
+            {
+              "label": "4.3.4",
+              "href": "/v434/"
+            },
+            {
+              "label": "4.3.3",
+              "href": "/v433/"
+            },
+            {
+              "label": "4.3.2",
+              "href": "/v432/"
+            },
+            {
+              "label": "4.3.1",
+              "href": "/v431/"
+            }
+          ]
+        },
+        {
+          "minor": "4.2",
+          "patches": [
+            {
+              "label": "4.2.3",
+              "href": "/v423/"
+            },
+            {
+              "label": "4.2.1",
+              "href": "/v421/"
+            },
+            {
+              "label": "4.2.0",
+              "href": "/v420/"
+            }
+          ]
+        },
+        {
+          "minor": "4.1",
+          "patches": [
+            {
+              "label": "4.1.4",
+              "href": "/v414/"
+            },
+            {
+              "label": "4.1.3",
+              "href": "/v413/"
+            },
+            {
+              "label": "4.1.2",
+              "href": "/v412/"
+            }
+          ]
+        },
+        {
+          "minor": "4.0",
+          "patches": [
+            {
+              "label": "4.0.4",
+              "href": "/v404/"
+            },
+            {
+              "label": "4.0.3",
+              "href": "/v403/"
+            },
+            {
+              "label": "4.0.2",
+              "href": "/v402/"
+            },
+            {
+              "label": "4.0.1",
+              "href": "/v401/"
+            },
+            {
+              "label": "4.0.0",
+              "href": "/v400/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "linha": "3.x",
+      "minors": [
+        {
+          "minor": "3.2",
+          "patches": [
+            {
+              "label": "3.2.4",
+              "href": "/v324/"
+            },
+            {
+              "label": "3.2.2",
+              "href": "/v322/"
+            },
+            {
+              "label": "3.2.1",
+              "href": "/v321/"
+            }
+          ]
+        },
+        {
+          "minor": "3.0",
+          "patches": [
+            {
+              "label": "3.0.1",
+              "href": "/v301/"
+            },
+            {
+              "label": "3.0.0",
+              "href": "/v300/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "linha": "2.x",
+      "minors": [
+        {
+          "minor": "2.2",
+          "patches": [
+            {
+              "label": "2.2.0",
+              "href": "/v220/"
+            }
+          ]
+        },
+        {
+          "minor": "2.1",
+          "patches": [
+            {
+              "label": "2.1.1",
+              "href": "/v211/"
+            },
+            {
+              "label": "2.1.0",
+              "href": "/v210/"
+            }
+          ]
+        },
+        {
+          "minor": "2.0",
+          "patches": [
+            {
+              "label": "2.0",
+              "href": "/v20/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,753 @@
+<!doctype html><html lang=en dir=ltr class="docs-wrapper plugin-docs plugin-id-ledi docs-version-current docs-doc-page docs-doc-id-documentacao/estrutura_arquivos/dicionario-fad" data-has-hydrated=false><head><meta charset=UTF-8><meta name=generator content="Docusaurus v3.10.2"><title data-rh=true>Modelo de Informação de Atendimento Domiciliar | Integração e-SUS APS</title><meta data-rh=true name=viewport content="width=device-width, initial-scale=1.0"/><meta data-rh=true name=twitter:card content=summary_large_image /><meta data-rh=true property=og:image content=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/img/bridge-logo-lg.png /><meta data-rh=true name=twitter:image content=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/img/bridge-logo-lg.png /><meta data-rh=true property=og:url content=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fad /><meta data-rh=true property=og:locale content=en /><meta data-rh=true name=docusaurus_locale content=en /><meta data-rh=true name=docsearch:language content=en /><meta data-rh=true name=docusaurus_version content=current /><meta data-rh=true name=docusaurus_tag content=docs-ledi-current /><meta data-rh=true name=docsearch:version content=current /><meta data-rh=true name=docsearch:docusaurus_tag content=docs-ledi-current /><meta data-rh=true property=og:title content="Modelo de Informação de Atendimento Domiciliar | Integração e-SUS APS"/><meta data-rh=true name=description content=FichaAtendimentoDomiciliarMaster /><meta data-rh=true property=og:description content=FichaAtendimentoDomiciliarMaster /><link data-rh=true rel=icon href=/8.7/8.7.5/img/logo-esus.png /><link data-rh=true rel=canonical href=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fad /><link data-rh=true rel=alternate href=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fad hreflang=en /><link data-rh=true rel=alternate href=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fad hreflang=x-default /><script data-rh=true type=application/ld+json>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/","name":"LEDI","position":1},{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/","name":"Layout e-SUS APS de Dados e Interface Versão 8.7.5","position":2},{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/","name":"Estrutura dos arquivos (Modelos de informação)","position":3},{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fad","name":"Atendimento Domiciliar","position":4}]}</script><link rel=stylesheet href=/8.7/8.7.5/assets/css/styles.8a5a9124.css /><script src=/8.7/8.7.5/assets/js/runtime~main.e4eeff56.js defer></script><script src=/8.7/8.7.5/assets/js/main.ebac97e3.js defer></script></head><body><svg style="display: none;"><defs>
+<symbol id=theme-svg-external-link viewBox="0 0 24 24"><path fill=currentColor d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{for(var[t,e]of new URLSearchParams(window.location.search).entries())if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id=__docusaurus><link rel=preload as=image href=/8.7/8.7.5/img/logo-esus.png /><div role=region aria-label="Skip to main content"><a class=skipToContent_fXgn href=#__docusaurus_skipToContent_fallback>Skip to main content</a></div><nav aria-label=Main class="theme-layout-navbar navbar navbar--fixed-top"><div class=navbar__inner><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded=false class="navbar__toggle clean-btn" type=button><svg width=30 height=30 viewBox="0 0 30 30" aria-hidden=true><path stroke=currentColor stroke-linecap=round stroke-miterlimit=10 stroke-width=2 d="M4 7h22M4 15h22M4 23h22"/></svg></button><a class=navbar__brand href=/8.7/8.7.5/><div class=navbar__logo><img src=/8.7/8.7.5/img/logo-esus.png alt="e-SUS APS" class="themedComponent_mlkZ themedComponent--light_NVdE"/><img src=/8.7/8.7.5/img/logo-esus.png alt="e-SUS APS" class="themedComponent_mlkZ themedComponent--dark_xIcU"/></div><b class="navbar__title text--truncate">Integração</b></a><a aria-current=page class="navbar__item navbar__link navbar__link--active" href=/8.7/8.7.5/ledi/>LEDI</a><a class="navbar__item navbar__link" href=/8.7/8.7.5/dw/>DW PEC</a><a class="navbar__item navbar__link" href=/8.7/8.7.5/sistemas_externos/>Sistemas externos</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="navbar__item dropdown dropdown--hoverable dropdown--right"><a href=# aria-haspopup=true aria-expanded=false role=button class=navbar__link>8.7.5</a><ul class=dropdown__menu><li class=""><a class="dropdown__link dropdown__link--active" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fad>8.7.5</a><li class=""><hr class=dropdown-separator><li class=""><a class=dropdown__link href=/historico/>Ver versões anteriores</a></ul></div><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type=button disabled title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill=currentColor d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill=currentColor d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill=currentColor d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"/></svg></button></div><div class=navbarSearchContainer_Bca1><div class="navbar__search searchBarContainer_NW3z" dir=ltr><input placeholder=Search aria-label=Search class="navbar__search-input searchInput_YFbd" value="" /><div class="loadingRing_RJI3 searchBarLoadingRing_YnHq"><div></div><div></div><div></div><div></div></div></div></div></div></div><div role=presentation class=navbar-sidebar__backdrop></div></nav><div id=__docusaurus_skipToContent_fallback class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class=docsWrapper_hBAB><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type=button></button><div class=docRoot_UBD9><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class=sidebarViewport_aRkj><div class=sidebar_njMd><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" href=/8.7/8.7.5/ledi/><span class=categoryLinkLabel_W154>Layout e-SUS APS de Dados e Interface</span></a><button aria-label="Collapse sidebar category 'Layout e-SUS APS de Dados e Interface'" aria-expanded=true type=button class="clean-btn menu__caret"></button></div><ul class=menu__list><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" tabindex=0 href=/8.7/8.7.5/ledi/documentacao/><span class=categoryLinkLabel_W154>Layout e-SUS APS de Dados e Interface Versão 8.7.5</span></a><button aria-label="Collapse sidebar category 'Layout e-SUS APS de Dados e Interface Versão 8.7.5'" aria-expanded=true type=button class="clean-btn menu__caret"></button></div><ul class=menu__list><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/><span class=categoryLinkLabel_W154>Estrutura dos arquivos (Modelos de informação)</span></a><button aria-label="Collapse sidebar category 'Estrutura dos arquivos (Modelos de informação)'" aria-expanded=true type=button class="clean-btn menu__caret"></button></div><ul class=menu__list><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/camada-transporte><span class=linkLabel_WmDU>Camada de Transporte de Dados</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport><span class=linkLabel_WmDU>Cabeçalho (headerTransport)</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fci><span class=linkLabel_WmDU>Cadastro Individual</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fcd><span class=linkLabel_WmDU>Cadastro Domiciliar e Territorial</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fai><span class=linkLabel_WmDU>Atendimento Individual</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fao><span class=linkLabel_WmDU>Atendimento Odontológico Individual</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fac><span class=linkLabel_WmDU>Atividade Coletiva</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fp><span class=linkLabel_WmDU>Procedimentos</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fvd><span class=linkLabel_WmDU>Visita Domiciliar e Territorial</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-mca><span class=linkLabel_WmDU>Marcadores de Consumo Alimentar</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fae><span class=linkLabel_WmDU>Avaliação de Elegibilidade</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class="menu__link menu__link--active" aria-current=page tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fad><span class=linkLabel_WmDU>Atendimento Domiciliar</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fczm><span class=linkLabel_WmDU>Complementar - Síndrome Neurológica por Zika / Microcefalia</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fv><span class=linkLabel_WmDU>Vacinação</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fcc><span class=linkLabel_WmDU>Cuidado Compartilhado</span></a></ul><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex=0 href=/8.7/8.7.5/ledi/documentacao/referencias/><span class=categoryLinkLabel_W154>Referências</span></a><button aria-label="Expand sidebar category 'Referências'" aria-expanded=false type=button class="clean-btn menu__caret"></button></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex=0 href=/8.7/8.7.5/ledi/documentacao/regras/><span class=categoryLinkLabel_W154>Regras</span></a><button aria-label="Expand sidebar category 'Regras'" aria-expanded=false type=button class="clean-btn menu__caret"></button></div><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/api_transmissao/api_transmissao_registro_LEDI><span class=linkLabel_WmDU>API para transmissão de registros no formato LEDI</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/thrift-xsd><span class=linkLabel_WmDU>Registros Thrift / XSD por Modelo de Informação</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/principais_alteracoes><span class=linkLabel_WmDU>Principais alterações entre versões recentes</span></a></ul></ul></ul></nav></div></div></aside><main class=docMainContainer_TBSr><div class="container padding-top--md padding-bottom--lg"><div class=row><div class="col docItemCol_VOVn"><div class=docItemContainer_Djhp><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Alpn" aria-label=Breadcrumbs><ul class=breadcrumbs><li class=breadcrumbs__item><a aria-label="Home page" class=breadcrumbs__link href=/8.7/8.7.5/><svg viewBox="0 0 24 24" class=breadcrumbHomeIcon_xK9p><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill=currentColor /></svg></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/integracao><span>Integração e-SUS APS</span></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/ledi/><span>LEDI</span></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/ledi/documentacao/><span>Layout e-SUS APS de Dados e Interface Versão 8.7.5</span></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/><span>Estrutura dos arquivos (Modelos de informação)</span></a><li class="breadcrumbs__item breadcrumbs__item--active"><span class=breadcrumbs__link>Atendimento Domiciliar</span></ul></nav><div class="printMenu_uQfa print-menu"><button type=button class=printMenuButton_MNWu aria-haspopup=menu aria-expanded=false>Imprimir ▾</button></div><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type=button class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>Modelo de Informação de Atendimento Domiciliar</h1></header><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=fichaatendimentodomiciliarmaster>FichaAtendimentoDomiciliarMaster<a href=#fichaatendimentodomiciliarmaster class=hash-link aria-label="Direct link to FichaAtendimentoDomiciliarMaster" title="Direct link to FichaAtendimentoDomiciliarMaster" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1uuidficha>#1	uuidFicha<a href=#1uuidficha class=hash-link aria-label="Direct link to #1	uuidFicha" title="Direct link to #1	uuidFicha" translate=no>​</a></h4>
+<p>Código UUID para identificar o registro na base de dados nacional.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Sim<td>36<td>44</table>
+<p><strong>Regra:</strong> É recomendado concatenar o CNES na frente do UUID, de modo que os 7 dígitos (CNES) + 1 de hífen somados aos 36 (32 caracteres + 4 hífen) do UUID são a limitação de 44 bytes do campo.</p>
+<p><strong>Referência:</strong> Formato canônico.	Para ver a referência sobre o UUID, acesse: <a href=https://en.wikipedia.org/wiki/Universally_unique_identifier target=_blank rel="noopener noreferrer" class="">UUID Wikipedia</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2tpcdsorigem>#2	tpCdsOrigem<a href=#2tpcdsorigem class=hash-link aria-label="Direct link to #2	tpCdsOrigem" title="Direct link to #2	tpCdsOrigem" translate=no>​</a></h4>
+<p>Tipo de origem dos dados do registro.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Sim<td>1<td>1</table>
+<p>Observação: Utilizar valor 3 (sistemas terceiros).</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=3atendimentosdomiciliares>#3	atendimentosDomiciliares<a href=#3atendimentosdomiciliares class=hash-link aria-label="Direct link to #3	atendimentosDomiciliares" title="Direct link to #3	atendimentosDomiciliares" translate=no>​</a></h4>
+<p>Lista dos atendimentos realizados pelo profissional.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;FichaAtendimentoDomiciliarChild><td>Sim<td>0<td>99</table>
+<p><strong>Referência:</strong> <a href=#fichaatendimentodomiciliarchild class="">FichaAtendimentoDomiciliarChild</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=4headertransport>#4	headerTransport<a href=#4headertransport class=hash-link aria-label="Direct link to #4	headerTransport" title="Direct link to #4	headerTransport" translate=no>​</a></h4>
+<p>Profissionais que realizaram o atendimento.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>VariasLotacoesHeader<td>Sim<td>-<td>-</table>
+<p><strong>Regra:</strong> Somente as CBOs apresentadas na <a class="" href=/8.7/8.7.5/ledi/documentacao/regras/grupo_cbo#modelo-de-informa%C3%A7%C3%A3o-de-atendimento-domiciliar>Tabela 10 - CBOs que podem registrar o Modelo de Informação de Atendimento Domiciliar</a> podem ser adicionadas no campo CBO do profissional principal.</p>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#variaslotacoesheader>VariasLotacoesHeader</a>.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=fichaatendimentodomiciliarchild>FichaAtendimentoDomiciliarChild<a href=#fichaatendimentodomiciliarchild class=hash-link aria-label="Direct link to FichaAtendimentoDomiciliarChild" title="Direct link to FichaAtendimentoDomiciliarChild" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1turno>#1	turno<a href=#1turno class=hash-link aria-label="Direct link to #1	turno" title="Direct link to #1	turno" translate=no>​</a></h4>
+<p>Código do turno onde aconteceu o atendimento.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#turno>Turno</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2cnscidadao>#2	cnsCidadao<a href=#2cnscidadao class=hash-link aria-label="Direct link to #2	cnsCidadao" title="Direct link to #2	cnsCidadao" translate=no>​</a></h4>
+<p>CNS do cidadão que recebeu atendimento.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Não<td>15<td>15</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Validado pelo algoritmo;</li>
+<li class="">Não pode ser preenchido se o campo <a href=#12-cpfcidadao class="">cpfCidadao</a> for preenchido.</li>
+</ul>
+<p><strong>Referência:</strong> O algoritmo de validação está presente em <a class="" href=/8.7/8.7.5/ledi/documentacao/regras/algoritmo_CNS>Validar CNS</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=3datanascimento>#3	dataNascimento<a href=#3datanascimento class=hash-link aria-label="Direct link to #3	dataNascimento" title="Direct link to #3	dataNascimento" translate=no>​</a></h4>
+<p>Data de nascimento do cidadão.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Regra:</strong> Não pode ser posterior à <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#5-dataatendimento>dataAtendimento</a> e anterior à 130 anos a partir da <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#5-dataatendimento>dataAtendimento</a>.</p>
+<p><strong>Referência:</strong> A data deve ser apresentada seguindo o padrão <a href=https://pt.wikipedia.org/wiki/Era_Unix target=_blank rel="noopener noreferrer" class="">Epoch</a>, convertido em milissegundos . Para realizar a conversão, pode ser utilizado o conversor <a href=https://www.epochconverter.com/ target=_blank rel="noopener noreferrer" class="">Epoch Converter</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=4sexo>#4	sexo<a href=#4sexo class=hash-link aria-label="Direct link to #4	sexo" title="Direct link to #4	sexo" translate=no>​</a></h4>
+<p>Código do sexo do cidadão.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Referência:</strong>	<a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#sexo>Sexo</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=5localdeatendimento>#5	localDeAtendimento<a href=#5localdeatendimento class=hash-link aria-label="Direct link to #5	localDeAtendimento" title="Direct link to #5	localDeAtendimento" translate=no>​</a></h4>
+<p>Código do local onde o atendimento foi realizado.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#localdeatendimento>LocalDeAtendimento</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=6atencaodomiciliarmodalidade>#6	atencaoDomiciliarModalidade<a href=#6atencaodomiciliarmodalidade class=hash-link aria-label="Direct link to #6	atencaoDomiciliarModalidade" title="Direct link to #6	atencaoDomiciliarModalidade" translate=no>​</a></h4>
+<p>Código da modalidade AD do cidadão atendido.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Apenas as opções <code>1</code>, <code>2</code> e <code>3</code> são aceitas;</li>
+<li class="">Não pode ser preenchido se o campo <a href=#7tipoatendimento class="">tipoAtendimento</a> = <code>9 - Visita domiciliar pós-óbito</code>.</li>
+</ul>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#modalidadead>ModalidadeAD</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=7tipoatendimento>#7	tipoAtendimento<a href=#7tipoatendimento class=hash-link aria-label="Direct link to #7	tipoAtendimento" title="Direct link to #7	tipoAtendimento" translate=no>​</a></h4>
+<p>Código do tipo de atendimento.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Regra:</strong> Apenas as opções <code>7</code>, <code>8</code> ou <code>9</code> são aceitas.</p>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#tipodeatendimento>TipoDeAtendimento</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=8condicoesavaliadas>#8	condicoesAvaliadas<a href=#8condicoesavaliadas class=hash-link aria-label="Direct link to #8	condicoesAvaliadas" title="Direct link to #8	condicoesAvaliadas" translate=no>​</a></h4>
+<p>Condições avaliadas do cidadão.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;Long><td>Não<td>0<td>24</table>
+<p><strong>Regra:</strong> Não pode ser preenchido se o campo <a href=#7tipoatendimento class="">tipoAtendimento</a> = <code>9 - Visita domiciliar pós-óbito</code>.</p>
+<p><strong>Referência:</strong> <a href=#condi%C3%A7%C3%B5es-avaliadas class="">Condições Avaliadas</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=9-problemascondicoes>#9 problemasCondicoes<a href=#9-problemascondicoes class=hash-link aria-label="Direct link to #9 problemasCondicoes" title="Direct link to #9 problemasCondicoes" translate=no>​</a></h4>
+<p>Situações de saúde avaliadas no atendimento.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>problemacondicao<td>Sim<td>1<td>-</table>
+<p><strong>Referência:</strong> <a href=#problemacondicao class="">problemacondicao</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=10-procedimentos>#10 procedimentos<a href=#10-procedimentos class=hash-link aria-label="Direct link to #10 procedimentos" title="Direct link to #10 procedimentos" translate=no>​</a></h4>
+<p>Código dos procedimentos registrados no atendimento.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;String><td>Não<td>0<td>30</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não dever ser preenchido se o campo <a href=#7tipoatendimento class="">tipoAtendimento</a> = <code>9 - Visita domiciliar pós-óbito</code>;</li>
+<li class="">Não pode conter procedimentos repetidos;</li>
+<li class="">Podem ser informados os procedimentos pertencentes aos grupos <code>01 - Ações de promoção e prevenção em saúde</code>, <code>02 - Procedimentos com finalidade diagnóstica</code>, <code>03 - Procedimentos clínicos</code>, <code>04 - Procedimentos cirúrgicos</code> ou ao subgrupo <code>04 - Telessaúde</code>, pertencente ao grupo <code>08 - Ações complementares da atenção à saúde</code>;</li>
+<li class="">Não pode ser preenchido com o procedimento <code>03.01.05.010-4 - Visita domiciliar pós-óbito</code>. Esta informação deve ser registrada através do campo <a href=#7tipoatendimento class="">tipoAtendimento</a>, opção <code>9 - Visita domiciliar pós-óbito</code>.</li>
+</ul>
+<p><strong>Referência:</strong> Tabela do SIGTAP, competência 07/2026 disponível em: <a href=http://sigtap.datasus.gov.br/tabela-unificada/app/sec/procedimento/publicados/consultar target=_blank rel="noopener noreferrer" class="">Tabela Unificada SIGTAP</a>.</p>
+<p>Observação: Inserir o código do procedimento SIGTAP sem ponto ou hífen, ex: <code>0214010015</code>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=11-condutadesfecho>#11 condutaDesfecho<a href=#11-condutadesfecho class=hash-link aria-label="Direct link to #11 condutaDesfecho" title="Direct link to #11 condutaDesfecho" translate=no>​</a></h4>
+<p>Código do desfecho do atendimento do cidadão.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#condutadesfecho>CondutaDesfecho</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=12-cpfcidadao>#12 cpfCidadao<a href=#12-cpfcidadao class=hash-link aria-label="Direct link to #12 cpfCidadao" title="Direct link to #12 cpfCidadao" translate=no>​</a></h4>
+<p>CPF do cidadão que recebeu o atendimento.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Não<td>11<td>11</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Somente CPF válido será aceito;</li>
+<li class="">Não pode ser preenchido se o campo <a href=#2cnscidadao class="">cnsCidadao</a> for preenchido.</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=problemacondicao>ProblemaCondicao<a href=#problemacondicao class=hash-link aria-label="Direct link to ProblemaCondicao" title="Direct link to ProblemaCondicao" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1-uuidproblema>#1 uuidProblema<a href=#1-uuidproblema class=hash-link aria-label="Direct link to #1 uuidProblema" title="Direct link to #1 uuidProblema" translate=no>​</a></h4>
+<p>Código identificador único do problema ou condição.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>0<td>44</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Se torna obrigatório caso preenchido <a href=#2-uuidevolucaoproblema class="">uuidEvolucaoProblema</a>, <a href=#3-cosequencialevolucao class="">coSequencialEvolucao</a> ou <a href=#6-situacao class="">situacao</a>.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2-uuidevolucaoproblema>#2 uuidEvolucaoProblema<a href=#2-uuidevolucaoproblema class=hash-link aria-label="Direct link to #2 uuidEvolucaoProblema" title="Direct link to #2 uuidEvolucaoProblema" translate=no>​</a></h4>
+<p>Código identificador único da evolução do problema ou condição.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>0<td>44</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Se torna obrigatório caso preenchido <a href=#1-uuidproblema class="">uuidProblema</a>, <a href=#3-cosequencialevolucao class="">coSequencialEvolucao</a> ou <a href=#6-situacao class="">situacao</a>.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=3-cosequencialevolucao>#3 coSequencialEvolucao<a href=#3-cosequencialevolucao class=hash-link aria-label="Direct link to #3 coSequencialEvolucao" title="Direct link to #3 coSequencialEvolucao" translate=no>​</a></h4>
+<p>Código sequencial da evolução dentro do próprio problema e condição atual.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Condicional<td>0<td>8</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">A primeira evolução do problema ou condição possui o valor 1, as evoluções subsequentes incrementam de 1 em 1;</li>
+<li class="">Não é recomendado repetir dentro do mesmo problema ou condição;</li>
+<li class="">É recomendado que o valor do sequencial seja reiniciado para cada problema ou condição novo;</li>
+<li class="">Se torna obrigatório caso preenchido <a href=#2-uuidevolucaoproblema class="">uuidEvolucaoProblema</a>, <a href=#1-uuidproblema class="">uuidProblema</a> ou <a href=#6-situacao class="">situacao</a>.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=4ciap>#4	ciap<a href=#4ciap class=hash-link aria-label="Direct link to #4	ciap" title="Direct link to #4	ciap" translate=no>​</a></h4>
+<p>Código da CIAP registrada no atendimento.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>0<td>22</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não deve repetir a mesma CIAP2;</li>
+<li class="">Não pode conter nenhum dos itens listados no grupo Procedimentos da Tabela CIAP2;</li>
+<li class="">Não é permitida CIAP2 relacionada ao pré-natal com uma CID de desfecho de gestação (exemplo: CIAP2 "GRAVIDEZ DE ALTO RISCO - W84" relacionada a CID10 "PARTO ÚNICO ESPONTÂNEO - O80");</li>
+<li class="">Não é permitida CIAP2 relacionada ao pré-natal caso a idade seja inferior a 9 anos;</li>
+<li class="">A CIAP2 "GRAVIDEZ - W78" só pode ser vinculada a uma CID10 da familia Z34;</li>
+<li class="">O código deve ser inserido em caracteres maiúsculos, sem espaços;</li>
+<li class="">Se torna obrigatório caso o campo <a href=#5cid10 class="">cid10</a> não seja preenchido.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=5cid10>#5	cid10<a href=#5cid10 class=hash-link aria-label="Direct link to #5	cid10" title="Direct link to #5	cid10" translate=no>​</a></h4>
+<p>Código da CID10 registrada no atendimento.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não deve repetir a mesma CID10;</li>
+<li class="">Não é permitida mais que uma CID10 da familia Z34 no mesmo registro;</li>
+<li class="">Se torna obrigatório caso o campo <a href=#4ciap class="">ciap</a> não seja preenchido.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=6-situacao>#6 situacao<a href=#6-situacao class=hash-link aria-label="Direct link to #6 situacao" title="Direct link to #6 situacao" translate=no>​</a></h4>
+<p>Situação do problema ou condição.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Quando a <a href=#4ciap class="">ciap</a> informada for "GRAVIDEZ - W78" não é permitido preencher a situação com o valor "1 - Latente";</li>
+<li class="">Apenas valores de <code>0</code> a <code>2</code>;</li>
+<li class="">Se torna obrigatório caso preenchido <a href=#2-uuidevolucaoproblema class="">uuidEvolucaoProblema</a>, <a href=#1-uuidproblema class="">uuidProblema</a> ou <a href=#3-cosequencialevolucao class="">coSequencialEvolucao</a>.</li>
+</ul>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#situacaoproblemascondicoes>SituacaoProblemasCondicoes</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=7-datainicioproblema>#7 dataInicioProblema<a href=#7-datainicioproblema class=hash-link aria-label="Direct link to #7 dataInicioProblema" title="Direct link to #7 dataInicioProblema" translate=no>​</a></h4>
+<p>Data de inicio do problema ou condição.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Não<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Deve ser igual ou posterior a <a href=#3datanascimento class="">dataNascimento</a>;</li>
+<li class="">Deve ser anterior ou igual <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#5-dataatendimento>dataAtendimento</a>.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=8-datafimproblema>#8 dataFimProblema<a href=#8-datafimproblema class=hash-link aria-label="Direct link to #8 dataFimProblema" title="Direct link to #8 dataFimProblema" translate=no>​</a></h4>
+<p>Data de finalização do problema ou condição.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Condicional<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Se torna obrigatório quando o campo <a href=#6-situacao class="">situacao</a> possuir o valor "2 - Resolvido";</li>
+<li class="">Deve ser igual ou posterior a <a href=#3datanascimento class="">dataNascimento</a>;</li>
+<li class="">Deve ser anterior ou igual <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#5-dataatendimento>dataAtendimento</a>;</li>
+<li class="">Deve ser posterior ou igual a <a href=#7-datainicioproblema class="">dataInicioProblema</a>.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=9-isavaliado>#9 isAvaliado<a href=#9-isavaliado class=hash-link aria-label="Direct link to #9 isAvaliado" title="Direct link to #9 isAvaliado" translate=no>​</a></h4>
+<p>Indicador se o problema ou condição foi avaliado durante o atendimento.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=condições-avaliadas>Condições avaliadas<a href=#condições-avaliadas class=hash-link aria-label="Direct link to Condições avaliadas" title="Direct link to Condições avaliadas" translate=no>​</a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Nome<th>Código<tbody><tr><td>Acamado<td>1<tr><td>Domiciliado<td>2<tr><td>Úlceras / Feridas (grau III ou IV)<td>3<tr><td>Acompanhamento nutricional<td>4<tr><td>Uso de sonda naso-gástrica - SNG<td>5<tr><td>Uso de sonda naso-enteral - SNE<td>6<tr><td>Uso de gastrostomia<td>7<tr><td>Uso de colostomia<td>8<tr><td>Uso de cistostomia<td>9<tr><td>Uso de sonda vesical de demora - SVD<td>10<tr><td>Acompanhamento pré-operatório<td>11<tr><td>Acompanhamento pós-operatório<td>12<tr><td>Adaptação ao uso de órtese / prótese<td>13<tr><td>Reabilitação domiciliar<td>14<tr><td>Cuidados paliativos oncológico<td>15<tr><td>Cuidados paliativos não-oncológico<td>16<tr><td>Oxigenoterapia domiciliar<td>17<tr><td>Uso de traqueostomia<td>18<tr><td>Uso de aspirador de vias aéreas para higiene brônquica<td>19<tr><td>Suporte ventilatório não invasivo - CPAP<td>20<tr><td>Suporte ventilatório não invasivo - BiPAP<td>21<tr><td>Diálise peritonial<td>22<tr><td>Paracentese<td>23<tr><td>Medicação parenteral<td>24</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=17-stcidadaonaopossuicpf>#17 stCidadaoNaoPossuiCpf<a href=#17-stcidadaonaopossuicpf class=hash-link aria-label="Direct link to #17 stCidadaoNaoPossuiCpf" title="Direct link to #17 stCidadaoNaoPossuiCpf" translate=no>​</a></h4>
+<p>Marcador que indica que o CPF do cidadão não existe ou não está disponível no momento do cadastro.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Não<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=18-justificativanaopossuicpf>#18 justificativaNaoPossuiCpf<a href=#18-justificativanaopossuicpf class=hash-link aria-label="Direct link to #18 justificativaNaoPossuiCpf" title="Direct link to #18 justificativaNaoPossuiCpf" translate=no>​</a></h4>
+<p>Justificativa para o cidadão não possuir ou não informar CPF.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Condicional<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">É permitido o envio apenas de justificativas que constam na listagem de referência;</li>
+<li class="">Não pode ser preenchido se o campo <a href=#17-stcidadaonaopossuicpf class="">stCidadaoNaoPossuiCpf</a> = <code>false</code>;</li>
+<li class="">É obrigatório se o campo <a href=#17-stcidadaonaopossuicpf class="">stCidadaoNaoPossuiCpf</a> = <code>true</code>;</li>
+</ul>
+<p><strong>Referências:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#justificativanaopossuicpf>justificativaNaoPossuiCpf</a>.</div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Páginas de documentação"><a class="pagination-nav__link pagination-nav__link--prev" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fae><div class=pagination-nav__sublabel>Anterior</div><div class=pagination-nav__label>Avaliação de Elegibilidade</div></a><a class="pagination-nav__link pagination-nav__link--next" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fczm><div class=pagination-nav__sublabel>Próxima</div><div class=pagination-nav__label>Complementar - Síndrome Neurológica por Zika / Microcefalia</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href=#fichaatendimentodomiciliarmaster class="table-of-contents__link toc-highlight">FichaAtendimentoDomiciliarMaster</a><li><a href=#fichaatendimentodomiciliarchild class="table-of-contents__link toc-highlight">FichaAtendimentoDomiciliarChild</a><li><a href=#problemacondicao class="table-of-contents__link toc-highlight">ProblemaCondicao</a><li><a href=#condições-avaliadas class="table-of-contents__link toc-highlight">Condições avaliadas</a></ul></div></div></div></div></main></div></div></div></div></body>

@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Histórico de versões · Integração e-SUS APS</title>
+<meta name="description" content="Todas as versões publicadas da documentação de integração do e-SUS APS (LEDI APS, DW PEC e sistemas externos).">
+<link rel="icon" href="/assets/favicon.svg" sizes="any" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script>
+/* Tema antes da primeira pintura: mesmo bloco do index.html da raiz. */
+(function () {
+  'use strict';
+  try {
+    var escolha = localStorage.getItem('theme');
+    if (escolha !== 'light' && escolha !== 'dark') {
+      escolha = null;
+    }
+    var sistema = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', escolha || sistema);
+    document.documentElement.setAttribute('data-theme-choice', escolha || 'system');
+  } catch (e) {
+    // localStorage bloqueado: segue a media query do CSS.
+  }
+})();
+</script>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site-head">
+    <a href="/">
+      <img src="/assets/logo-esus.png" alt="" width="32" height="32">
+      <h1>Integração e-SUS APS</h1>
+    </a>
+    <button type="button" class="theme-toggle" id="theme-toggle" aria-live="polite">
+      <svg class="icon-system" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="12" cy="12" r="9"></circle>
+        <path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor" stroke="none"></path>
+      </svg>
+      <svg class="icon-light" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4.5"></circle>
+        <path d="M12 2v2M12 20v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M2 12h2M20 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"></path>
+      </svg>
+      <svg class="icon-dark" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path>
+      </svg>
+    </button>
+  </header>
+
+  <main>
+    <a class="voltar" href="/">← Página inicial</a>
+    <h2 class="page-title">Histórico de versões</h2>
+    <p class="lede">
+      Todas as versões publicadas do LEDI APS, da mais recente para a mais antiga. Cada versão
+      traz também o DW PEC e os sistemas externos da época em que foi publicada.
+    </p>
+
+    <div class="hist-tools">
+      <label class="hist-busca">
+        <span class="sr-only">Buscar versão</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.5-3.5"></path>
+        </svg>
+        <input type="search" id="filtro" placeholder="Buscar versão, ex.: 8.7.4" autocomplete="off" inputmode="decimal">
+      </label>
+      <div class="hist-acoes">
+        <button type="button" class="botao" id="expandir">Expandir tudo</button>
+        <button type="button" class="botao" id="recolher">Recolher tudo</button>
+      </div>
+    </div>
+
+    <p class="hist-vazio" id="vazio" hidden>Nenhuma versão encontrada.</p>
+    <p class="hist-vazio" id="erro" hidden>
+      Não foi possível carregar a lista de versões. Recarregue a página para tentar de novo.
+    </p>
+
+    <div id="historico" aria-live="polite"></div>
+  </main>
+
+  <footer class="site-foot">
+    Projeto e-SUS APS · Laboratório Bridge / UFSC
+  </footer>
+
+</div>
+
+<script>
+/*
+ * Monta o histórico a partir de duas fontes:
+ *
+ * - /versions.json: versões do LEDI APS publicadas com o Docusaurus (8.7.5 em
+ *   diante). É o mesmo manifesto da landing e do seletor da navbar,
+ *   atualizado a cada publicação.
+ * - versoes-jekyll.json (ao lado desta página): versões em Jekyll, de 2.0 a
+ *   8.7.4, cada uma na pasta /vXXX/ da raiz. Lista congelada, porque não há
+ *   mais publicações em Jekyll.
+ *
+ * Cada linha de versão (6.x, 5.x...) é um <details>; dentro dela, cada minor
+ * (5.4, 5.3...) é outro <details> com a grade de releases. 2.x e 3.x não têm
+ * subpastas: a versão já é o link.
+ *
+ * Âncoras: /historico/#5.3 abre a linha 5.x e a minor 5.3 e rola até ela.
+ */
+(function () {
+  'use strict';
+
+  var alvo = document.getElementById('historico');
+  var filtro = document.getElementById('filtro');
+  var vazio = document.getElementById('vazio');
+  var erro = document.getElementById('erro');
+
+  function escapar(texto) {
+    var div = document.createElement('div');
+    div.textContent = texto;
+    return div.innerHTML;
+  }
+
+  function plural(n, um, varios) {
+    return n + ' ' + (n === 1 ? um : varios);
+  }
+
+  function minorDe(label) {
+    return label.split('.').slice(0, 2).join('.');
+  }
+
+  // Ordena "5.4.10" depois de "5.4.9" (comparação numérica por partes).
+  function compararDesc(a, b) {
+    var pa = a.split('.').map(Number);
+    var pb = b.split('.').map(Number);
+    for (var i = 0; i < Math.max(pa.length, pb.length); i++) {
+      var d = (pb[i] || 0) - (pa[i] || 0);
+      if (d) {
+        return d;
+      }
+    }
+    return 0;
+  }
+
+  // ---- normalização das duas fontes para o mesmo formato ----------------
+  //
+  // linha: {nome, minors: [{minor, itens: [{label, href, branch?}]}]}
+  //    ou: {nome, itens: [...]} para 2.x e 3.x
+
+  function linhasDocusaurus(manifesto) {
+    if (!manifesto || !manifesto.versoes || !manifesto.versoes.length) {
+      return [];
+    }
+
+    var porMajor = {};
+    manifesto.versoes.forEach(function (versao) {
+      var minor = minorDe(versao.label);
+      var major = minor.split('.')[0];
+      porMajor[major] = porMajor[major] || {};
+      porMajor[major][minor] = porMajor[major][minor] || [];
+      porMajor[major][minor].push({label: versao.label, href: versao.href});
+    });
+
+    return Object.keys(porMajor).sort(compararDesc).map(function (major) {
+      var minors = Object.keys(porMajor[major]).sort(compararDesc);
+      return {
+        nome: major + '.x',
+        minors: minors.map(function (minor) {
+          var itens = porMajor[major][minor].sort(function (a, b) {
+            return compararDesc(a.label, b.label);
+          });
+          return {minor: minor, itens: itens};
+        })
+      };
+    });
+  }
+
+  // No site de integração cada versão em Jekyll tem a própria pasta (/v874/),
+  // então os patches já trazem {label, href}; o formato da documentação do
+  // e-SUS APS (só o número, URL montada a partir de `dominio`) continua aceito.
+  function linhasJekyll(dados) {
+    var dominio = (dados.dominio || '').replace(/\/+$/, '');
+    function patch(p, minor) {
+      return typeof p === 'object'
+        ? {label: p.label, href: p.href}
+        : {label: p, href: dominio + '/' + minor + '/' + p + '/'};
+    }
+    return dados.linhas.map(function (linha) {
+      if (linha.versoes) {
+        return {
+          nome: linha.linha,
+          itens: linha.versoes.map(function (v) {
+            return {label: v, href: dominio + '/' + v + '/'};
+          })
+        };
+      }
+
+      return {
+        nome: linha.linha,
+        minors: linha.minors.map(function (m) {
+          var itens = m.patches.map(function (p) {
+            return patch(p, m.minor);
+          });
+          if (m.branch) {
+            itens.push({
+              label: 'Última atualização do branch',
+              href: dominio + '/' + m.minor + '/' + m.minor + '/',
+              branch: true
+            });
+          }
+          return {minor: m.minor, itens: itens};
+        })
+      };
+    });
+  }
+
+  // No site de integração a mesma linha (8.x) e a mesma minor (8.7) têm
+  // versões nas duas fontes: a 8.7.5 já no Docusaurus, a 8.7.4 em Jekyll.
+  // Junta tudo numa linha e numa minor só, da versão mais nova para a mais
+  // antiga.
+  function mesclar(linhas) {
+    var porNome = {};
+    var ordem = [];
+    linhas.forEach(function (linha) {
+      var atual = porNome[linha.nome];
+      if (!atual) {
+        porNome[linha.nome] = linha;
+        ordem.push(linha.nome);
+        return;
+      }
+      if (atual.minors && linha.minors) {
+        linha.minors.forEach(function (m) {
+          var mesma = atual.minors.filter(function (x) { return x.minor === m.minor; })[0];
+          if (mesma) {
+            mesma.itens = mesma.itens.concat(m.itens).sort(function (a, b) {
+              return a.branch ? 1 : b.branch ? -1 : compararDesc(a.label, b.label);
+            });
+          } else {
+            atual.minors.push(m);
+          }
+        });
+        atual.minors.sort(function (a, b) { return compararDesc(a.minor, b.minor); });
+      }
+    });
+    return ordem.map(function (nome) { return porNome[nome]; });
+  }
+
+  // ---- renderização -----------------------------------------------------
+
+  function itemHtml(item, minor) {
+    return (
+      '<li class="' + (item.branch ? 'patch patch-branch' : 'patch') + '"' +
+        ' data-busca="' + escapar(item.branch ? minor : item.label) + '">' +
+        '<a href="' + escapar(item.href) + '">' + escapar(item.label) + '</a>' +
+      '</li>'
+    );
+  }
+
+  function minorHtml(m) {
+    var releases = m.itens.filter(function (i) { return !i.branch; });
+    var meta = plural(releases.length, 'atualização', 'atualizações');
+    if (releases.length) {
+      meta += ' · mais recente ' + escapar(releases[0].label);
+    }
+
+    return (
+      '<details class="minor" id="' + escapar(m.minor) + '">' +
+        '<summary>' +
+          '<span class="minor-nome">Versão ' + escapar(m.minor) + '</span>' +
+          '<span class="minor-meta">' + meta + '</span>' +
+        '</summary>' +
+        '<ul class="patches">' +
+          m.itens.map(function (i) { return itemHtml(i, m.minor); }).join('') +
+        '</ul>' +
+      '</details>'
+    );
+  }
+
+  function linhaHtml(linha) {
+    var meta;
+    var corpo;
+
+    if (linha.minors) {
+      var minors = linha.minors.map(function (m) { return m.minor; });
+      meta = minors.length > 1
+        ? minors[minors.length - 1] + ' a ' + minors[0]
+        : minors[0];
+      corpo = linha.minors.map(minorHtml).join('');
+    } else {
+      meta = linha.itens.map(function (i) { return i.label; }).reverse().join(', ');
+      corpo =
+        '<ul class="patches patches-diretas">' +
+          linha.itens.map(function (i) { return itemHtml(i, i.label); }).join('') +
+        '</ul>';
+    }
+
+    return (
+      '<details class="linha" id="linha-' + escapar(linha.nome) + '">' +
+        '<summary>' +
+          '<span class="linha-nome">Versão ' + escapar(linha.nome) + '</span>' +
+          '<span class="linha-meta">' + escapar(meta) + '</span>' +
+        '</summary>' +
+        '<div class="linha-corpo">' + corpo + '</div>' +
+      '</details>'
+    );
+  }
+
+  // Estado "de repouso": a linha mais nova aberta, com a minor mais nova
+  // aberta dentro dela; todo o resto fechado.
+  function estadoInicial() {
+    var linhas = alvo.querySelectorAll('details.linha');
+    Array.prototype.forEach.call(alvo.querySelectorAll('details'), function (d) {
+      d.open = false;
+    });
+    if (linhas.length) {
+      linhas[0].open = true;
+      var primeira = linhas[0].querySelector('details.minor');
+      if (primeira) {
+        primeira.open = true;
+      }
+    }
+  }
+
+  function abrirAncora() {
+    var id = decodeURIComponent(location.hash.slice(1));
+    if (!id) {
+      return false;
+    }
+    var el = document.getElementById(id);
+    if (!el || !alvo.contains(el)) {
+      return false;
+    }
+    for (var p = el; p && p !== alvo; p = p.parentElement) {
+      if (p.tagName === 'DETAILS') {
+        p.open = true;
+      }
+    }
+    el.scrollIntoView({block: 'start'});
+    return true;
+  }
+
+  // ---- busca ------------------------------------------------------------
+  //
+  // Casa pelo começo do número: "5.4" mostra toda a 5.4 (e a 5.40, se um dia
+  // existir), "5.4.2" mostra 5.4.2, 5.4.21, 5.4.22... Abre tudo o que sobrou
+  // para o resultado aparecer sem mais cliques.
+
+  function aplicarFiltro() {
+    var q = filtro.value.trim().replace(/,/g, '.');
+
+    if (!q) {
+      Array.prototype.forEach.call(alvo.querySelectorAll('[hidden]'), function (el) {
+        el.hidden = false;
+      });
+      vazio.hidden = true;
+      estadoInicial();
+      return;
+    }
+
+    var algum = false;
+
+    Array.prototype.forEach.call(alvo.querySelectorAll('details.linha'), function (linha) {
+      var linhaTem = false;
+
+      Array.prototype.forEach.call(linha.querySelectorAll('li.patch'), function (li) {
+        var casa = li.getAttribute('data-busca').indexOf(q) === 0;
+        li.hidden = !casa;
+        linhaTem = linhaTem || casa;
+      });
+
+      Array.prototype.forEach.call(linha.querySelectorAll('details.minor'), function (minor) {
+        var tem = !!minor.querySelector('li.patch:not([hidden])');
+        minor.hidden = !tem;
+        minor.open = tem;
+      });
+
+      linha.hidden = !linhaTem;
+      linha.open = linhaTem;
+      algum = algum || linhaTem;
+    });
+
+    vazio.hidden = algum;
+  }
+
+  function todos(abrir) {
+    Array.prototype.forEach.call(alvo.querySelectorAll('details'), function (d) {
+      if (!d.hidden) {
+        d.open = abrir;
+      }
+    });
+  }
+
+  // ---- carga ------------------------------------------------------------
+
+  function json(url) {
+    return fetch(url, {headers: {Accept: 'application/json'}}).then(function (r) {
+      if (!r.ok) {
+        throw new Error(url + ': HTTP ' + r.status);
+      }
+      return r.json();
+    });
+  }
+
+  Promise.all([
+    // Sem o manifesto a página ainda é útil: mostra só as versões antigas.
+    json('/versions.json').catch(function () { return null; }),
+    json('versoes-jekyll.json')
+  ]).then(function (fontes) {
+    var linhas = mesclar(linhasDocusaurus(fontes[0]).concat(linhasJekyll(fontes[1])));
+    alvo.innerHTML = linhas.map(linhaHtml).join('');
+    estadoInicial();
+    abrirAncora();
+  }).catch(function () {
+    erro.hidden = false;
+  });
+
+  filtro.addEventListener('input', aplicarFiltro);
+  document.getElementById('expandir').addEventListener('click', function () { todos(true); });
+  document.getElementById('recolher').addEventListener('click', function () { todos(false); });
+  window.addEventListener('hashchange', abrirAncora);
+})();
+</script>
+<script src="/assets/tema.js"></script>
+</body>
+</html>
