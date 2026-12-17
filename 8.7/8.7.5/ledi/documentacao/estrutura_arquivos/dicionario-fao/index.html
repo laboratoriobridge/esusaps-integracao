@@ -1,0 +1,766 @@
+<!doctype html><html lang=en dir=ltr class="docs-wrapper plugin-docs plugin-id-ledi docs-version-current docs-doc-page docs-doc-id-documentacao/estrutura_arquivos/dicionario-fao" data-has-hydrated=false><head><meta charset=UTF-8><meta name=generator content="Docusaurus v3.10.2"><title data-rh=true>Modelo de Informação de Atendimento Odontológico Individual | Integração e-SUS APS</title><meta data-rh=true name=viewport content="width=device-width, initial-scale=1.0"/><meta data-rh=true name=twitter:card content=summary_large_image /><meta data-rh=true property=og:image content=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/img/bridge-logo-lg.png /><meta data-rh=true name=twitter:image content=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/img/bridge-logo-lg.png /><meta data-rh=true property=og:url content=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fao /><meta data-rh=true property=og:locale content=en /><meta data-rh=true name=docusaurus_locale content=en /><meta data-rh=true name=docsearch:language content=en /><meta data-rh=true name=docusaurus_version content=current /><meta data-rh=true name=docusaurus_tag content=docs-ledi-current /><meta data-rh=true name=docsearch:version content=current /><meta data-rh=true name=docsearch:docusaurus_tag content=docs-ledi-current /><meta data-rh=true property=og:title content="Modelo de Informação de Atendimento Odontológico Individual | Integração e-SUS APS"/><meta data-rh=true name=description content=FichaAtendimentoOdontologicoMaster /><meta data-rh=true property=og:description content=FichaAtendimentoOdontologicoMaster /><link data-rh=true rel=icon href=/8.7/8.7.5/img/logo-esus.png /><link data-rh=true rel=canonical href=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fao /><link data-rh=true rel=alternate href=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fao hreflang=en /><link data-rh=true rel=alternate href=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fao hreflang=x-default /><script data-rh=true type=application/ld+json>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/","name":"LEDI","position":1},{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/","name":"Layout e-SUS APS de Dados e Interface Versão 8.7.5","position":2},{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/","name":"Estrutura dos arquivos (Modelos de informação)","position":3},{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fao","name":"Atendimento Odontológico Individual","position":4}]}</script><link rel=stylesheet href=/8.7/8.7.5/assets/css/styles.8a5a9124.css /><script src=/8.7/8.7.5/assets/js/runtime~main.e4eeff56.js defer></script><script src=/8.7/8.7.5/assets/js/main.ebac97e3.js defer></script></head><body><svg style="display: none;"><defs>
+<symbol id=theme-svg-external-link viewBox="0 0 24 24"><path fill=currentColor d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{for(var[t,e]of new URLSearchParams(window.location.search).entries())if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id=__docusaurus><link rel=preload as=image href=/8.7/8.7.5/img/logo-esus.png /><div role=region aria-label="Skip to main content"><a class=skipToContent_fXgn href=#__docusaurus_skipToContent_fallback>Skip to main content</a></div><nav aria-label=Main class="theme-layout-navbar navbar navbar--fixed-top"><div class=navbar__inner><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded=false class="navbar__toggle clean-btn" type=button><svg width=30 height=30 viewBox="0 0 30 30" aria-hidden=true><path stroke=currentColor stroke-linecap=round stroke-miterlimit=10 stroke-width=2 d="M4 7h22M4 15h22M4 23h22"/></svg></button><a class=navbar__brand href=/8.7/8.7.5/><div class=navbar__logo><img src=/8.7/8.7.5/img/logo-esus.png alt="e-SUS APS" class="themedComponent_mlkZ themedComponent--light_NVdE"/><img src=/8.7/8.7.5/img/logo-esus.png alt="e-SUS APS" class="themedComponent_mlkZ themedComponent--dark_xIcU"/></div><b class="navbar__title text--truncate">Integração</b></a><a aria-current=page class="navbar__item navbar__link navbar__link--active" href=/8.7/8.7.5/ledi/>LEDI</a><a class="navbar__item navbar__link" href=/8.7/8.7.5/dw/>DW PEC</a><a class="navbar__item navbar__link" href=/8.7/8.7.5/sistemas_externos/>Sistemas externos</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="navbar__item dropdown dropdown--hoverable dropdown--right"><a href=# aria-haspopup=true aria-expanded=false role=button class=navbar__link>8.7.5</a><ul class=dropdown__menu><li class=""><a class="dropdown__link dropdown__link--active" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fao>8.7.5</a><li class=""><hr class=dropdown-separator><li class=""><a class=dropdown__link href=/historico/>Ver versões anteriores</a></ul></div><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type=button disabled title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill=currentColor d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill=currentColor d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill=currentColor d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"/></svg></button></div><div class=navbarSearchContainer_Bca1><div class="navbar__search searchBarContainer_NW3z" dir=ltr><input placeholder=Search aria-label=Search class="navbar__search-input searchInput_YFbd" value="" /><div class="loadingRing_RJI3 searchBarLoadingRing_YnHq"><div></div><div></div><div></div><div></div></div></div></div></div></div><div role=presentation class=navbar-sidebar__backdrop></div></nav><div id=__docusaurus_skipToContent_fallback class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class=docsWrapper_hBAB><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type=button></button><div class=docRoot_UBD9><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class=sidebarViewport_aRkj><div class=sidebar_njMd><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" href=/8.7/8.7.5/ledi/><span class=categoryLinkLabel_W154>Layout e-SUS APS de Dados e Interface</span></a><button aria-label="Collapse sidebar category 'Layout e-SUS APS de Dados e Interface'" aria-expanded=true type=button class="clean-btn menu__caret"></button></div><ul class=menu__list><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" tabindex=0 href=/8.7/8.7.5/ledi/documentacao/><span class=categoryLinkLabel_W154>Layout e-SUS APS de Dados e Interface Versão 8.7.5</span></a><button aria-label="Collapse sidebar category 'Layout e-SUS APS de Dados e Interface Versão 8.7.5'" aria-expanded=true type=button class="clean-btn menu__caret"></button></div><ul class=menu__list><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/><span class=categoryLinkLabel_W154>Estrutura dos arquivos (Modelos de informação)</span></a><button aria-label="Collapse sidebar category 'Estrutura dos arquivos (Modelos de informação)'" aria-expanded=true type=button class="clean-btn menu__caret"></button></div><ul class=menu__list><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/camada-transporte><span class=linkLabel_WmDU>Camada de Transporte de Dados</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport><span class=linkLabel_WmDU>Cabeçalho (headerTransport)</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fci><span class=linkLabel_WmDU>Cadastro Individual</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fcd><span class=linkLabel_WmDU>Cadastro Domiciliar e Territorial</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fai><span class=linkLabel_WmDU>Atendimento Individual</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class="menu__link menu__link--active" aria-current=page tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fao><span class=linkLabel_WmDU>Atendimento Odontológico Individual</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fac><span class=linkLabel_WmDU>Atividade Coletiva</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fp><span class=linkLabel_WmDU>Procedimentos</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fvd><span class=linkLabel_WmDU>Visita Domiciliar e Territorial</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-mca><span class=linkLabel_WmDU>Marcadores de Consumo Alimentar</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fae><span class=linkLabel_WmDU>Avaliação de Elegibilidade</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fad><span class=linkLabel_WmDU>Atendimento Domiciliar</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fczm><span class=linkLabel_WmDU>Complementar - Síndrome Neurológica por Zika / Microcefalia</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fv><span class=linkLabel_WmDU>Vacinação</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fcc><span class=linkLabel_WmDU>Cuidado Compartilhado</span></a></ul><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex=0 href=/8.7/8.7.5/ledi/documentacao/referencias/><span class=categoryLinkLabel_W154>Referências</span></a><button aria-label="Expand sidebar category 'Referências'" aria-expanded=false type=button class="clean-btn menu__caret"></button></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex=0 href=/8.7/8.7.5/ledi/documentacao/regras/><span class=categoryLinkLabel_W154>Regras</span></a><button aria-label="Expand sidebar category 'Regras'" aria-expanded=false type=button class="clean-btn menu__caret"></button></div><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/api_transmissao/api_transmissao_registro_LEDI><span class=linkLabel_WmDU>API para transmissão de registros no formato LEDI</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/thrift-xsd><span class=linkLabel_WmDU>Registros Thrift / XSD por Modelo de Informação</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/principais_alteracoes><span class=linkLabel_WmDU>Principais alterações entre versões recentes</span></a></ul></ul></ul></nav></div></div></aside><main class=docMainContainer_TBSr><div class="container padding-top--md padding-bottom--lg"><div class=row><div class="col docItemCol_VOVn"><div class=docItemContainer_Djhp><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Alpn" aria-label=Breadcrumbs><ul class=breadcrumbs><li class=breadcrumbs__item><a aria-label="Home page" class=breadcrumbs__link href=/8.7/8.7.5/><svg viewBox="0 0 24 24" class=breadcrumbHomeIcon_xK9p><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill=currentColor /></svg></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/integracao><span>Integração e-SUS APS</span></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/ledi/><span>LEDI</span></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/ledi/documentacao/><span>Layout e-SUS APS de Dados e Interface Versão 8.7.5</span></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/><span>Estrutura dos arquivos (Modelos de informação)</span></a><li class="breadcrumbs__item breadcrumbs__item--active"><span class=breadcrumbs__link>Atendimento Odontológico Individual</span></ul></nav><div class="printMenu_uQfa print-menu"><button type=button class=printMenuButton_MNWu aria-haspopup=menu aria-expanded=false>Imprimir ▾</button></div><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type=button class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>Modelo de Informação de Atendimento Odontológico Individual</h1></header><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=fichaatendimentoodontologicomaster>FichaAtendimentoOdontologicoMaster<a href=#fichaatendimentoodontologicomaster class=hash-link aria-label="Direct link to FichaAtendimentoOdontologicoMaster" title="Direct link to FichaAtendimentoOdontologicoMaster" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1uuidficha>#1	uuidFicha<a href=#1uuidficha class=hash-link aria-label="Direct link to #1	uuidFicha" title="Direct link to #1	uuidFicha" translate=no>​</a></h4>
+<p>Código UUID para identificar o registro na base de dados nacional.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Sim<td>36<td>44</table>
+<p><strong>Regra:</strong> É recomendado concatenar o CNES na frente do UUID, de modo que os 7 dígitos (CNES) + 1 de hífen somados aos 36 (32 caracteres + 4 hífen) do UUID são a limitação de 44 bytes do campo. Formato canônico.</p>
+<p><strong>Referência:</strong> Para ver a referência sobre o UUID, acesse: <a href=https://en.wikipedia.org/wiki/Universally_unique_identifier target=_blank rel="noopener noreferrer" class="">UUID Wikipedia</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2headertransport>#2	headerTransport<a href=#2headertransport class=hash-link aria-label="Direct link to #2	headerTransport" title="Direct link to #2	headerTransport" translate=no>​</a></h4>
+<p>Profissionais que realizaram o atendimento.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>VariasLotacoesHeader<td>Sim<td>-<td>-</table>
+<p><strong>Regra:</strong> Somente as CBOs apresentadas na <a class="" href=/8.7/8.7.5/ledi/documentacao/regras/grupo_cbo#modelo-de-informa%C3%A7%C3%A3o-de-atendimento-odontol%C3%B3gico-individual>Tabela 4 - CBOs que podem registrar o Modelo de Informação de Atendimento Odontológico Individual</a> podem ser adicionadas no campo CBO do profissional principal.</p>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#variaslotacoesheader>VariasLotacoesHeader</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=3atendimentosodontologicos>#3	atendimentosOdontologicos<a href=#3atendimentosodontologicos class=hash-link aria-label="Direct link to #3	atendimentosOdontologicos" title="Direct link to #3	atendimentosOdontologicos" translate=no>​</a></h4>
+<p>Registro individualizado dos atendimentos.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;FichaAtendimentoOdontologicoChild><td>Sim<td>1<td>99</table>
+<p><strong>Referência:</strong> <a href=#fichaatendimentoodontologicochild class="">FichaAtendimentoOdontologicoChild</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=4tpcdsorigem>#4	tpCdsOrigem<a href=#4tpcdsorigem class=hash-link aria-label="Direct link to #4	tpCdsOrigem" title="Direct link to #4	tpCdsOrigem" translate=no>​</a></h4>
+<p>Tipo de origem dos dados do registro.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Sim<td>1<td>1</table>
+<p><strong>Regra:</strong> Utilizar valor 3 (sistemas terceiros).</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=fichaatendimentoodontologicochild>FichaAtendimentoOdontologicoChild<a href=#fichaatendimentoodontologicochild class=hash-link aria-label="Direct link to FichaAtendimentoOdontologicoChild" title="Direct link to FichaAtendimentoOdontologicoChild" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1dtnascimento>#1	dtNascimento<a href=#1dtnascimento class=hash-link aria-label="Direct link to #1	dtNascimento" title="Direct link to #1	dtNascimento" translate=no>​</a></h4>
+<p>Data de nascimento do cidadão.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Regra:</strong> Não pode ser posterior à <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#5-dataatendimento>dataAtendimento</a> e anterior à 130 anos a partir da <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#5-dataatendimento>dataAtendimento</a>.</p>
+<p><strong>Referência:</strong> A data deve ser apresentada seguindo o padrão <a href=https://pt.wikipedia.org/wiki/Era_Unix target=_blank rel="noopener noreferrer" class="">Epoch</a>, convertido em milissegundos. Para realizar a conversão, pode ser utilizado o conversor <a href=https://www.epochconverter.com/ target=_blank rel="noopener noreferrer" class="">Epoch Converter</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2cnscidadao>#2	cnsCidadao<a href=#2cnscidadao class=hash-link aria-label="Direct link to #2	cnsCidadao" title="Direct link to #2	cnsCidadao" translate=no>​</a></h4>
+<p>CNS do cidadão.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Não<td>15<td>15</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">CNS validado de acordo com o algoritmo;</li>
+<li class="">Não pode ser preenchido se o campo <a href=#19-cpfcidadao class="">cpfCidadao</a> for preenchido.</li>
+</ul>
+<p><strong>Referência:</strong> O algoritmo de validação está presente em <a class="" href=/8.7/8.7.5/ledi/documentacao/regras/algoritmo_CNS>Validar CNS</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=3numprontuario>#3	numProntuario<a href=#3numprontuario class=hash-link aria-label="Direct link to #3	numProntuario" title="Direct link to #3	numProntuario" translate=no>​</a></h4>
+<p>Número do prontuário do cidadão.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Não<td>0<td>30</table>
+<p><strong>Regra:</strong> Apenas letras e números são aceitos.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=4gestante>#4	gestante<a href=#4gestante class=hash-link aria-label="Direct link to #4	gestante" title="Direct link to #4	gestante" translate=no>​</a></h4>
+<p>Marcador que indica se o cidadão está gestante.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<p><strong>Regra:</strong> Não pode ser preenchido quando <a href=#14-sexo class="">Sexo</a> = <code>0 (masculino)</code>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=5necessidadesespeciais>#5	necessidadesEspeciais<a href=#5necessidadesespeciais class=hash-link aria-label="Direct link to #5	necessidadesEspeciais" title="Direct link to #5	necessidadesEspeciais" translate=no>​</a></h4>
+<p>Marcador que indica se o cidadão é portador de necessidades especiais.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Não<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=6localatendimento>#6	localAtendimento<a href=#6localatendimento class=hash-link aria-label="Direct link to #6	localAtendimento" title="Direct link to #6	localAtendimento" translate=no>​</a></h4>
+<p>Código do local onde o atendimento foi realizado.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Regra:</strong> Apenas valores de <code>1</code> a <code>10</code>.</p>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#localdeatendimento>LocalDeAtendimento</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=7tipoatendimento>#7	tipoAtendimento<a href=#7tipoatendimento class=hash-link aria-label="Direct link to #7	tipoAtendimento" title="Direct link to #7	tipoAtendimento" translate=no>​</a></h4>
+<p>Código do tipo de atendimento realizado.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Regra:</strong> Apenas as opções <code>2</code>, <code>4</code>, <code>5</code> ou <code>6</code> são aceitas.</p>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#tipodeatendimento>TipoDeAtendimento</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=8tiposencamodonto>#8	tiposEncamOdonto<a href=#8tiposencamodonto class=hash-link aria-label="Direct link to #8	tiposEncamOdonto" title="Direct link to #8	tiposEncamOdonto" translate=no>​</a></h4>
+<p>Código das condutas adotadas e possíveis encaminhamentos.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;Long><td>Sim<td>1<td>17</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">A opção <code>15 - Tratamento concluído</code> só pode ser selecionada se no campo <a href=#11-tiposconsultaodonto class="">tiposConsultaOdonto</a> for selecionada uma das opções <code>1 - Primeira consulta odontológica programática</code> ou <code>2 - Consulta de retorno em odontologia</code>;</li>
+<li class="">A opção <code>17 - Alta do episódio</code> não pode ser selecionada se no campo <a href=#11-tiposconsultaodonto class="">tiposConsultaOdonto</a> for selecionada uma das opções <code>1 - Primeira consulta odontológica programática</code> ou <code>2 - Consulta de retorno em odontologia</code>.</li>
+</ul>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#condutaencaminhamentoodonto>CondutaEncaminhamentoOdonto</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=9tiposfornecimodonto>#9	tiposFornecimOdonto<a href=#9tiposfornecimodonto class=hash-link aria-label="Direct link to #9	tiposFornecimOdonto" title="Direct link to #9	tiposFornecimOdonto" translate=no>​</a></h4>
+<p>Código dos materiais fornecidos durante o atendimento.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;Long><td>Não<td>0<td>3</table>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#fornecimentoodonto>FornecimentoOdonto</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=10-tiposvigilanciasaudebucal>#10 tiposVigilanciaSaudeBucal<a href=#10-tiposvigilanciasaudebucal class=hash-link aria-label="Direct link to #10 tiposVigilanciaSaudeBucal" title="Direct link to #10 tiposVigilanciaSaudeBucal" translate=no>​</a></h4>
+<p>Código dos marcadores referentes a situação de vigilância em saúde bucal.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;Long><td>Sim<td>1<td>7</table>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#vigilanciaemsaudebucal>VigilanciaEmSaudeBucal</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=11-tiposconsultaodonto>#11 tiposConsultaOdonto<a href=#11-tiposconsultaodonto class=hash-link aria-label="Direct link to #11 tiposConsultaOdonto" title="Direct link to #11 tiposConsultaOdonto" translate=no>​</a></h4>
+<p>Código do tipo de consulta odontológica realizada.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;Long><td>Condicional<td>0<td>1</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">É de preenchimento obrigatório se o <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#tipodeatendimento>TipoDeAtendimento</a> = <code>2 (consulta agendada)</code>;</li>
+<li class="">Não pode ser preenchido se o <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#tipodeatendimento>TipoDeAtendimento</a> = <code>4 (escuta inicial ou orientação)</code>;</li>
+<li class="">Se o <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#tipodeatendimento>TipoDeAtendimento</a> = <code>6 (atendimento de urgência)</code>, a opção de <code>2 (consulta de retorno)</code> não pode ser marcada;</li>
+<li class="">Se <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#tipodeatendimento>TipoDeAtendimento</a> = <code>5 (consulta no dia)</code>, o campo é opcional;</li>
+<li class="">Aceita apenas um registro.</li>
+</ul>
+<p><strong>Referências:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#tipodeconsultaodonto>TipoDeConsultaOdonto</a></p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=12-procedimentosrealizados>#12 procedimentosRealizados<a href=#12-procedimentosrealizados class=hash-link aria-label="Direct link to #12 procedimentosRealizados" title="Direct link to #12 procedimentosRealizados" translate=no>​</a></h4>
+<p>Código dos procedimentos.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;ProcedimentoQuantidade><td>Não<td>0<td>20</table>
+<p><strong>Referência:</strong> <a href=#procedimentoquantidade class="">ProcedimentoQuantidade</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=14-sexo>#14 sexo<a href=#14-sexo class=hash-link aria-label="Direct link to #14 sexo" title="Direct link to #14 sexo" translate=no>​</a></h4>
+<p>Código do sexo do cidadão.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#sexo>Sexo</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=15-turno>#15 turno<a href=#15-turno class=hash-link aria-label="Direct link to #15 turno" title="Direct link to #15 turno" translate=no>​</a></h4>
+<p>Código do turno em que o atendimento foi realizado.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#turno>Turno</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=16-exame>#16 exame<a href=#16-exame class=hash-link aria-label="Direct link to #16 exame" title="Direct link to #16 exame" translate=no>​</a></h4>
+<p>Lista de exames solicitados e/ou avaliados.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;exame><td>Não<td>0<td>100</table>
+<p><strong>Referência:</strong> <a href=#exame class="">Exames</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=17-datahorainicialatendimento>#17 dataHoraInicialAtendimento<a href=#17-datahorainicialatendimento class=hash-link aria-label="Direct link to #17 dataHoraInicialAtendimento" title="Direct link to #17 dataHoraInicialAtendimento" translate=no>​</a></h4>
+<p>Data e hora do início do atendimento.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não pode ser anterior à <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#5-dataatendimento>dataAtendimento</a>;</li>
+<li class="">Não pode ser posterior à <a href=#18-datahorafinalatendimento class="">dataHoraFinalAtendimento</a> e à data atual.</li>
+</ul>
+<p><strong>Referência:</strong> Deve ser apresentada seguindo o padrão <a href=https://pt.wikipedia.org/wiki/Era_Unix target=_blank rel="noopener noreferrer" class="">Epoch</a>, convertido em milissegundos. Para realizar a conversão, pode ser utilizado o conversor <a href=https://www.epochconverter.com/ target=_blank rel="noopener noreferrer" class="">Epoch Converter</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=18-datahorafinalatendimento>#18 dataHoraFinalAtendimento<a href=#18-datahorafinalatendimento class=hash-link aria-label="Direct link to #18 dataHoraFinalAtendimento" title="Direct link to #18 dataHoraFinalAtendimento" translate=no>​</a></h4>
+<p>Data e hora do fim do atendimento.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não pode ser anterior à <a href=#17-datahorainicialatendimento class="">dataHoraInicialAtendimento</a>;</li>
+<li class="">Não pode ser posterior à data atual.</li>
+</ul>
+<p><strong>Referência:</strong> Deve ser apresentada seguindo o padrão <a href=https://pt.wikipedia.org/wiki/Era_Unix target=_blank rel="noopener noreferrer" class="">Epoch</a>, convertido em milissegundos. Para realizar a conversão, pode ser utilizado o conversor <a href=https://www.epochconverter.com/ target=_blank rel="noopener noreferrer" class="">Epoch Converter</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=19-cpfcidadao>#19 cpfCidadao<a href=#19-cpfcidadao class=hash-link aria-label="Direct link to #19 cpfCidadao" title="Direct link to #19 cpfCidadao" translate=no>​</a></h4>
+<p>CPF do cidadão.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Não<td>11<td>11</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Somente CPF válido será aceito;</li>
+<li class="">Não pode ser preenchido se o campo <a href=#2cnscidadao class="">cnsCidadao</a> for preenchido.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=20-medicamentos>#20 Medicamentos<a href=#20-medicamentos class=hash-link aria-label="Direct link to #20 Medicamentos" title="Direct link to #20 Medicamentos" translate=no>​</a></h4>
+<p>Lista de medicamentos prescritos durante o atendimento.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;medicamentos><td>Não<td>0<td>15</table>
+<p><strong>Referência:</strong> <a href=#medicamentos class="">Medicamentos</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=21-encaminhamentos>#21 Encaminhamentos<a href=#21-encaminhamentos class=hash-link aria-label="Direct link to #21 Encaminhamentos" title="Direct link to #21 Encaminhamentos" translate=no>​</a></h4>
+<p>Lista com os encaminhamentos realizados durante o atendimento.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;encaminhamentos><td>Não<td>0<td>10</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não pode ter itens duplicados na lista. Serão considerados duplicados os itens que tiverem a mesma <a href=#1-especialidade class="">especialidade</a> e <a href=#2-hipotesediagnosticocid10 class="">hipoteseDiagnosticoCID10</a>;</li>
+<li class="">Os profissionais listados na tabela <a class="" href=/8.7/8.7.5/ledi/documentacao/regras/grupo_cbo#modelo-de-informa%C3%A7%C3%A3o-de-atendimento-odontol%C3%B3gico-individual>Tabela 4 - CBOs que podem registrar o Modelo de Informação de Atendimento Odontológico Individual</a> podem registrar encaminhamentos, com exceção das CBOs 322415, 322430, 322405 e 322425.</li>
+</ul>
+<p><strong>Referência:</strong> <a href=#encaminhamentos class="">Encaminhamentos</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=22-resultadosexames>#22 resultadosExames<a href=#22-resultadosexames class=hash-link aria-label="Direct link to #22 resultadosExames" title="Direct link to #22 resultadosExames" translate=no>​</a></h4>
+<p>Lista de exames e seus resultados.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;resultadosExames><td>Não<td>0<td>10</table>
+<p><strong>Referência:</strong> <a href=#resultadosexames class="">resultadosExames</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=23-medicoes>#23 medicoes<a href=#23-medicoes class=hash-link aria-label="Direct link to #23 medicoes" title="Direct link to #23 medicoes" translate=no>​</a></h4>
+<p>Lista de medições registradas no atendimento.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Medicoes<td>Não<td>0<td>1</table>
+<p><strong>Referência:</strong> <a href=#medicoes class="">medicoes</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=24-tipoparticipacaocidadao>#24 tipoParticipacaoCidadao<a href=#24-tipoparticipacaocidadao class=hash-link aria-label="Direct link to #24 tipoParticipacaoCidadao" title="Direct link to #24 tipoParticipacaoCidadao" translate=no>​</a></h4>
+<p>Código para identificar se o tipo de participação do cidadão foi síncrono ou assíncrono.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Não<td>1<td>7</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">As participações possíveis são: NAO_PARTICIPOU (1L, "Não participou"), PRESENCIAL (2L, "Presencial"), CHAMADA_DE_VIDEO(3L, "Chamada de vídeo"), CHAMADA_DE_VOZ (4L, "Chamada de voz"), EMAIL (5L, "E-mail"), MENSAGEM(6L, "Mensagem"), OUTROS (7L, "Outros").</li>
+</ul>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#tipoparticipacaoatendimento>Tipo de participação no atendimento</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=25-tipoparticipacaoprofissionalconvidado>#25 tipoParticipacaoProfissionalConvidado<a href=#25-tipoparticipacaoprofissionalconvidado class=hash-link aria-label="Direct link to #25 tipoParticipacaoProfissionalConvidado" title="Direct link to #25 tipoParticipacaoProfissionalConvidado" translate=no>​</a></h4>
+<p>Código para identificar se o tipo de participação do profissional convidado foi síncrono ou assíncrono.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Não<td>1<td>7</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">As participações possíveis são: NAO_PARTICIPOU (1L, "Não participou"), PRESENCIAL (2L, "Presencial"), CHAMADA_DE_VIDEO(3L, "Chamada de vídeo"), CHAMADA_DE_VOZ (4L, "Chamada de voz"), EMAIL (5L, "E-mail"), MENSAGEM(6L, "Mensagem"), OUTROS (7L, "Outros").</li>
+</ul>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#tipoparticipacaoatendimento>Tipo de participação no atendimento</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=26-problemascondicoes>#26 problemasCondicoes<a href=#26-problemascondicoes class=hash-link aria-label="Direct link to #26 problemasCondicoes" title="Direct link to #26 problemasCondicoes" translate=no>​</a></h4>
+<p>Situações de saúde avaliadas no atendimento.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>problemacondicao<td>Sim<td>1<td>-</table>
+<p><strong>Referência:</strong> <a href=#problemacondicao class="">problemacondicao</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=27-ivcf>#27 ivcf<a href=#27-ivcf class=hash-link aria-label="Direct link to #27 ivcf" title="Direct link to #27 ivcf" translate=no>​</a></h4>
+<p>Registro de IVCF-20 (Índice de Vulnerabilidade Clínico-Funcional).</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Ivcf<td>Não<td>0<td>1</table>
+<p><strong>Regra:</strong></p>
+<ul>
+<li class="">Só pode ser preenchido se a idade do cidadão na data do atendimento for 60 anos ou mais;</li>
+</ul>
+<p><strong>Referência:</strong> <a href=#ivcf class="">ivcf</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=28-solicitacoesoci>#28 solicitacoesOci<a href=#28-solicitacoesoci class=hash-link aria-label="Direct link to #28 solicitacoesOci" title="Direct link to #28 solicitacoesOci" translate=no>​</a></h4>
+<p>Lista de procedimentos SIGTAP de Oferta de Cuidado Integrado (OCI) solicitados.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;solicitacoesOci><td>Não<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Em um mesmo atendimento, não deve haver duplicidade de itens na lista. Cada procedimento de OCI deve ser registrado apenas uma vez.</li>
+</ul>
+<p><strong>Referência:</strong> <a href=#solicitacoesoci class="">SolicitacoesOci</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=29-stcidadaonaopossuicpf>#29 stCidadaoNaoPossuiCpf<a href=#29-stcidadaonaopossuicpf class=hash-link aria-label="Direct link to #29 stCidadaoNaoPossuiCpf" title="Direct link to #29 stCidadaoNaoPossuiCpf" translate=no>​</a></h4>
+<p>Marcador que indica que o CPF do cidadão não existe ou não está disponível no momento do cadastro.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=30-justificativanaopossuicpf>#30 justificativaNaoPossuiCpf<a href=#30-justificativanaopossuicpf class=hash-link aria-label="Direct link to #30 justificativaNaoPossuiCpf" title="Direct link to #30 justificativaNaoPossuiCpf" translate=no>​</a></h4>
+<p>Justificativa para o cidadão não possuir ou não informar CPF.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Condicional<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">É permitido o envio apenas de justificativas que constam na listagem de referência;</li>
+<li class="">Não pode ser preenchido se o campo <a href=#29-stcidadaonaopossuicpf class="">stCidadaoNaoPossuiCpf</a> = <code>false</code>;</li>
+<li class="">É obrigatório se o campo <a href=#29-stcidadaonaopossuicpf class="">stCidadaoNaoPossuiCpf</a> = <code>true</code>.</li>
+</ul>
+<p><strong>Referências:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#justificativanaopossuicpf>justificativaNaoPossuiCpf</a>.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=procedimentoquantidade>ProcedimentoQuantidade<a href=#procedimentoquantidade class=hash-link aria-label="Direct link to ProcedimentoQuantidade" title="Direct link to ProcedimentoQuantidade" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1comsprocedimento>#1	coMsProcedimento<a href=#1comsprocedimento class=hash-link aria-label="Direct link to #1	coMsProcedimento" title="Direct link to #1	coMsProcedimento" translate=no>​</a></h4>
+<p>Código do procedimento no MS.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Sim<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">
+<p>Não pode conter procedimentos repetidos;</p>
+</li>
+<li class="">
+<p>Podem ser informados os procedimentos pertencentes aos grupos <code>01 - Ações de promoção e prevenção em saúde</code>, <code>02 - Procedimentos com finalidade diagnóstica</code>, <code>03 - Procedimentos clínicos</code>, <code>04 - Procedimentos cirúrgicos</code> ou ao subgrupo <code>04  - Telessaúde</code> pertencente ao grupo <code>08 - Ações complementares da atenção à saúde</code>. Além disso, os presentes na <a href=#listaprocedimentosrealizados class="">ListaProcedimentosRealizados</a>. Neste caso, deve ser informado o respectivo código <strong>SIGTAP</strong> do procedimento;</p>
+</li>
+<li class="">
+<p>Além destes procedimentos, são permitidos os procedimentos pertencentes ao grupo <code>07 - Órteses, próteses e materiais especiais</code>:</p>
+<ul>
+<li class="">07.01.07.006-4 - MANTENEDOR DE ESPAÇO;</li>
+<li class="">07.01.07.007-2 - PLACA OCLUSAL;</li>
+<li class="">07.01.07.008-0 - PLANO INCLINADO;</li>
+<li class="">07.01.07.009-9 - PROTESE PARCIAL MANDIBULAR REMOVIVEL;</li>
+<li class="">07.01.07.010-2 - PROTESE PARCIAL MAXILAR REMOVIVEL;</li>
+<li class="">07.01.07.011-0 - PROTESE TEMPORARIA;</li>
+<li class="">07.01.07.012-9 - PROTESE TOTAL MANDIBULAR;</li>
+<li class="">07.01.07.013-7 - PROTESE TOTAL MAXILAR;</li>
+<li class="">07.01.07.005-6 - COROA PROVISORIA;</li>
+<li class="">07.01.07.014-5 - PROTESES CORONARIAS / INTRA-RADICULARES FIXAS / ADESIVAS (POR ELEMENTO);</li>
+<li class="">07.01.07.001-3 - APARELHO FIXO BILATERAL PARA FECHAMENTO DE DIASTEMA;</li>
+<li class="">07.01.07.002-1 - APARELHO ORTOPÉDICO E ORTODÔNTICO REMOVÍVEL;</li>
+<li class="">07.01.07.003-0 - APARELHO P/ BLOQUEIO MAXILO-MANDIBULAR;</li>
+<li class="">07.01.07.017-0 - APARELHO ORTODÔNTICO FIXO;</li>
+<li class="">07.01.07.016-1 - APARELHO ORTOPÉDICO FIXO;</li>
+<li class="">07.01.07.015-3 - PRÓTESE DENTÁRIA SOBRE IMPLANTE;</li>
+<li class="">07.01.07.004-8 - COROA DE ACO E POLICARBOXILATO.</li>
+</ul>
+</li>
+<li class="">
+<p>Não pode ser preenchido com o procedimento "03.01.04.007-9 - Escuta inicial / orientação (acolhimento a demanda espontânea)". Esta informação deve ser registrada através do campo <a href=#7tipoatendimento class="">#7 tipoAtendimento</a>, opção <code>4 (escuta inicial ou orientação)</code>.</p>
+</li>
+</ul>
+<p><strong>Referências:</strong></p>
+<ul>
+<li class="">Tabela do SIGTAP, competência 09/2026 disponível em: <a href=http://sigtap.datasus.gov.br/tabela-unificada/app/sec/procedimento/publicados/consultar target=_blank rel="noopener noreferrer" class="">Tabela Unificada SIGTAP</a>;</li>
+<li class=""><a href=#listaprocedimentosrealizados class="">ListaProcedimentosRealizados</a>.</li>
+</ul>
+<p><strong>Observação:</strong> Inserir o código do procedimento SIGTAP sem ponto ou hífen, ex: <code>0214010015</code>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2quantidade>#2	quantidade<a href=#2quantidade class=hash-link aria-label="Direct link to #2	quantidade" title="Direct link to #2	quantidade" translate=no>​</a></h4>
+<p>Quantidade de procedimentos realizados.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Sim<td>1<td>Condicional</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">A quantidade limite deve ser verificada de acordo com a <a href=#lista-de-procedimentos-por-local-e-quantidade-m%C3%A1xima-permitida class="">Lista de procedimentos por local e quantidade máxima permitida</a>;</li>
+<li class="">Os procedimentos que não estão presentes na <a href=#lista-de-procedimentos-por-local-e-quantidade-m%C3%A1xima-permitida class="">Lista de procedimentos por local e quantidade máxima permitida</a> podem ser registrados apenas com a quantidade 1.</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=medicamentos>Medicamentos<a href=#medicamentos class=hash-link aria-label="Direct link to Medicamentos" title="Direct link to Medicamentos" translate=no>​</a></h3>
+<p><strong>Regra:</strong> Não é possível adicionar mais de um registro de medicamento com todos os campos iguais.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1-codigocatmat>#1 codigoCatmat<a href=#1-codigocatmat class=hash-link aria-label="Direct link to #1 codigoCatmat" title="Direct link to #1 codigoCatmat" translate=no>​</a></h4>
+<p>Código identificador do medicamento/princípio ativo.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Sim<td>-<td>20</table>
+<p><strong>Regra:</strong> Deve ser preenchido com o valor presente na coluna <strong>Código CATMAT</strong> da <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/catmat>Tabela de Medicamentos CATMAT</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2-viaadministracao>#2 viaAdministracao<a href=#2-viaadministracao class=hash-link aria-label="Direct link to #2 viaAdministracao" title="Direct link to #2 viaAdministracao" translate=no>​</a></h4>
+<p>A via em que o medicamento/princípio ativo entrará em contato com o organismo.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Sim<td>-<td>-</table>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#viaadministracao>viaAdministracao</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=3-dose>#3 dose<a href=#3-dose class=hash-link aria-label="Direct link to #3 dose" title="Direct link to #3 dose" translate=no>​</a></h4>
+<p>Dose em que o medicamento/princípio ativo deve ser administrado.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Sim<td>-<td>100</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=4-doseunica>#4 doseUnica<a href=#4-doseunica class=hash-link aria-label="Direct link to #4 doseUnica" title="Direct link to #4 doseUnica" translate=no>​</a></h4>
+<p>Indica que será uma única dose.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<p><strong>Regra:</strong> Este campo só pode ser marcado como "Verdadeiro" caso o campo <a href=#5-usocontinuo class="">usoContinuo</a> estiver marcado com a opção "Falso".</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=5-usocontinuo>#5 usoContinuo<a href=#5-usocontinuo class=hash-link aria-label="Direct link to #5 usoContinuo" title="Direct link to #5 usoContinuo" translate=no>​</a></h4>
+<p>Indica que é de uso contínuo.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<p><strong>Regra:</strong> Este campo só pode ser marcado como "Verdadeiro" caso o campo <a href=#4-doseunica class="">doseUnica</a> estiver marcado com a opção "Falso".</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=6-dosefrequenciatipo>#6 doseFrequenciaTipo<a href=#6-dosefrequenciatipo class=hash-link aria-label="Direct link to #6 doseFrequenciaTipo" title="Direct link to #6 doseFrequenciaTipo" translate=no>​</a></h4>
+<p>Tipo da frequência da dose.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Condicional<td>-<td>-</table>
+<p><strong>Regra:</strong></p>
+<ul>
+<li class="">Não pode ser preenchido caso o campo <a href=#4-doseunica class="">doseUnica</a> estiver marcado como "Verdadeiro";</li>
+<li class="">Caso o campo <a href=#4-doseunica class="">doseUnica</a> estiver marcado como "Falso", este campo é de preenchimento obrigatório.</li>
+</ul>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#dosefrequenciatipo>doseFrequenciaTipo</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=7-dosefrequencia>#7 doseFrequencia<a href=#7-dosefrequencia class=hash-link aria-label="Direct link to #7 doseFrequencia" title="Direct link to #7 doseFrequencia" translate=no>​</a></h4>
+<p>Refere-se ao valor do tipo de frequência da dose.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Condicional<td>-<td>99</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não pode ser preenchido caso o campo <a href=#4-doseunica class="">doseUnica</a> estiver marcado como "Verdadeiro";</li>
+<li class="">Se o campo <a href=#6-dosefrequenciatipo class="">doseFrequenciaTipo</a> = <code>1 - Turno</code>, então deve ser preenchido com um valor conforme <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#turno>turno</a>, complementando a informação com o preenchimento dos campos <a href=#8-dosefrequenciaquantidade class="">doseFrequenciaQuantidade</a> e <a href=#9-dosefrequenciaunidademedida class="">doseFrequenciaUnidadeMedida</a>;</li>
+<li class="">Se o campo <a href=#6-dosefrequenciatipo class="">doseFrequenciaTipo</a> = <code>2 - Frequência</code>, então deve ser preenchido com o <strong>número de vezes</strong> que a dose deverá ser administrada, complementando a informação com o preenchimento dos campos <a href=#8-dosefrequenciaquantidade class="">doseFrequenciaQuantidade</a> e <a href=#9-dosefrequenciaunidademedida class="">doseFrequenciaUnidadeMedida</a>;</li>
+<li class="">Se o campo <a href=#6-dosefrequenciatipo class="">doseFrequenciaTipo</a> = <code>3 - Intervalo</code>, então deve ser preenchido com o <strong>intervalo de horas</strong> que a dose deverá ser administrada.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=8-dosefrequenciaquantidade>#8 doseFrequenciaQuantidade<a href=#8-dosefrequenciaquantidade class=hash-link aria-label="Direct link to #8 doseFrequenciaQuantidade" title="Direct link to #8 doseFrequenciaQuantidade" translate=no>​</a></h4>
+<p>Refere-se à periodicidade em que a dose será administrada.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Condicional<td>-<td>999</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não pode ser preenchido caso o campo <a href=#4-doseunica class="">doseUnica</a> estiver marcado como "Verdadeiro";</li>
+<li class="">Não pode ser preenchido caso o campo <a href=#6-dosefrequenciatipo class="">doseFrequenciaTipo</a> = <code>3 - Intervalo</code>;</li>
+<li class="">É de preenchimento obrigatório caso o campo <a href=#6-dosefrequenciatipo class="">doseFrequenciaTipo</a> for <code>1 - Turno</code> ou <code>2 - Frequência</code>.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=9-dosefrequenciaunidademedida>#9 doseFrequenciaUnidadeMedida<a href=#9-dosefrequenciaunidademedida class=hash-link aria-label="Direct link to #9 doseFrequenciaUnidadeMedida" title="Direct link to #9 doseFrequenciaUnidadeMedida" translate=no>​</a></h4>
+<p>Unidade de tempo associada à quantidade da frequência da dose.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Condicional<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não pode ser preenchido caso o campo <a href=#4-doseunica class="">doseUnica</a> estiver marcado como "Verdadeiro";</li>
+<li class="">Não pode ser preenchido caso o campo <a href=#6-dosefrequenciatipo class="">doseFrequenciaTipo</a> = <code>3 - Intervalo</code>;</li>
+<li class="">É de preenchimento obrigatório caso o campo <a href=#6-dosefrequenciatipo class="">doseFrequenciaTipo</a> for <code>1 - Turno</code> ou <code>2 - Frequência</code>.</li>
+</ul>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#dosefrequenciaunidademedida>doseFrequenciaUnidadeMedida</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=10-dtiniciotratamento>#10 dtInicioTratamento<a href=#10-dtiniciotratamento class=hash-link aria-label="Direct link to #10 dtInicioTratamento" title="Direct link to #10 dtInicioTratamento" translate=no>​</a></h4>
+<p>Data de início do tratamento.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Regra:</strong> Não pode ser anterior à <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#5-dataatendimento>dataAtendimento</a>.</p>
+<p><strong>Referência:</strong> A data deve ser apresentada seguindo o padrão <a href=https://pt.wikipedia.org/wiki/Era_Unix target=_blank rel="noopener noreferrer" class="">Epoch</a>, convertido em milissegundos. Para realizar a conversão, pode ser utilizado o conversor <a href=https://www.epochconverter.com/ target=_blank rel="noopener noreferrer" class="">Epoch Converter</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=11-duracaotratamento>#11 duracaoTratamento<a href=#11-duracaotratamento class=hash-link aria-label="Direct link to #11 duracaoTratamento" title="Direct link to #11 duracaoTratamento" translate=no>​</a></h4>
+<p>Tempo de duração do tratamento.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Condicional<td>-<td>999</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não pode ser preenchido caso o campo <a href=#4-doseunica class="">doseUnica</a> estiver marcado como "Verdadeiro";</li>
+<li class="">Não pode ser preenchido caso o campo <a href=#12-duracaotratamentomedida class="">duracaoTratamentoMedida</a> = <code>4 - Indeterminado</code>;</li>
+<li class="">O valor deste campo deve ser maior que o valor do campo <a href=#8-dosefrequenciaquantidade class="">doseFrequenciaQuantidade</a>, respeitando as devidas unidades de medidas.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=12-duracaotratamentomedida>#12 duracaoTratamentoMedida<a href=#12-duracaotratamentomedida class=hash-link aria-label="Direct link to #12 duracaoTratamentoMedida" title="Direct link to #12 duracaoTratamentoMedida" translate=no>​</a></h4>
+<p>Unidade de medida para o tempo de duração do tratamento.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Condicional<td>-<td>-</table>
+<p><strong>Regra:</strong> Não pode ser preenchido caso o campo <a href=#4-doseunica class="">doseUnica</a> estiver marcado como "Verdadeiro".</p>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#duracaotratamentomedida>duracaoTratamentoMedida</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=13-quantidadereceitada>#13 quantidadeReceitada<a href=#13-quantidadereceitada class=hash-link aria-label="Direct link to #13 quantidadeReceitada" title="Direct link to #13 quantidadeReceitada" translate=no>​</a></h4>
+<p>Quantidade receitada do medicamento/princípio ativo.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Sim<td>1<td>999</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=15-qtdosemanha>#15 qtDoseManha<a href=#15-qtdosemanha class=hash-link aria-label="Direct link to #15 qtDoseManha" title="Direct link to #15 qtDoseManha" translate=no>​</a></h4>
+<p>Quantidade de doses do medicamento/princípio ativo a ser administrada pelo paciente durante o turno da manhã.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>-<td>25<tr><td><strong>Regra:</strong><td><td><td></table>
+<ul>
+<li class="">Não pode ser preenchido caso o campo <a href=#4-doseunica class="">doseUnica</a> estiver marcado como "Verdadeiro".</li>
+<li class="">É obrigatório preencher no mínimo 2 turnos.</li>
+<li class="">A quantidade de doses por turno (manhã, tarde, noite) pode ser separada por barra ou vírgula:<!-- -->
+<ul>
+<li class=""><strong>Vírgula</strong>: Permitidos até 2 caracteres antes e depois (formatos: <code>x,x</code> | <code>xx,x</code> | <code>xx,xx</code> | <code>x,xx</code>).</li>
+<li class=""><strong>Barra</strong>: Permitido 1 caractere antes e depois (formato: <code>x/x</code>).</li>
+</ul>
+</li>
+<li class="">A soma das doses dos turnos deve ser igual à quantidade total da dose.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=16-qtdosetarde>#16 qtDoseTarde<a href=#16-qtdosetarde class=hash-link aria-label="Direct link to #16 qtDoseTarde" title="Direct link to #16 qtDoseTarde" translate=no>​</a></h4>
+<p>Quantidade de doses do medicamento/princípio ativo a ser administrada pelo paciente durante o turno da tarde.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>-<td>25<tr><td><strong>Regra:</strong><td><td><td></table>
+<ul>
+<li class="">Não pode ser preenchido caso o campo <a href=#4-doseunica class="">doseUnica</a> estiver marcado como "Verdadeiro".</li>
+<li class="">É obrigatório preencher no mínimo 2 turnos.</li>
+<li class="">A quantidade de doses por turno (manhã, tarde, noite) pode ser separada por barra ou vírgula:<!-- -->
+<ul>
+<li class=""><strong>Vírgula</strong>: Permitidos até 2 caracteres antes e depois (formatos: <code>x,x</code> | <code>xx,x</code> | <code>xx,xx</code> | <code>x,xx</code>).</li>
+<li class=""><strong>Barra</strong>: Permitido 1 caractere antes e depois (formato: <code>x/x</code>).</li>
+</ul>
+</li>
+<li class="">A soma das doses dos turnos deve ser igual à quantidade total da dose.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=17-qtdosenoite>#17 qtDoseNoite<a href=#17-qtdosenoite class=hash-link aria-label="Direct link to #17 qtDoseNoite" title="Direct link to #17 qtDoseNoite" translate=no>​</a></h4>
+<p>Quantidade de doses do medicamento/princípio ativo a ser administrada pelo paciente durante o turno da noite.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>-<td>25<tr><td><strong>Regra:</strong><td><td><td></table>
+<ul>
+<li class="">Não pode ser preenchido caso o campo <a href=#4-doseunica class="">doseUnica</a> estiver marcado como "Verdadeiro".</li>
+<li class="">É obrigatório preencher no mínimo 2 turnos.</li>
+<li class="">A quantidade de doses por turno (manhã, tarde, noite) pode ser separada por barra ou vírgula:<!-- -->
+<ul>
+<li class=""><strong>Vírgula</strong>: Permitidos até 2 caracteres antes e depois (formatos: <code>x,x</code> | <code>xx,x</code> | <code>xx,xx</code> | <code>x,xx</code>).</li>
+<li class=""><strong>Barra</strong>: Permitido 1 caractere antes e depois (formato: <code>x/x</code>).</li>
+</ul>
+</li>
+<li class="">A soma das doses dos turnos deve ser igual à quantidade total da dose.</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=solicitacoesoci>SolicitacoesOci<a href=#solicitacoesoci class=hash-link aria-label="Direct link to SolicitacoesOci" title="Direct link to SolicitacoesOci" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1-codigosigtap>#1 codigoSigtap<a href=#1-codigosigtap class=hash-link aria-label="Direct link to #1 codigoSigtap" title="Direct link to #1 codigoSigtap" translate=no>​</a></h4>
+<p>Código SIGTAP do procedimento de Oferta de Cuidado Integrado (OCI) solicitado.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Sim<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Só é possível inserir procedimentos SIGTAP cujo grupo é igual a <code>09 - Procedimentos para Ofertas de Cuidados Integrados</code>.</li>
+<li class="">Em um mesmo atendimento, não deve haver duplicidade de itens na lista. Cada procedimento de OCI deve ser registrado apenas uma vez.</li>
+<li class="">O código do procedimento SIGTAP deve ser inserido sem ponto ou hífen, ex: <code>0901010014</code>;</li>
+</ul>
+<p><strong>Referências:</strong></p>
+<ul>
+<li class="">Tabela do SIGTAP, competência 07/2026 disponível em: <a href=http://sigtap.datasus.gov.br/tabela-unificada/app/sec/procedimento/publicados/consultar target=_blank rel="noopener noreferrer" class="">Tabela Unificada SIGTAP</a>;</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=encaminhamentos>Encaminhamentos<a href=#encaminhamentos class=hash-link aria-label="Direct link to Encaminhamentos" title="Direct link to Encaminhamentos" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1-especialidade>#1 especialidade<a href=#1-especialidade class=hash-link aria-label="Direct link to #1 especialidade" title="Direct link to #1 especialidade" translate=no>​</a></h4>
+<p>Especialidade em que o cidadão será encaminhado.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Sim<td>--<td>--</table>
+<p><strong>Regra:</strong> Ao preencher este grupo, é obrigatório o preenchimento do campo <a href=#8tiposencamodonto class="">tiposEncamOdonto</a> com o valor da coluna <strong>Código do encaminhamento</strong> correspondente à especialidade do encaminhamento, conforme apresentado na tabela <a href=#especialidadeencaminhamentoatendimentoodontol%C3%B3gico class="">especialidadeEncaminhamentoAtendimentoOdontológico</a>.</p>
+<p><strong>Referência:</strong> <a href=#especialidadeencaminhamentoatendimentoodontol%C3%B3gico class="">especialidadeEncaminhamentoAtendimentoOdontológico</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2-hipotesediagnosticocid10>#2 hipoteseDiagnosticoCID10<a href=#2-hipotesediagnosticocid10 class=hash-link aria-label="Direct link to #2 hipoteseDiagnosticoCID10" title="Direct link to #2 hipoteseDiagnosticoCID10" translate=no>​</a></h4>
+<p>Hipótese/diagnóstico do encaminhamento com relação à tabela CID10.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>--<td>--</table>
+<p><strong>Regra:</strong> Deve ser preenchida somente CID10 permitida para o <a href=#14-sexo class="">Sexo</a> do cidadão.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=3-classificacaorisco>#3 classificacaoRisco<a href=#3-classificacaorisco class=hash-link aria-label="Direct link to #3 classificacaoRisco" title="Direct link to #3 classificacaoRisco" translate=no>​</a></h4>
+<p>Reere-se à classificação de risco.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Sim<td>--<td>--</table>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#classificacaorisco>classificacaoRisco</a>.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=resultadosexames>ResultadosExames<a href=#resultadosexames class=hash-link aria-label="Direct link to ResultadosExames" title="Direct link to ResultadosExames" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1-exame>#1 exame<a href=#1-exame class=hash-link aria-label="Direct link to #1 exame" title="Direct link to #1 exame" translate=no>​</a></h4>
+<p>Código do exame.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Sim<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Somente é permitido exames presentes na <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/exames_estruturados>Lista de exames com resultado estruturado</a>;</li>
+<li class="">Se o exame não tiver uma referência no SIGTAP, deve ser informado o código <strong>AB</strong> do exame.</li>
+</ul>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/exames_estruturados>Lista de exames com resultado estruturado</a>.</p>
+<p>Observações:</p>
+<ul>
+<li class="">Inserir o código do exame SIGTAP sem ponto ou hífen, ex: <code>0211070270</code>;</li>
+<li class="">Inserir o código do exame AB em caracteres maiúsculos, sem espaços, ex: <code>ABEX022</code>.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2-datasolicitacao>#2 dataSolicitacao<a href=#2-datasolicitacao class=hash-link aria-label="Direct link to #2 dataSolicitacao" title="Direct link to #2 dataSolicitacao" translate=no>​</a></h4>
+<p>Refere-se à data da solicitação do exame específico.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Não<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não pode ser posterior à <a href=#17-datahorainicialatendimento class="">dataHoraInicialAtendimento</a>;</li>
+<li class="">Não pode ser anterior à <a href=#1dtnascimento class="">dtNascimento</a>.</li>
+</ul>
+<p><strong>Referência:</strong> A data deve ser apresentada seguindo o padrão <a href=https://pt.wikipedia.org/wiki/Era_Unix target=_blank rel="noopener noreferrer" class="">Epoch</a>, convertido em milissegundos. Para realizar a conversão, pode ser utilizado o conversor <a href=https://www.epochconverter.com/ target=_blank rel="noopener noreferrer" class="">Epoch Converter</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=3-datarealizacao>#3 dataRealizacao<a href=#3-datarealizacao class=hash-link aria-label="Direct link to #3 dataRealizacao" title="Direct link to #3 dataRealizacao" translate=no>​</a></h4>
+<p>Refere-se à data da realização do exame específico.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não pode ser posterior à <a href=#17-datahorainicialatendimento class="">dataHoraInicialAtendimento</a>;</li>
+<li class="">Não pode ser anterior à <a href=#2-datasolicitacao class="">dataSolicitacao</a>;</li>
+<li class="">Não pode ser anterior à <a href=#1dtnascimento class="">dtNascimento</a>.</li>
+</ul>
+<p><strong>Referência:</strong> A data deve ser apresentada seguindo o padrão <a href=https://pt.wikipedia.org/wiki/Era_Unix target=_blank rel="noopener noreferrer" class="">Epoch</a>, convertido em milissegundos. Para realizar a conversão, pode ser utilizado o conversor <a href=https://www.epochconverter.com/ target=_blank rel="noopener noreferrer" class="">Epoch Converter</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=4-dataresultado>#4 dataResultado<a href=#4-dataresultado class=hash-link aria-label="Direct link to #4 dataResultado" title="Direct link to #4 dataResultado" translate=no>​</a></h4>
+<p>Refere-se à data do resultado do exame específico.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Não<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não pode ser posterior à <a href=#17-datahorainicialatendimento class="">dataHoraInicialAtendimento</a>;</li>
+<li class="">Não pode ser anterior à <a href=#3-datarealizacao class="">dataRealizacao</a>;</li>
+<li class="">Não pode ser anterior à <a href=#1dtnascimento class="">dtNascimento</a>.</li>
+</ul>
+<p><strong>Referência:</strong> A data deve ser apresentada seguindo o padrão <a href=https://pt.wikipedia.org/wiki/Era_Unix target=_blank rel="noopener noreferrer" class="">Epoch</a>, convertido em milissegundos. Para realizar a conversão, pode ser utilizado o conversor <a href=https://www.epochconverter.com/ target=_blank rel="noopener noreferrer" class="">Epoch Converter</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=5-resultadoexame>#5 resultadoExame<a href=#5-resultadoexame class=hash-link aria-label="Direct link to #5 resultadoExame" title="Direct link to #5 resultadoExame" translate=no>​</a></h4>
+<p>Refere-se ao resultado do exame.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;resultadoExame><td>Sim<td>1<td>3</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Para os exames <code>02.05.02.014-3 - Ultrassonografia obstétrica (ABEX024)</code>, <code>02.05.02.015-1 - Ultrassonografia obstétrica c/ doppler colorido e pulsado</code> e <code>02.05.01.005-9 - Ultrassonografia doppler de fluxo obstétrico</code> o campo <code>tipoResultado</code> deve ser preenchido pelo menos com o valor <code>3 - Semanas</code> ou <code>4 - Data</code> e não pode ser informado o <code>tipoResultado</code> = <code>1 - Valor</code>;</li>
+<li class="">Para os demais exames da <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/exames_estruturados>Lista de exames com resultado estruturado</a> somente poderá ser informado o <code>tipoResultado</code> = <code>1 - Valor</code>.</li>
+</ul>
+<p><strong>Referência:</strong> <a href=#resultadoexame class="">resultadoExame</a>.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=resultadoexame>resultadoExame<a href=#resultadoexame class=hash-link aria-label="Direct link to resultadoExame" title="Direct link to resultadoExame" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1-tiporesultado>#1 tipoResultado<a href=#1-tiporesultado class=hash-link aria-label="Direct link to #1 tipoResultado" title="Direct link to #1 tipoResultado" translate=no>​</a></h4>
+<p>Refere-se ao nome do campo que apresentará o resultado.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Sim<td>--<td>--</table>
+<p><strong>Regra:</strong> Deve ser preenchido com o respectivo valor da coluna <strong>Estrutura do resultado do exame</strong> da <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/exames_estruturados>Lista de exames com resultado estruturado</a> correspondente ao <a href=#1-exame class="">exame</a>.</p>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#tiporesultadoexame>tipoResultadoExame</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2-valorresultado>#2 valorResultado<a href=#2-valorresultado class=hash-link aria-label="Direct link to #2 valorResultado" title="Direct link to #2 valorResultado" translate=no>​</a></h4>
+<p>Refere-se ao resultado do exame propriamente dito e está relacionado com a informação do campo <a href=#1-tiporesultado class="">tipoResultado</a>.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Sim<td>--<td>--</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Se o campo <a href=#1-tiporesultado class="">tipoResultado</a> for igual a <code>1 - Valor</code> e o valor do campo <a href=#1-exame class="">exame</a> for:<!-- -->
+<ul>
+<li class=""><code>0211070270</code>, <code>0211070149</code> ou <code>ABEX020</code>, então preencher com os valores da tabela <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#testeorelhinha>testeOrelhinha</a>;</li>
+<li class=""><code>0205020178</code>, então preencher com os valores da tabela <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#ustransfontanela>usTransfontanela</a>;</li>
+<li class=""><code>0206010079</code>, então preencher com os valores da tabela <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#tomografiacomputadorizada>tomografiaComputadorizada</a>;</li>
+<li class=""><code>0207010064</code>, então preencher com os valores da tabela <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#ressonanciamagnetica>ressonanciaMagnetica</a>;</li>
+<li class=""><code>0211060100</code> ou <code>ABPG013</code>, então preencher com os valores da tabela <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#examefundoolho>exameFundoOlho</a>;</li>
+<li class=""><code>ABEX022</code>, então preencher com os valores da tabela <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#testeolhinho>testeOlhinho</a>;</li>
+<li class=""><code>0202020509</code>, então preencher com os valores da tabela <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#provalaco>provaLaco</a>;</li>
+<li class=""><code>0202010503</code> ou <code>ABEX008</code>, então preencher com os valores de <code>0,00</code> a <code>100,00</code>;</li>
+<li class=""><code>0202010295</code> ou <code>ABEX002</code>, então preencher com os valores de <code>1,00</code> a <code>10000,00</code>;</li>
+<li class=""><code>0202010279</code> ou <code>ABEX007</code>, então preencher com os valores de <code>1,00</code> a <code>10000,00</code>;</li>
+<li class=""><code>0202010287</code> ou <code>ABEX009</code>, então preencher com os valores de <code>1,00</code> a <code>10000,00</code>;</li>
+<li class=""><code>0202010678</code>, então preencher com os valores de <code>1,00</code> a <code>10000,00</code>;</li>
+<li class=""><code>0202010317</code> ou <code>ABEX003</code>, então preencher com os valores de <code>0,10</code> a <code>500,00</code>;</li>
+<li class=""><code>0202050025</code>, então preencher com os valores de <code>0,001</code> a <code>1000,000</code>.</li>
+</ul>
+</li>
+<li class="">Se o campo <a href=#1-tiporesultado class="">tipoResultado</a> for igual a <code>2 - Dias</code> e o valor do campo <a href=#1-exame class="">exame</a> for <code>02.05.02.014-3 (ABEX024)</code>, <code>02.05.02.015-1</code> ou <code>02.05.01.005-9</code>, este campo deve ser preenchido com valores de <code>0 a 6</code>;</li>
+<li class="">Se o campo <a href=#1-tiporesultado class="">tipoResultado</a> for igual a <code>3 - Semanas</code> e o valor do campo <a href=#1-exame class="">exame</a> for <code>02.05.02.014-3 (ABEX024)</code>, <code>02.05.02.015-1</code> ou <code>02.05.01.005-9</code>, este campo deve ser preenchido com valores de <code>0 a 42</code>;</li>
+<li class="">Se o campo <a href=#1-tiporesultado class="">tipoResultado</a> for igual a <code>4 - Data</code> e o valor do campo <a href=#1-exame class="">exame</a> for <code>02.05.02.014-3 (ABEX024)</code>, <code>02.05.02.015-1</code> ou <code>02.05.01.005-9</code>, este campo deve ser preenchido com uma data seguindo o padrão <a href=https://pt.wikipedia.org/wiki/Era_Unix target=_blank rel="noopener noreferrer" class="">Epoch</a>, convertido em milissegundos. Para realizar a conversão, pode ser utilizado o conversor <a href=https://www.epochconverter.com/ target=_blank rel="noopener noreferrer" class="">Epoch Converter</a> e a data não pode ser anterior à <a href=#3-datarealizacao class="">dataRealizacao</a>.</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=medicoes>medicoes<a href=#medicoes class=hash-link aria-label="Direct link to medicoes" title="Direct link to medicoes" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1circunferenciaabdominal>#1	circunferenciaAbdominal<a href=#1circunferenciaabdominal class=hash-link aria-label="Direct link to #1	circunferenciaAbdominal" title="Direct link to #1	circunferenciaAbdominal" translate=no>​</a></h4>
+<p>Circunferência abdominal do cidadão em centímetros.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Double<td>Não<td>0<td>5</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Apenas números e ponto (<code>.</code>);</li>
+<li class="">Máximo de 1 casa decimal;</li>
+<li class="">Valor mínimo 0.0 e máximo 99999.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2perimetropanturrilha>#2	perimetroPanturrilha<a href=#2perimetropanturrilha class=hash-link aria-label="Direct link to #2	perimetroPanturrilha" title="Direct link to #2	perimetroPanturrilha" translate=no>​</a></h4>
+<p>Perímetro da panturrilha do cidadão em centímetros.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Double<td>Não<td>0<td>5</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Apenas números e ponto (<code>.</code>);</li>
+<li class="">Máximo de 1 casa decimal;</li>
+<li class="">Valor mínimo 10.0 e máximo 99.0.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=3pressaoarterialsistolica>#3	pressaoArterialSistolica<a href=#3pressaoarterialsistolica class=hash-link aria-label="Direct link to #3	pressaoArterialSistolica" title="Direct link to #3	pressaoArterialSistolica" translate=no>​</a></h4>
+<p>Pressão arterial sistólica do cidadão em mmHg.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Não<td>0<td>3</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Caso este campo seja preenchido, torna-se obrigatório o preenchimento do campo <a href=#4pressaoarterialdiastolica class="">pressaoArterialDiastolica</a>.</li>
+<li class="">Valor mínimo 0 e máximo 999;</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=4pressaoarterialdiastolica>#4	pressaoArterialDiastolica<a href=#4pressaoarterialdiastolica class=hash-link aria-label="Direct link to #4	pressaoArterialDiastolica" title="Direct link to #4	pressaoArterialDiastolica" translate=no>​</a></h4>
+<p>Pressão arterial diastólica do cidadão em mmHg.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Não<td>0<td>3</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Caso este campo seja preenchido, torna-se obrigatório o preenchimento do campo <a href=#3pressaoarterialsistolica class="">pressaoArterialSistolica</a>.</li>
+<li class="">Valor mínimo 0 e máximo 999;</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=5frequenciarespiratoria>#5	frequenciaRespiratoria<a href=#5frequenciarespiratoria class=hash-link aria-label="Direct link to #5	frequenciaRespiratoria" title="Direct link to #5	frequenciaRespiratoria" translate=no>​</a></h4>
+<p>Frequência respiratória do cidadão em MPM.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Não<td>0<td>3</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Apenas números inteiros;</li>
+<li class="">Valor mínimo 0 e máximo 200.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=6frequenciacardiaca>#6	frequenciaCardiaca<a href=#6frequenciacardiaca class=hash-link aria-label="Direct link to #6	frequenciaCardiaca" title="Direct link to #6	frequenciaCardiaca" translate=no>​</a></h4>
+<p>Frequência cardíaca do cidadão em BPM.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Não<td>0<td>3</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Apenas números inteiros;</li>
+<li class="">Valor mínimo 0 e máximo 999.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=7temperatura>#7	temperatura<a href=#7temperatura class=hash-link aria-label="Direct link to #7	temperatura" title="Direct link to #7	temperatura" translate=no>​</a></h4>
+<p>Temperatura do cidadão em ºC.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Double<td>Não<td>0<td>4</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Apenas números e ponto (<code>.</code>);</li>
+<li class="">Máximo de 1 casa decimal;</li>
+<li class="">Valor mínimo 20.0 e máximo 45.0.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=8saturacaoo2>#8	saturacaoO2<a href=#8saturacaoo2 class=hash-link aria-label="Direct link to #8	saturacaoO2" title="Direct link to #8	saturacaoO2" translate=no>​</a></h4>
+<p>Saturação de oxigênio do cidadão em percentual.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Não<td>0<td>3</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Apenas números inteiros;</li>
+<li class="">Valor mínimo 0 e máximo 100.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=9glicemiacapilar>#9	glicemiaCapilar<a href=#9glicemiacapilar class=hash-link aria-label="Direct link to #9	glicemiaCapilar" title="Direct link to #9	glicemiaCapilar" translate=no>​</a></h4>
+<p>Glicemia capilar do cidadão em mg/dL.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Não<td>0<td>3</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Apenas números inteiros;</li>
+<li class="">Valor mínimo 0 e máximo 800;</li>
+<li class="">Caso este campo seja preenchido, torna-se obrigatório o preenchimento do campo <a href=#10-tipoglicemiacapilar class="">tipoGlicemiaCapilar</a>.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=10-tipoglicemiacapilar>#10 tipoGlicemiaCapilar<a href=#10-tipoglicemiacapilar class=hash-link aria-label="Direct link to #10 tipoGlicemiaCapilar" title="Direct link to #10 tipoGlicemiaCapilar" translate=no>​</a></h4>
+<p>Momento da coleta da glicemia capilar.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Não<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Apenas as opções <code>0</code>, <code>1</code>, <code>2</code> ou <code>3</code> são aceitas.</li>
+<li class="">Caso este campo seja preenchido, torna-se obrigatório o preenchimento do campo <a href=#9glicemiacapilar class="">glicemiaCapilar</a>.</li>
+</ul>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#tipoglicemiacapilar>TipoGlicemiaCapilar</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=11-peso>#11 peso<a href=#11-peso class=hash-link aria-label="Direct link to #11 peso" title="Direct link to #11 peso" translate=no>​</a></h4>
+<p>Peso do cidadão em quilogramas.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Double<td>Não<td>0<td>7</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Apenas números e ponto (<code>.</code>);</li>
+<li class="">Máximo de 3 casas decimais;</li>
+<li class="">Valor mínimo 0.5 e máximo 500.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=12-altura>#12 altura<a href=#12-altura class=hash-link aria-label="Direct link to #12 altura" title="Direct link to #12 altura" translate=no>​</a></h4>
+<p>Altura do cidadão em centímetros.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Double<td>Não<td>0<td>5</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Apenas números e ponto (<code>.</code>);</li>
+<li class="">Máximo de 1 casa decimal;</li>
+<li class="">Valor mínimo 20 e máximo 250.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=13-perimetrocefalico>#13 perimetroCefalico<a href=#13-perimetrocefalico class=hash-link aria-label="Direct link to #13 perimetroCefalico" title="Direct link to #13 perimetroCefalico" translate=no>​</a></h4>
+<p>Perímetro cefálico do cidadão em centímetros.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Double<td>Não<td>0<td>5</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Apenas números e ponto (<code>.</code>);</li>
+<li class="">Máximo de 1 casa decimal;</li>
+<li class="">Valor mínimo 10.0 e máximo 200.0.</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=problemacondicao>ProblemaCondicao<a href=#problemacondicao class=hash-link aria-label="Direct link to ProblemaCondicao" title="Direct link to ProblemaCondicao" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1-uuidproblema>#1 uuidProblema<a href=#1-uuidproblema class=hash-link aria-label="Direct link to #1 uuidProblema" title="Direct link to #1 uuidProblema" translate=no>​</a></h4>
+<p>Código identificador único do problema ou condição.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>0<td>44</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Se torna obrigatório caso preenchido <a href=#2-uuidevolucaoproblema class="">uuidEvolucaoProblema</a>, <a href=#3-cosequencialevolucao class="">coSequencialEvolucao</a> ou <a href=#6-situacao class="">situacao</a>.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2-uuidevolucaoproblema>#2 uuidEvolucaoProblema<a href=#2-uuidevolucaoproblema class=hash-link aria-label="Direct link to #2 uuidEvolucaoProblema" title="Direct link to #2 uuidEvolucaoProblema" translate=no>​</a></h4>
+<p>Código identificador único da evolução do problema ou condição.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>0<td>44</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Se torna obrigatório caso preenchido <a href=#1-uuidproblema class="">uuidProblema</a>, <a href=#3-cosequencialevolucao class="">coSequencialEvolucao</a> ou <a href=#6-situacao class="">situacao</a>.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=3-cosequencialevolucao>#3 coSequencialEvolucao<a href=#3-cosequencialevolucao class=hash-link aria-label="Direct link to #3 coSequencialEvolucao" title="Direct link to #3 coSequencialEvolucao" translate=no>​</a></h4>
+<p>Código sequencial da evolução dentro do próprio problema e condição atual.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Condicional<td>0<td>8</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">A primeira evolução do problema ou condição possui o valor 1, as evoluções subsequentes incrementam de 1 em 1;</li>
+<li class="">Não é recomendado repetir dentro do mesmo problema ou condição;</li>
+<li class="">É recomendado que o valor do sequencial seja reiniciado para cada problema ou condição novo;</li>
+<li class="">Se torna obrigatório caso preenchido <a href=#2-uuidevolucaoproblema class="">uuidEvolucaoProblema</a>, <a href=#1-uuidproblema class="">uuidProblema</a> ou <a href=#6-situacao class="">situacao</a>.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=4ciap>#4	ciap<a href=#4ciap class=hash-link aria-label="Direct link to #4	ciap" title="Direct link to #4	ciap" translate=no>​</a></h4>
+<p>Código da CIAP registrada no atendimento.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>0<td>22</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não deve repetir a mesma CIAP2;</li>
+<li class="">Não pode conter nenhum dos itens listados no grupo Procedimentos da Tabela CIAP2;</li>
+<li class="">Não é permitida CIAP2 relacionada ao pré-natal com uma CID de desfecho de gestação (exemplo: CIAP2 "GRAVIDEZ DE ALTO RISCO - W84" relacionada a CID10 "PARTO ÚNICO ESPONTÂNEO - O80");</li>
+<li class="">Não é permitida CIAP2 relacionada ao pré-natal caso a idade seja inferior a 9 anos;</li>
+<li class="">A CIAP2 "GRAVIDEZ - W78" só pode ser vinculada a uma CID10 da familia Z34;</li>
+<li class="">O código deve ser inserido em caracteres maiúsculos, sem espaços;</li>
+<li class="">Se torna obrigatório caso o campo <a href=#5cid10 class="">cid10</a> não seja preenchido.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=5cid10>#5	cid10<a href=#5cid10 class=hash-link aria-label="Direct link to #5	cid10" title="Direct link to #5	cid10" translate=no>​</a></h4>
+<p>Código da CID10 registrada no atendimento.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não deve repetir a mesma CID10;</li>
+<li class="">Não é permitida mais que uma CID10 da familia Z34 no mesmo registro;</li>
+<li class="">Se torna obrigatório caso o campo <a href=#4ciap class="">ciap</a> não seja preenchido.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=6-situacao>#6 situacao<a href=#6-situacao class=hash-link aria-label="Direct link to #6 situacao" title="Direct link to #6 situacao" translate=no>​</a></h4>
+<p>Situação do problema ou condição.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Quando a <a href=#4ciap class="">ciap</a> informada for "GRAVIDEZ - W78" não é permitido preencher a situação com o valor "1 - Latente";</li>
+<li class="">Apenas valores de <code>0</code> a <code>2</code>;</li>
+<li class="">Se torna obrigatório caso preenchido <a href=#2-uuidevolucaoproblema class="">uuidEvolucaoProblema</a>, <a href=#1-uuidproblema class="">uuidProblema</a> ou <a href=#3-cosequencialevolucao class="">coSequencialEvolucao</a>.</li>
+</ul>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#situacaoproblemascondicoes>SituacaoProblemasCondicoes</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=7-datainicioproblema>#7 dataInicioProblema<a href=#7-datainicioproblema class=hash-link aria-label="Direct link to #7 dataInicioProblema" title="Direct link to #7 dataInicioProblema" translate=no>​</a></h4>
+<p>Data de inicio do problema ou condição.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Não<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Deve ser igual ou posterior a <a href=#1dtnascimento class="">dtNascimento</a>;</li>
+<li class="">Deve ser anterior ou igual <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#5-dataatendimento>dataAtendimento</a>.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=8-datafimproblema>#8 dataFimProblema<a href=#8-datafimproblema class=hash-link aria-label="Direct link to #8 dataFimProblema" title="Direct link to #8 dataFimProblema" translate=no>​</a></h4>
+<p>Data de finalização do problema ou condição.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Condicional<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Se torna obrigatório quando o campo <a href=#6-situacao class="">situacao</a> possuir o valor "2 - Resolvido";</li>
+<li class="">Deve ser igual ou posterior a <a href=#1dtnascimento class="">dtNascimento</a>;</li>
+<li class="">Deve ser anterior ou igual <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#5-dataatendimento>dataAtendimento</a>;</li>
+<li class="">Deve ser posterior ou igual a <a href=#7-datainicioproblema class="">dataInicioProblema</a>.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=9-isavaliado>#9 isAvaliado<a href=#9-isavaliado class=hash-link aria-label="Direct link to #9 isAvaliado" title="Direct link to #9 isAvaliado" translate=no>​</a></h4>
+<p>Indicador se o problema ou condição foi avaliado durante o atendimento.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=ivcf>IVCF<a href=#ivcf class=hash-link aria-label="Direct link to IVCF" title="Direct link to IVCF" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1-resultado>#1 resultado<a href=#1-resultado class=hash-link aria-label="Direct link to #1 resultado" title="Direct link to #1 resultado" translate=no>​</a></h4>
+<p>Resultado em pontos do registro.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Sim<td>0<td>2</table>
+<p><strong>Regra:</strong> Valor mínimo 0 e máximo 40.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2-hassgidade>#2 hasSgIdade<a href=#2-hassgidade class=hash-link aria-label="Direct link to #2 hasSgIdade" title="Direct link to #2 hasSgIdade" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Idade".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=3-hassgpercepcaosaude>#3 hasSgPercepcaoSaude<a href=#3-hassgpercepcaosaude class=hash-link aria-label="Direct link to #3 hasSgPercepcaoSaude" title="Direct link to #3 hasSgPercepcaoSaude" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Percepção da saúde".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=4-hassgavdinstrumental>#4 hasSgAvdInstrumental<a href=#4-hassgavdinstrumental class=hash-link aria-label="Direct link to #4 hasSgAvdInstrumental" title="Direct link to #4 hasSgAvdInstrumental" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "AVD Instrumental".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=5-hassgavdbasica>#5 hasSgAvdBasica<a href=#5-hassgavdbasica class=hash-link aria-label="Direct link to #5 hasSgAvdBasica" title="Direct link to #5 hasSgAvdBasica" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "AVD Básica".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=6-hassgcognicao>#6 hasSgCognicao<a href=#6-hassgcognicao class=hash-link aria-label="Direct link to #6 hasSgCognicao" title="Direct link to #6 hasSgCognicao" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Cognição".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=7-hassghumor>#7 hasSgHumor<a href=#7-hassghumor class=hash-link aria-label="Direct link to #7 hasSgHumor" title="Direct link to #7 hasSgHumor" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Humor".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=8-hassgalcancepreensaopinca>#8 hasSgAlcancePreensaoPinca<a href=#8-hassgalcancepreensaopinca class=hash-link aria-label="Direct link to #8 hasSgAlcancePreensaoPinca" title="Direct link to #8 hasSgAlcancePreensaoPinca" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Alcance, preensão e pinça", do grupo "Mobilidade".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=9-hassgcapaerobicamuscular>#9 hasSgCapAerobicaMuscular<a href=#9-hassgcapaerobicamuscular class=hash-link aria-label="Direct link to #9 hasSgCapAerobicaMuscular" title="Direct link to #9 hasSgCapAerobicaMuscular" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Capacidade aeróbica e/ou muscular", do grupo "Mobilidade".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=10-hassgmarcha>#10 hasSgMarcha<a href=#10-hassgmarcha class=hash-link aria-label="Direct link to #10 hasSgMarcha" title="Direct link to #10 hasSgMarcha" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Marcha", do grupo "Mobilidade".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=11-hassgcontinencia>#11 hasSgContinencia<a href=#11-hassgcontinencia class=hash-link aria-label="Direct link to #11 hasSgContinencia" title="Direct link to #11 hasSgContinencia" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Continência esfincteriana", do grupo "Mobilidade".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=12-hassgvisao>#12 hasSgVisao<a href=#12-hassgvisao class=hash-link aria-label="Direct link to #12 hasSgVisao" title="Direct link to #12 hasSgVisao" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Visão", do grupo "Comunicação".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=13-hassgaudicao>#13 hasSgAudicao<a href=#13-hassgaudicao class=hash-link aria-label="Direct link to #13 hasSgAudicao" title="Direct link to #13 hasSgAudicao" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Audição", do grupo "Comunicação".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=14-hassgcomorbidade>#14 hasSgComorbidade<a href=#14-hassgcomorbidade class=hash-link aria-label="Direct link to #14 hasSgComorbidade" title="Direct link to #14 hasSgComorbidade" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Comorbidade múltipla".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=15-dataresultado>#15 dataResultado<a href=#15-dataresultado class=hash-link aria-label="Direct link to #15 dataResultado" title="Direct link to #15 dataResultado" translate=no>​</a></h4>
+<p>Data do registro do IVCF-20.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não pode ser posterior à data atual;</li>
+<li class="">Não pode ser posterior à dataHoraFinalAtendimento.</li>
+<li class="">A diferença entre a dataAtendimento e a dataNascimento deve ser maior ou igual a 60 anos.</li>
+</ul>
+<p><strong>Referência:</strong> A data deve ser apresentada seguindo o padrão <a href=https://pt.wikipedia.org/wiki/Era_Unix target=_blank rel="noopener noreferrer" class="">Epoch</a>, convertido em milissegundos. Para realizar a conversão, pode ser utilizado o conversor <a href=https://www.epochconverter.com/ target=_blank rel="noopener noreferrer" class="">Epoch Converter</a>.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=exame>Exame<a href=#exame class=hash-link aria-label="Direct link to Exame" title="Direct link to Exame" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1codigoexame>#1	codigoExame<a href=#1codigoexame class=hash-link aria-label="Direct link to #1	codigoExame" title="Direct link to #1	codigoExame" translate=no>​</a></h4>
+<p>Código do exame solicitado ou avaliado.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Sim<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Só é possível inserir exames cujo grupo é igual a <code>02 - Procedimentos com finalidade diagnóstica</code> ou exames que estejam presentes na tabela <a href=#listaexames class="">ListaExames</a>, neste caso, se o exame não tiver uma referência no SIGTAP, deve ser informado o código <strong>AB</strong> do exame;</li>
+<li class="">Não pode conter exames repetidos.</li>
+</ul>
+<p><strong>Referências:</strong></p>
+<ul>
+<li class="">Tabela do SIGTAP, competência 09/2026 disponível em: <a href=http://sigtap.datasus.gov.br/tabela-unificada/app/sec/procedimento/publicados/consultar target=_blank rel="noopener noreferrer" class="">Tabela Unificada SIGTAP</a>;</li>
+<li class=""><a href=#listaexames class="">ListaExames</a>.</li>
+</ul>
+<p>Observações:</p>
+<ul>
+<li class="">Inserir o código do exame SIGTAP sem ponto ou hífen, ex: <code>0214010015</code>;</li>
+<li class="">Inserir o código do exame AB em caracteres maiúsculos, sem espaços, ex: <code>ABEX022</code>.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2solicitadoavaliado>#2	solicitadoAvaliado<a href=#2solicitadoavaliado class=hash-link aria-label="Direct link to #2	solicitadoAvaliado" title="Direct link to #2	solicitadoAvaliado" translate=no>​</a></h4>
+<p>Código do indicador se o exame foi <code>Solicitado</code> e / ou <code>Avaliado</code>.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;String><td>Sim<td>1<td>2</table>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#situacaoexame>SituacaoExame</a>.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=listaprocedimentosrealizados>ListaProcedimentosRealizados<a href=#listaprocedimentosrealizados class=hash-link aria-label="Direct link to ListaProcedimentosRealizados" title="Direct link to ListaProcedimentosRealizados" translate=no>​</a></h3>
+<table><thead><tr><th>Código SIGTAP *<th>Descrição AB<th>Código AB correspondente<tbody><tr><td>03.07.02.001-0<td>Acesso a polpa dentária e medicação (por dente)<td>ABPO001<tr><td>03.07.04.014-3<td>Adaptação de Prótese Dentária<td>ABPO002<tr><td>01.01.02.005-8<td>Aplicação de cariostático (por dente)<td>ABPO003<tr><td>01.01.02.006-6<td>Aplicação de selante (por dente)<td>ABPO004<tr><td>01.01.02.007-4<td>Aplicação tópica de flúor (individual por sessão)<td>ABPO005<tr><td>03.07.01.001-5<td>Capeamento pulpar<td>ABPO006<tr><td>03.07.04.013-5<td>Cimentação de prótese dentária<td>ABPO007<tr><td>03.07.02.002-9<td>Curativo de demora c/ ou s/ preparo biomecânico<td>ABPO008<tr><td>04.01.01.003-1<td>Drenagem de abscesso<td>ABPG008<tr><td>01.01.02.008-2<td>Evidenciação de placa bacteriana<td>ABPO010<tr><td>04.14.02.012-0<td>Exodontia de dente decíduo<td>ABPO011<tr><td>04.14.02.013-8<td>Exodontia de dente permanente<td>ABPO012<tr><td>03.07.04.016-0<td>Instalação de prótese dentária<td>ABPO013<tr><td>03.07.04.007-0<td>Moldagem dento-gengival p/ construção de prótese dentária<td>ABPO014<tr><td>01.01.02.010-4<td>Orientação de Higiene Bucal<td>ABPO015<tr><td>03.07.03.004-0<td>Profilaxia / Remoção de placa bacteriana<td>ABPO016<tr><td>03.07.02.007-0<td>Pulpotomia dentária<td>ABPO017<tr><td>03.07.03.005-9<td>Raspagem alisamento e polimento supragengivais (por sextante)<td>ABPO019<tr><td>03.07.03.002-4<td>Raspagem alisamento subgengivais (por sextante)<td>ABPO020<tr><td>03.07.01.003-1<td>Restauração de dente permanente anterior com resina composta<td>ABPO022<tr><td>01.01.02.009-0<td>Selamento provisório de cavidade dentária<td>ABPO025<tr><td>04.14.02.038-3<td>Tratamento de alveolite<td>ABPO026<tr><td>04.14.02.040-5<td>Ulotomia / Ulectomia<td>ABPO027<tr><td>Não possui<td>Orientação Individual em Saúde<td>ABPG042</table>
+<p><em>* Procedimentos pertencentes a competência <strong>09/2026</strong> do SIGTAP.</em></p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=lista-de-procedimentos-por-local-e-quantidade-máxima-permitida>Lista de procedimentos por local e quantidade máxima permitida<a href=#lista-de-procedimentos-por-local-e-quantidade-máxima-permitida class=hash-link aria-label="Direct link to Lista de procedimentos por local e quantidade máxima permitida" title="Direct link to Lista de procedimentos por local e quantidade máxima permitida" translate=no>​</a></h3>
+<table><thead><tr><th>Código SIGTAP*<th>Descrição SIGTAP<th>Local<th>Quantidade máxima<tbody><tr><td>02.04.01.016-0<td>RADIOGRAFIA OCLUSAL<td>Arcada<td>2<tr><td>03.07.04.001-1<td>COLOCACAO DE PLACA DE MORDIDA<td>Arcada<td>2<tr><td>03.07.04.012-7<td>MANUTENÇÃO/CONSERTO DE APARELHO ORTODÔNTICO/ORTOPÉDICO<td>Arcada<td>2<tr><td>03.07.04.017-8<td>MOLDAGEM DENTO-GENGIVAL COM FINALIDADE ORTODÔNTICA<td>Arcada<td>2<tr><td>04.14.01.036-1<td>EXERESE DE CISTO ODONTOGÊNICO E NÃO-ODONTOGÊNICO<td>Arcada<td>2<tr><td>04.14.01.038-8<td>TRATAMENTO CIRÚRGICO DE FÍSTULA INTRA / EXTRAORAL<td>Arcada<td>2<tr><td>04.14.02.004-9<td>CORREÇÃO DE BRIDAS MUSCULARES<td>Arcada<td>2<tr><td>04.14.02.005-7<td>CORREÇÃO DE IRREGULARIDADES DE REBORDO ALVEOLAR<td>Arcada<td>2<tr><td>04.14.02.029-4<td>REMOÇÃO DE TORUS E EXOSTOSES<td>Arcada<td>2<tr><td>04.04.02.044-5<td>CONTENÇÃO DE DENTES POR SPLINTAGEM<td>Arcada<td>2<tr><td>04.04.02.061-5<td>REDUÇÃO DE LUXAÇÃO TÊMPORO-MANDIBULAR<td>Arcada<td>2<tr><td>04.04.02.062-3<td>RETIRADA DE MATERIAL DE SÍNTESE ÓSSEA / DENTÁRIA<td>Arcada<td>2<tr><td>07.01.07.006-4<td>MANTENEDOR DE ESPAÇO<td>Arcada<td>2<tr><td>07.01.07.007-2<td>PLACA OCLUSAL<td>Arcada<td>2<tr><td>07.01.07.008-0<td>PLANO INCLINADO<td>Arcada<td>2<tr><td>07.01.07.009-9<td>PROTESE PARCIAL MANDIBULAR REMOVIVEL<td>Arcada<td>2<tr><td>07.01.07.010-2<td>PROTESE PARCIAL MAXILAR REMOVIVEL<td>Arcada<td>2<tr><td>07.01.07.011-0<td>PROTESE TEMPORARIA<td>Arcada<td>2<tr><td>07.01.07.012-9<td>PROTESE TOTAL MANDIBULAR<td>Arcada<td>2<tr><td>07.01.07.013-7<td>PROTESE TOTAL MAXILAR<td>Arcada<td>2<tr><td>07.01.07.001-3<td>APARELHO FIXO BILATERAL PARA FECHAMENTO DE DIASTEMA<td>Arcada<td>2<tr><td>07.01.07.017-0<td>APARELHO ORTODÔNTICO FIXO<td>Arcada<td>2<tr><td>07.01.07.002-1<td>APARELHO ORTOPÉDICO E ORTODÔNTICO REMOVÍVEL<td>Arcada<td>2<tr><td>07.01.07.016-1<td>APARELHO ORTOPÉDICO FIXO<td>Arcada<td>2<tr><td>07.01.07.003-0<td>APARELHO P/ BLOQUEIO MAXILO-MANDIBULAR<td>Arcada<td>2<tr><td>01.01.02.005-8<td>APLICAÇÃO DE CARIOSTÁTICO (POR DENTE)<td>Dente<td>32<tr><td>01.01.02.006-6<td>APLICAÇÃO DE SELANTE (POR DENTE)<td>Dente<td>32<tr><td>01.01.02.009-0<td>SELAMENTO PROVISÓRIO DE CAVIDADE DENTÁRIA<td>Dente<td>32<tr><td>02.04.01.021-7<td>RADIOGRAFIA INTERPROXIMAL (BITE WING)<td>Dente<td>32<tr><td>02.04.01.022-5<td>RADIOGRAFIA PERIAPICAL<td>Dente<td>32<tr><td>03.07.01.001-5<td>CAPEAMENTO PULPAR<td>Dente<td>32<tr><td>03.07.01.003-1<td>RESTAURAÇÃO DE DENTE PERMANENTE ANTERIOR COM RESINA COMPOSTA<td>Dente<td>32<tr><td>03.07.01.006-6<td>TRATAMENTO INICIAL DO DENTE TRAUMATIZADO<td>Dente<td>32<tr><td>03.07.01.007-4<td>TRATAMENTO RESTAURADOR ATRAUMÁTICO (TRA/ART)<td>Dente<td>32<tr><td>03.07.01.008-2<td>RESTAURAÇÃO DE DENTE DECÍDUO POSTERIOR COM RESINA COMPOSTA<td>Dente<td>32<tr><td>03.07.01.009-0<td>RESTAURAÇÃO DE DENTE DECÍDUO POSTERIOR COM AMÁLGAMA<td>Dente<td>32<tr><td>03.07.01.010-4<td>RESTAURAÇÃO DE DENTE DECÍDUO POSTERIOR COM IONÔMERO DE VIDRO<td>Dente<td>32<tr><td>03.07.01.011-2<td>RESTAURAÇÃO DE DENTE DECÍDUO ANTERIOR COM RESINA COMPOSTA.<td>Dente<td>32<tr><td>03.07.01.012-0<td>RESTAURAÇÃO DE DENTE PERMANENTE POSTERIOR COM RESINA COMPOSTA<td>Dente<td>32<tr><td>03.07.01.013-9<td>RESTAURAÇÃO DE DENTE PERMANENTE POSTERIOR COM AMÁLGAMA<td>Dente<td>32<tr><td>03.07.02.001-0<td>ACESSO A POLPA DENTARIA E MEDICACAO (POR DENTE)<td>Dente<td>32<tr><td>03.07.02.002-9<td>CURATIVO DE DEMORA C/ OU S/ PREPARO BIOMECANICO<td>Dente<td>32<tr><td>03.07.02.003-7<td>TRATAMENTO ENDODÔNTICO DE DENTE DECÍDUO<td>Dente<td>32<tr><td>03.07.02.004-5<td>TRATAMENTO ENDODÔNTICO DE DENTE PERMANENTE BIRRADICULAR<td>Dente<td>32<tr><td>03.07.02.005-3<td>TRATAMENTO ENDODÔNTICO DE DENTE PERMANENTE COM TRÊS OU MAIS RAÍZES<td>Dente<td>32<tr><td>03.07.02.006-1<td>TRATAMENTO ENDODÔNTICO DE DENTE PERMANENTE UNIRRADICULAR<td>Dente<td>32<tr><td>03.07.02.007-0<td>PULPOTOMIA DENTÁRIA<td>Dente<td>32<tr><td>03.07.02.008-8<td>RETRATAMENTO ENDODÔNTICO EM DENTE PERMANENTE BI-RADICULAR<td>Dente<td>32<tr><td>03.07.02.009-6<td>RETRATAMENTO ENDODÔNTICO EM DENTE PERMANENTE COM 3 OU MAIS RAÍZES<td>Dente<td>32<tr><td>03.07.02.010-0<td>RETRATAMENTO ENDODÔNTICO EM DENTE PERMANENTE UNI-RADICULAR<td>Dente<td>32<tr><td>03.07.02.011-8<td>SELAMENTO DE PERFURAÇÃO RADICULAR<td>Dente<td>32<tr><td>03.07.04.007-0<td>MOLDAGEM DENTO-GENGIVAL P/ CONSTRUCAO DE PROTESE DENTARIA<td>Dente<td>32<tr><td>03.07.04.008-9<td>REEMBASAMENTO E CONSERTO DE PROTESE DENTARIA<td>Dente<td>32<tr><td>03.07.04.013-5<td>CIMENTAÇÃO DE PRÓTESE DENTÁRIA<td>Dente<td>32<tr><td>03.07.04.014-3<td>ADAPTAÇÃO DE PRÓTESE DENTÁRIA<td>Dente<td>32<tr><td>03.07.04.015-1<td>AJUSTE OCLUSAL<td>Dente<td>32<tr><td>03.07.04.016-0<td>INSTALAÇÃO DE PRÓTESE DENTÁRIA<td>Dente<td>32<tr><td>04.14.02.002-2<td>APICECTOMIA COM OU SEM OBTURAÇÃO RETRÓGRADA<td>Dente<td>32<tr><td>04.14.02.007-3<td>CURETAGEM PERIAPICAL<td>Dente<td>32<tr><td>04.14.02.012-0<td>EXODONTIA DE DENTE DECÍDUO<td>Dente<td>32<tr><td>04.14.02.013-8<td>EXODONTIA DE DENTE PERMANENTE<td>Dente<td>32<tr><td>04.14.02.021-9<td>ODONTOSECÇÃO / RADILECTOMIA / TUNELIZAÇÃO<td>Dente<td>32<tr><td>04.14.02.024-3<td>REIMPLANTE E TRANSPLANTE DENTAL (POR ELEMENTO)<td>Dente<td>32<tr><td>04.14.02.027-8<td>REMOÇÃO DE DENTE RETIDO (INCLUSO / IMPACTADO)<td>Dente<td>32<tr><td>04.14.02.036-7<td>TRATAMENTO CIRÚRGICO PARA TRACIONAMENTO DENTAL<td>Dente<td>32<tr><td>04.14.02.038-3<td>TRATAMENTO DE ALVEOLITE<td>Dente<td>32<tr><td>04.14.02.040-5<td>ULOTOMIA/ULECTOMIA<td>Dente<td>32<tr><td>07.01.07.005-6<td>COROA PROVISORIA<td>Dente<td>32<tr><td>07.01.07.014-5<td>PROTESES CORONARIAS / INTRA-RADICULARES FIXAS / ADESIVAS (POR ELEMENTO)<td>Dente<td>32<tr><td>07.01.07.004-8<td>COROA DE ACO E POLICARBOXILATO<td>Dente<td>32<tr><td>07.01.07.015-3<td>PRÓTESE DENTÁRIA SOBRE IMPLANTE<td>Dente<td>32<tr><td>03.07.03.002-4<td>RASPAGEM ALISAMENTO SUBGENGIVAIS (POR SEXTANTE)<td>Sextante<td>6<tr><td>03.07.03.003-2<td>RASPAGEM CORONO-RADICULAR (POR SEXTANTE)<td>Sextante<td>6<tr><td>03.07.03.005-9<td>RASPAGEM ALISAMENTO E POLIMENTO SUPRAGENGIVAIS (POR SEXTANTE)<td>Sextante<td>6<tr><td>04.14.02.003-0<td>APROFUNDAMENTO DE VESTÍBULO ORAL (POR SEXTANTE)<td>Sextante<td>6<tr><td>04.14.02.015-4<td>GENGIVECTOMIA (POR SEXTANTE)<td>Sextante<td>6<tr><td>04.14.02.014-6<td>EXODONTIA MÚLTIPLA COM ALVEOLOPLASTIA POR SEXTANTE<td>Sextante<td>6<tr><td>04.14.02.016-2<td>GENGIVOPLASTIA (POR SEXTANTE)<td>Sextante<td>6<tr><td>04.14.02.037-5<td>TRATAMENTO CIRÚRGICO PERIODONTAL (POR SEXTANTE)<td>Sextante<td>6<tr><td><em>* Procedimentos pertencentes a competência <strong>09/2026</strong> do SIGTAP.</em><td><td><td></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=especialidadeencaminhamentoatendimentoodontológico>especialidadeEncaminhamentoAtendimentoOdontológico<a href=#especialidadeencaminhamentoatendimentoodontológico class=hash-link aria-label="Direct link to especialidadeEncaminhamentoAtendimentoOdontológico" title="Direct link to especialidadeEncaminhamentoAtendimentoOdontológico" translate=no>​</a></h3>
+<p><strong>Referência para código do encaminhamento:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#condutaencaminhamentoodonto>CondutaEncaminhamentoOdonto</a></p>
+<table><thead><tr><th>Código<th>Especialidade<th>Código do encaminhamento<tbody><tr><td>63<td>CONSULTA EM ODONTOLOGIA - ENDODONTIA<td><code>3 - Endodontia</code><tr><td>64<td>CONSULTA EM ODONTOLOGIA - PACIENTE COM NECESSIDADE ESPECIAL<td><code>1 - Atendimento à pacientes com necessidades especiais</code><tr><td>65<td>CONSULTA EM CIRURGIA BUCO-MAXILO FACIAL<td><code>2 - Cirurgia BMF</code><tr><td>66<td>CONSULTA EM ODONTOLOGIA - BUCO-MAXILO FACIAL<td><code>2 - Cirurgia BMF</code><tr><td>67<td>CONSULTA EM ODONTOLOGIA - ESTOMATOLOGIA<td><code>4 - Estomatologia</code><tr><td>68<td>CONSULTA EM ODONTOLOGIA - IMPLANTODONTIA<td><code>5 - Implantodontia</code><tr><td>69<td>CONSULTA EM ODONTOPEDIATRIA<td><code>6 - Odontopediatria</code><tr><td>70<td>CONSULTA EM ODONTOLOGIA - ORTODONTIA<td><code>7 - Ortodontia / Ortopedia</code><tr><td>71<td>CONSULTA EM ODONTOLOGIA - PERIODONTIA<td><code>8 - Periodontia</code><tr><td>72<td>CONSULTA EM ODONTOLOGIA - PRÓTESE DENTÁRIA<td><code>9 - Prótese dentária</code><tr><td>73<td>CONSULTA EM ODONTOLOGIA - RADIOLOGIA<td><code>10 - Radiologia</code><tr><td>74<td>CONSULTA EM ODONTOLOGIA - DENTÍSTICA<td><code>11 - Outros</code><tr><td>75<td>CONSULTA EM ODONTOLOGIA - DISFUNÇÃO TÊMPORO MANDIBULAR<td><code>11 - Outros</code><tr><td>76<td>CONSULTA EM ODONTOLOGIA - DOR ORO-FACIAL<td><code>11 - Outros</code></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=listaexames>ListaExames<a href=#listaexames class=hash-link aria-label="Direct link to ListaExames" title="Direct link to ListaExames" translate=no>​</a></h3>
+<table><thead><tr><th>Código SIGTAP*<th>Descrição AB<th>Código AB correspondente<tbody><tr><td>02.02.01.029-5<td>Colesterol total<td>ABEX002<tr><td>02.02.01.031-7<td>Creatinina<td>ABEX003<tr><td>02.02.05.001-7<td>EAS / EQU<td>ABEX027<tr><td>02.11.02.003-6<td>Eletrocardiograma<td>ABEX004<tr><td>02.02.02.035-5<td>Eletroforese de Hemoglobina<td>ABEX030<tr><td>02.11.08.005-5<td>Espirometria<td>ABEX005<tr><td>02.02.08.011-0<td>Exame de escarro<td>ABEX006<tr><td>02.02.01.047-3<td>Glicemia<td>ABEX026<tr><td>02.02.01.027-9<td>HDL<td>ABEX007<tr><td>02.02.01.050-3<td>Hemoglobina glicada<td>ABEX008<tr><td>02.02.02.038-0<td>Hemograma<td>ABEX028<tr><td>02.02.01.028-7<td>LDL<td>ABEX009<tr><td>Não possui<td>Retinografia/Fundo de olho com oftalmologista<td>ABEX013<tr><td>02.02.03.063-6<td>Sorologia de Hepatite B<td>-<tr><td>02.02.03.067-9<td>Sorologia de Hepatite C<td>-<tr><td>02.02.03.068-7<td>Sorologia de Hepatite D<td>-<tr><td>02.02.03.111-0<td>Sorologia de Sífilis (VDRL)<td>ABEX019<tr><td>02.02.03.090-3<td>Sorologia para Dengue<td>ABEX016<tr><td>02.02.03.030-0<td>Sorologia para HIV<td>ABEX018<tr><td>02.02.12.009-0<td>Teste indireto de antiglobulina humana (TIA)<td>ABEX031<tr><td>02.11.07.014-9<td>Teste da orelhinha<td>ABEX020<tr><td>02.02.06.021-7<td>Teste de gravidez<td>ABEX023<tr><td>Não possui<td>Teste do olhinho<td>ABEX022<tr><td>02.02.11.005-2<td>Teste do pezinho<td>ABEX021<tr><td>02.05.02.014-3<td>Ultrassonografia obstétrica<td>ABEX024<tr><td>02.02.08.008-0<td>Urocultura<td>ABEX029<tr><td><em>* Procedimentos pertencentes a competência <strong>09/2026</strong> do SIGTAP.</em><td><td></table></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Páginas de documentação"><a class="pagination-nav__link pagination-nav__link--prev" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fai><div class=pagination-nav__sublabel>Anterior</div><div class=pagination-nav__label>Atendimento Individual</div></a><a class="pagination-nav__link pagination-nav__link--next" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fac><div class=pagination-nav__sublabel>Próxima</div><div class=pagination-nav__label>Atividade Coletiva</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href=#fichaatendimentoodontologicomaster class="table-of-contents__link toc-highlight">FichaAtendimentoOdontologicoMaster</a><li><a href=#fichaatendimentoodontologicochild class="table-of-contents__link toc-highlight">FichaAtendimentoOdontologicoChild</a><li><a href=#procedimentoquantidade class="table-of-contents__link toc-highlight">ProcedimentoQuantidade</a><li><a href=#medicamentos class="table-of-contents__link toc-highlight">Medicamentos</a><li><a href=#solicitacoesoci class="table-of-contents__link toc-highlight">SolicitacoesOci</a><li><a href=#encaminhamentos class="table-of-contents__link toc-highlight">Encaminhamentos</a><li><a href=#resultadosexames class="table-of-contents__link toc-highlight">ResultadosExames</a><li><a href=#resultadoexame class="table-of-contents__link toc-highlight">resultadoExame</a><li><a href=#medicoes class="table-of-contents__link toc-highlight">medicoes</a><li><a href=#problemacondicao class="table-of-contents__link toc-highlight">ProblemaCondicao</a><li><a href=#ivcf class="table-of-contents__link toc-highlight">IVCF</a><li><a href=#exame class="table-of-contents__link toc-highlight">Exame</a><li><a href=#listaprocedimentosrealizados class="table-of-contents__link toc-highlight">ListaProcedimentosRealizados</a><li><a href=#lista-de-procedimentos-por-local-e-quantidade-máxima-permitida class="table-of-contents__link toc-highlight">Lista de procedimentos por local e quantidade máxima permitida</a><li><a href=#especialidadeencaminhamentoatendimentoodontológico class="table-of-contents__link toc-highlight">especialidadeEncaminhamentoAtendimentoOdontológico</a><li><a href=#listaexames class="table-of-contents__link toc-highlight">ListaExames</a></ul></div></div></div></div></main></div></div></div></div></body>

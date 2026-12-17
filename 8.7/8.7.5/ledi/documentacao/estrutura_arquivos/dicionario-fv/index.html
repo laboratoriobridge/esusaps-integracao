@@ -1,0 +1,848 @@
+<!doctype html><html lang=en dir=ltr class="docs-wrapper plugin-docs plugin-id-ledi docs-version-current docs-doc-page docs-doc-id-documentacao/estrutura_arquivos/dicionario-fv" data-has-hydrated=false><head><meta charset=UTF-8><meta name=generator content="Docusaurus v3.10.2"><title data-rh=true>Modelo de Informação de Vacinação | Integração e-SUS APS</title><meta data-rh=true name=viewport content="width=device-width, initial-scale=1.0"/><meta data-rh=true name=twitter:card content=summary_large_image /><meta data-rh=true property=og:image content=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/img/bridge-logo-lg.png /><meta data-rh=true name=twitter:image content=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/img/bridge-logo-lg.png /><meta data-rh=true property=og:url content=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fv /><meta data-rh=true property=og:locale content=en /><meta data-rh=true name=docusaurus_locale content=en /><meta data-rh=true name=docsearch:language content=en /><meta data-rh=true name=docusaurus_version content=current /><meta data-rh=true name=docusaurus_tag content=docs-ledi-current /><meta data-rh=true name=docsearch:version content=current /><meta data-rh=true name=docsearch:docusaurus_tag content=docs-ledi-current /><meta data-rh=true property=og:title content="Modelo de Informação de Vacinação | Integração e-SUS APS"/><meta data-rh=true name=description content=FichaVacinacaoMaster /><meta data-rh=true property=og:description content=FichaVacinacaoMaster /><link data-rh=true rel=icon href=/8.7/8.7.5/img/logo-esus.png /><link data-rh=true rel=canonical href=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fv /><link data-rh=true rel=alternate href=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fv hreflang=en /><link data-rh=true rel=alternate href=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fv hreflang=x-default /><script data-rh=true type=application/ld+json>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/","name":"LEDI","position":1},{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/","name":"Layout e-SUS APS de Dados e Interface Versão 8.7.5","position":2},{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/","name":"Estrutura dos arquivos (Modelos de informação)","position":3},{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fv","name":"Vacinação","position":4}]}</script><link rel=stylesheet href=/8.7/8.7.5/assets/css/styles.8a5a9124.css /><script src=/8.7/8.7.5/assets/js/runtime~main.e4eeff56.js defer></script><script src=/8.7/8.7.5/assets/js/main.ebac97e3.js defer></script></head><body><svg style="display: none;"><defs>
+<symbol id=theme-svg-external-link viewBox="0 0 24 24"><path fill=currentColor d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{for(var[t,e]of new URLSearchParams(window.location.search).entries())if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id=__docusaurus><link rel=preload as=image href=/8.7/8.7.5/img/logo-esus.png /><div role=region aria-label="Skip to main content"><a class=skipToContent_fXgn href=#__docusaurus_skipToContent_fallback>Skip to main content</a></div><nav aria-label=Main class="theme-layout-navbar navbar navbar--fixed-top"><div class=navbar__inner><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded=false class="navbar__toggle clean-btn" type=button><svg width=30 height=30 viewBox="0 0 30 30" aria-hidden=true><path stroke=currentColor stroke-linecap=round stroke-miterlimit=10 stroke-width=2 d="M4 7h22M4 15h22M4 23h22"/></svg></button><a class=navbar__brand href=/8.7/8.7.5/><div class=navbar__logo><img src=/8.7/8.7.5/img/logo-esus.png alt="e-SUS APS" class="themedComponent_mlkZ themedComponent--light_NVdE"/><img src=/8.7/8.7.5/img/logo-esus.png alt="e-SUS APS" class="themedComponent_mlkZ themedComponent--dark_xIcU"/></div><b class="navbar__title text--truncate">Integração</b></a><a aria-current=page class="navbar__item navbar__link navbar__link--active" href=/8.7/8.7.5/ledi/>LEDI</a><a class="navbar__item navbar__link" href=/8.7/8.7.5/dw/>DW PEC</a><a class="navbar__item navbar__link" href=/8.7/8.7.5/sistemas_externos/>Sistemas externos</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="navbar__item dropdown dropdown--hoverable dropdown--right"><a href=# aria-haspopup=true aria-expanded=false role=button class=navbar__link>8.7.5</a><ul class=dropdown__menu><li class=""><a class="dropdown__link dropdown__link--active" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fv>8.7.5</a><li class=""><hr class=dropdown-separator><li class=""><a class=dropdown__link href=/historico/>Ver versões anteriores</a></ul></div><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type=button disabled title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill=currentColor d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill=currentColor d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill=currentColor d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"/></svg></button></div><div class=navbarSearchContainer_Bca1><div class="navbar__search searchBarContainer_NW3z" dir=ltr><input placeholder=Search aria-label=Search class="navbar__search-input searchInput_YFbd" value="" /><div class="loadingRing_RJI3 searchBarLoadingRing_YnHq"><div></div><div></div><div></div><div></div></div></div></div></div></div><div role=presentation class=navbar-sidebar__backdrop></div></nav><div id=__docusaurus_skipToContent_fallback class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class=docsWrapper_hBAB><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type=button></button><div class=docRoot_UBD9><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class=sidebarViewport_aRkj><div class=sidebar_njMd><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" href=/8.7/8.7.5/ledi/><span class=categoryLinkLabel_W154>Layout e-SUS APS de Dados e Interface</span></a><button aria-label="Collapse sidebar category 'Layout e-SUS APS de Dados e Interface'" aria-expanded=true type=button class="clean-btn menu__caret"></button></div><ul class=menu__list><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" tabindex=0 href=/8.7/8.7.5/ledi/documentacao/><span class=categoryLinkLabel_W154>Layout e-SUS APS de Dados e Interface Versão 8.7.5</span></a><button aria-label="Collapse sidebar category 'Layout e-SUS APS de Dados e Interface Versão 8.7.5'" aria-expanded=true type=button class="clean-btn menu__caret"></button></div><ul class=menu__list><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/><span class=categoryLinkLabel_W154>Estrutura dos arquivos (Modelos de informação)</span></a><button aria-label="Collapse sidebar category 'Estrutura dos arquivos (Modelos de informação)'" aria-expanded=true type=button class="clean-btn menu__caret"></button></div><ul class=menu__list><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/camada-transporte><span class=linkLabel_WmDU>Camada de Transporte de Dados</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport><span class=linkLabel_WmDU>Cabeçalho (headerTransport)</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fci><span class=linkLabel_WmDU>Cadastro Individual</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fcd><span class=linkLabel_WmDU>Cadastro Domiciliar e Territorial</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fai><span class=linkLabel_WmDU>Atendimento Individual</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fao><span class=linkLabel_WmDU>Atendimento Odontológico Individual</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fac><span class=linkLabel_WmDU>Atividade Coletiva</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fp><span class=linkLabel_WmDU>Procedimentos</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fvd><span class=linkLabel_WmDU>Visita Domiciliar e Territorial</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-mca><span class=linkLabel_WmDU>Marcadores de Consumo Alimentar</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fae><span class=linkLabel_WmDU>Avaliação de Elegibilidade</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fad><span class=linkLabel_WmDU>Atendimento Domiciliar</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fczm><span class=linkLabel_WmDU>Complementar - Síndrome Neurológica por Zika / Microcefalia</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class="menu__link menu__link--active" aria-current=page tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fv><span class=linkLabel_WmDU>Vacinação</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fcc><span class=linkLabel_WmDU>Cuidado Compartilhado</span></a></ul><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex=0 href=/8.7/8.7.5/ledi/documentacao/referencias/><span class=categoryLinkLabel_W154>Referências</span></a><button aria-label="Expand sidebar category 'Referências'" aria-expanded=false type=button class="clean-btn menu__caret"></button></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex=0 href=/8.7/8.7.5/ledi/documentacao/regras/><span class=categoryLinkLabel_W154>Regras</span></a><button aria-label="Expand sidebar category 'Regras'" aria-expanded=false type=button class="clean-btn menu__caret"></button></div><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/api_transmissao/api_transmissao_registro_LEDI><span class=linkLabel_WmDU>API para transmissão de registros no formato LEDI</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/thrift-xsd><span class=linkLabel_WmDU>Registros Thrift / XSD por Modelo de Informação</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/principais_alteracoes><span class=linkLabel_WmDU>Principais alterações entre versões recentes</span></a></ul></ul></ul></nav></div></div></aside><main class=docMainContainer_TBSr><div class="container padding-top--md padding-bottom--lg"><div class=row><div class="col docItemCol_VOVn"><div class=docItemContainer_Djhp><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Alpn" aria-label=Breadcrumbs><ul class=breadcrumbs><li class=breadcrumbs__item><a aria-label="Home page" class=breadcrumbs__link href=/8.7/8.7.5/><svg viewBox="0 0 24 24" class=breadcrumbHomeIcon_xK9p><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill=currentColor /></svg></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/integracao><span>Integração e-SUS APS</span></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/ledi/><span>LEDI</span></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/ledi/documentacao/><span>Layout e-SUS APS de Dados e Interface Versão 8.7.5</span></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/><span>Estrutura dos arquivos (Modelos de informação)</span></a><li class="breadcrumbs__item breadcrumbs__item--active"><span class=breadcrumbs__link>Vacinação</span></ul></nav><div class="printMenu_uQfa print-menu"><button type=button class=printMenuButton_MNWu aria-haspopup=menu aria-expanded=false>Imprimir ▾</button></div><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type=button class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>Modelo de Informação de Vacinação</h1></header><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=fichavacinacaomaster>FichaVacinacaoMaster<a href=#fichavacinacaomaster class=hash-link aria-label="Direct link to FichaVacinacaoMaster" title="Direct link to FichaVacinacaoMaster" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1-uuidficha>#1 uuidFicha<a href=#1-uuidficha class=hash-link aria-label="Direct link to #1 uuidFicha" title="Direct link to #1 uuidFicha" translate=no>​</a></h4>
+<p>Código UUID para identificar o registro na base de dados nacional.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Sim<td>36<td>44</table>
+<p><strong>Regra:</strong> É recomendado concatenar o CNES na frente do UUID, de modo que os 7 dígitos (CNES) + 1 de hífen somados aos 36 (32 caracteres + 4 hífen) do UUID são a limitação de 44 bytes do campo. Formato canônico.</p>
+<p><strong>Referência:</strong> Para ver a referência sobre o UUID, acesse <a href=https://en.wikipedia.org/wiki/Universally_unique_identifier target=_blank rel="noopener noreferrer" class="">UUID Wikipedia</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2-tpcdsorigem>#2 tpCdsOrigem<a href=#2-tpcdsorigem class=hash-link aria-label="Direct link to #2 tpCdsOrigem" title="Direct link to #2 tpCdsOrigem" translate=no>​</a></h4>
+<p>Tipo de origem dos dados do registro.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Sim<td>1<td>1</table>
+<p><strong>Regra:</strong> Utilizar valor 3 (sistemas terceiros).</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=3-headertransport>#3 headerTransport<a href=#3-headertransport class=hash-link aria-label="Direct link to #3 headerTransport" title="Direct link to #3 headerTransport" translate=no>​</a></h4>
+<p>Profissional que realizou a vacinação.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>UnicaLotacaoHeader<td>Sim<td>-<td>-</table>
+<p><strong>Regra:</strong> Somente as CBOs apresentadas na <a class="" href=/8.7/8.7.5/ledi/documentacao/regras/grupo_cbo#modelo-de-informa%C3%A7%C3%A3o-de-vacina%C3%A7%C3%A3o>Tabela 12 - CBOs que podem registrar o Modelo de Informação de Vacinação</a> podem ser adicionadas no campo CBO do profissional.</p>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#unicalotacaoheader>UnicaLotacaoHeader</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=4-vacinacoes>#4 vacinacoes<a href=#4-vacinacoes class=hash-link aria-label="Direct link to #4 vacinacoes" title="Direct link to #4 vacinacoes" translate=no>​</a></h4>
+<p>Lista de registros de Vacinação.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;FichaVacinacaoChild><td>Sim<td>1<td>99</table>
+<p><strong>Referência:</strong> <a href=#fichavacinacaochild class="">FichaVacinacaoChild</a>.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=fichavacinacaochild>FichaVacinacaoChild<a href=#fichavacinacaochild class=hash-link aria-label="Direct link to FichaVacinacaoChild" title="Direct link to FichaVacinacaoChild" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1-turno>#1 turno<a href=#1-turno class=hash-link aria-label="Direct link to #1 turno" title="Direct link to #1 turno" translate=no>​</a></h4>
+<p>Código do turno onde aconteceu o atendimento.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#turno>Turno</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2-numprontuario>#2 numProntuario<a href=#2-numprontuario class=hash-link aria-label="Direct link to #2 numProntuario" title="Direct link to #2 numProntuario" translate=no>​</a></h4>
+<p>Número do prontuário do cidadão na UBS.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Não<td>0<td>30</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=3-cnscidadao>#3 cnsCidadao<a href=#3-cnscidadao class=hash-link aria-label="Direct link to #3 cnsCidadao" title="Direct link to #3 cnsCidadao" translate=no>​</a></h4>
+<p>CNS do cidadão.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>15<td>15</table>
+<p><strong>Regras</strong>:</p>
+<ul>
+<li class="">Validado por algoritmo;</li>
+<li class="">É de preenchimento obrigatório se o campo <a href=#18-stnaopossuicpf class="">stNaoPossuiCpf</a> = <code>true</code>;</li>
+<li class="">Não pode ser preenchido se o campo <a href=#12-cpfcidadao class="">cpfCidadao</a> for preenchido.</li>
+</ul>
+<p><strong>Referência:</strong> O algoritmo de validação está presente em <a class="" href=/8.7/8.7.5/ledi/documentacao/regras/algoritmo_CNS>Validar CNS</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=4-dtnascimento>#4 dtNascimento<a href=#4-dtnascimento class=hash-link aria-label="Direct link to #4 dtNascimento" title="Direct link to #4 dtNascimento" translate=no>​</a></h4>
+<p>Data de nascimento do cidadão no formato epoch time.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Regra:</strong> Não pode ser posterior à <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#5-dataatendimento>dataAtendimento</a> e anterior à 130 anos a partir da <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#5-dataatendimento>dataAtendimento</a>.</p>
+<p><strong>Referência:</strong> A data deve ser apresentada seguindo o padrão <a href=https://pt.wikipedia.org/wiki/Era_Unix target=_blank rel="noopener noreferrer" class="">Epoch</a>, convertido em milissegundos . Para realizar a conversão, pode ser utilizado o conversor <a href=https://www.epochconverter.com/ target=_blank rel="noopener noreferrer" class="">Epoch Converter</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=5-sexo>#5 sexo<a href=#5-sexo class=hash-link aria-label="Direct link to #5 sexo" title="Direct link to #5 sexo" translate=no>​</a></h4>
+<p>Código do sexo do cidadão.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#sexo>Sexo</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=6-localatendimento>#6 localAtendimento<a href=#6-localatendimento class=hash-link aria-label="Direct link to #6 localAtendimento" title="Direct link to #6 localAtendimento" translate=no>​</a></h4>
+<p>Código do local onde o atendimento foi realizado.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Regra:</strong> Apenas valores de <code>1</code> a <code>10</code>.</p>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#localdeatendimento>LocalDeAtendimento</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=7-viajante>#7 viajante<a href=#7-viajante class=hash-link aria-label="Direct link to #7 viajante" title="Direct link to #7 viajante" translate=no>​</a></h4>
+<p>Marcador que indica se o cidadão é viajante.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=8-comunicantehanseniase>#8 comunicanteHanseniase<a href=#8-comunicantehanseniase class=hash-link aria-label="Direct link to #8 comunicanteHanseniase" title="Direct link to #8 comunicanteHanseniase" translate=no>​</a></h4>
+<p>Marcador que indica se o cidadão é comunicante de hanseníase.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Condicional<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">O campo somente pode ser preenchido se for registrada uma vacinação com o imunobiológico <code>15 - BCG</code>;</li>
+<li class="">O campo é de preenchimento obrigatório quando for registrada uma vacinação com o imunobiológico <code>15 - BCG</code>.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=9-vacinas>#9 vacinas<a href=#9-vacinas class=hash-link aria-label="Direct link to #9 vacinas" title="Direct link to #9 vacinas" translate=no>​</a></h4>
+<p>Registro das vacinas aplicadas.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;VacinaRowThrift><td>Sim<td>1<td>10</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não pode ter <a href=#1-imunobiologico class="">imunobiológicos</a> repetidos se o campo <a href=#7-stregistroanterior class="">stRegistroAnterior</a> = <code>false</code>;</li>
+<li class="">Quando o campo <a href=#7-stregistroanterior class="">stRegistroAnterior</a> = <code>false</code>, o registro da vacina deve estar de acordo com os relacionamentos de Imunobiológico x Estratégia x Dose definidos na tabela <a class="" href=/8.7/8.7.5/ledi/documentacao/regras/regras_vacinacao>Regras de vacinação</a>;</li>
+<li class="">Quando o campo <a href=#7-stregistroanterior class="">stRegistroAnterior</a> = <code>true</code>, o registro da vacina não irá considerar os relacionamentos de Imunobiológico x Estratégia x Dose definidos na tabela <a class="" href=/8.7/8.7.5/ledi/documentacao/regras/regras_vacinacao>Regras de vacinação</a>.</li>
+</ul>
+<p><strong>Referência:</strong> <a href=#vacinarowthrift class="">VacinaRowThrift</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=10-datahorainicialatendimento>#10 dataHoraInicialAtendimento<a href=#10-datahorainicialatendimento class=hash-link aria-label="Direct link to #10 dataHoraInicialAtendimento" title="Direct link to #10 dataHoraInicialAtendimento" translate=no>​</a></h4>
+<p>Data e hora do início do atendimento.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não pode ser anterior à <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#5-dataatendimento>dataAtendimento</a>;</li>
+<li class="">Não pode ser posterior à <a href=#11-datahorafinalatendimento class="">dataHoraFinalAtendimento</a> e à data atual.</li>
+</ul>
+<p><strong>Referência:</strong> Deve ser apresentada seguindo o padrão <a href=https://pt.wikipedia.org/wiki/Era_Unix target=_blank rel="noopener noreferrer" class="">Epoch</a>, convertido em milissegundos. Para realizar a conversão, pode ser utilizado o conversor <a href=https://www.epochconverter.com/ target=_blank rel="noopener noreferrer" class="">Epoch Converter</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=11-datahorafinalatendimento>#11 dataHoraFinalAtendimento<a href=#11-datahorafinalatendimento class=hash-link aria-label="Direct link to #11 dataHoraFinalAtendimento" title="Direct link to #11 dataHoraFinalAtendimento" translate=no>​</a></h4>
+<p>Data e hora do fim do atendimento.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não pode ser anterior à <a href=#10-datahorainicialatendimento class="">dataHoraInicialAtendimento</a>;</li>
+<li class="">Não pode ser posterior à data atual.</li>
+</ul>
+<p><strong>Referência:</strong> Deve ser apresentada seguindo o padrão <a href=https://pt.wikipedia.org/wiki/Era_Unix target=_blank rel="noopener noreferrer" class="">Epoch</a>, convertido em milissegundos. Para realizar a conversão, pode ser utilizado o conversor <a href=https://www.epochconverter.com/ target=_blank rel="noopener noreferrer" class="">Epoch Converter</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=12-cpfcidadao>#12 cpfCidadao<a href=#12-cpfcidadao class=hash-link aria-label="Direct link to #12 cpfCidadao" title="Direct link to #12 cpfCidadao" translate=no>​</a></h4>
+<p>CPF do cidadão.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>11<td>11</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Somente CPF válido será aceito;</li>
+<li class="">É de preenchimento obrigatório se o campo <a href=#18-stnaopossuicpf class="">stNaoPossuiCpf</a> = <code>false</code>;</li>
+<li class="">Não pode ser preenchido se o campo <a href=#3-cnscidadao class="">cnsCidadao</a> for preenchido.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=13-condicaomaternal>#13 condicaoMaternal<a href=#13-condicaomaternal class=hash-link aria-label="Direct link to #13 condicaoMaternal" title="Direct link to #13 condicaoMaternal" translate=no>​</a></h4>
+<p>Código que indica o tipo de condição maternal.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Condicional<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Quando o Sexo = 0 (masculino) o campo não deve ser preenchido;</li>
+<li class="">Quando o <a href=#5-sexo class="">Sexo</a> = <code>1 (Feminino)</code> ou <a href=#5-sexo class="">Sexo</a> = <code>5 (Indeterminado)</code> o campo passa a ser obrigatório e pode receber o valor <code>1</code> (Nenhuma), <code>2</code> (Gestante) ou <code>3</code> (Puérpera);</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=vacinarowthrift>VacinaRowThrift<a href=#vacinarowthrift class=hash-link aria-label="Direct link to VacinaRowThrift" title="Direct link to VacinaRowThrift" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1-imunobiologico>#1 imunobiologico<a href=#1-imunobiologico class=hash-link aria-label="Direct link to #1 imunobiologico" title="Direct link to #1 imunobiologico" translate=no>​</a></h4>
+<p>Código do imunobiológico aplicado na vacinação.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#imunobiologico>Imunobiologico</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2-estrategiavacinacao>#2 estrategiaVacinacao<a href=#2-estrategiavacinacao class=hash-link aria-label="Direct link to #2 estrategiaVacinacao" title="Direct link to #2 estrategiaVacinacao" translate=no>​</a></h4>
+<p>Código da estratégia da vacinação.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Condicional<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">É de preenchimento obrigatório se o campo <a href=#7-stregistroanterior class="">stRegistroAnterior</a> = <code>false</code>;</li>
+<li class="">Se o campo <a href=#7-stregistroanterior class="">stRegistroAnterior</a> = <code>true</code>, não é de preenchimento obrigatório e pode ser preenchido somente com o valor <code>11 - Pesquisa</code>;</li>
+<li class="">Este campo deverá ser preenchido com o valor da coluna <strong>Código e-SUS APS</strong> da <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#estrategiavacinacao>tabela de referência</a>.</li>
+</ul>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#estrategiavacinacao>EstrategiaVacinacao</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=3-dose>#3 dose<a href=#3-dose class=hash-link aria-label="Direct link to #3 dose" title="Direct link to #3 dose" translate=no>​</a></h4>
+<p>Código da dose do imunobiológico aplicado na vacinação.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#dose>Dose</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=4-lote>#4 lote<a href=#4-lote class=hash-link aria-label="Direct link to #4 lote" title="Direct link to #4 lote" translate=no>​</a></h4>
+<p>Valor do lote do imunobiológico aplicado na vacinação.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>1<td>30</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Apenas <code>letras</code>, <code>números</code>, <code>/</code>, <code>.</code> e <code>-</code>;</li>
+<li class="">É de preenchimento obrigatório se o campo <a href=#7-stregistroanterior class="">stRegistroAnterior</a> = <code>false</code>.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=5-corndsfabricante>#5 coRndsFabricante<a href=#5-corndsfabricante class=hash-link aria-label="Direct link to #5 coRndsFabricante" title="Direct link to #5 coRndsFabricante" translate=no>​</a></h4>
+<p>Código do fabricante do imunobiológico aplicado na vacinação.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">É permitido o envio apenas de fabricantes que constam na listagem de referência;</li>
+<li class="">É de preenchimento obrigatório se o campo <a href=#7-stregistroanterior class="">stRegistroAnterior</a> = <code>false</code>.</li>
+</ul>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#corndsfabricante>Fabricante</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=6-grupoatendimento>#6 grupoAtendimento<a href=#6-grupoatendimento class=hash-link aria-label="Direct link to #6 grupoAtendimento" title="Direct link to #6 grupoAtendimento" translate=no>​</a></h4>
+<p>Grupo alvo ao qual o cidadão pertence em vacinações.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Condicional<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">É de preenchimento obrigatório se o campo <a href=#7-stregistroanterior class="">stRegistroAnterior</a> = <code>false</code>;</li>
+<li class="">Não pode ser preenchido se o campo <a href=#7-stregistroanterior class="">stRegistroAnterior</a> = <code>true</code>;</li>
+</ul>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#grupodeatendimento>Grupo de Atendimento</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=7-stregistroanterior>#7 stRegistroAnterior<a href=#7-stregistroanterior class=hash-link aria-label="Direct link to #7 stRegistroAnterior" title="Direct link to #7 stRegistroAnterior" translate=no>​</a></h4>
+<p>Indica se o imunobiológico foi aplicado em um atendimento anterior.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=8-dataregistroanterior>#8 dataRegistroAnterior<a href=#8-dataregistroanterior class=hash-link aria-label="Direct link to #8 dataRegistroAnterior" title="Direct link to #8 dataRegistroAnterior" translate=no>​</a></h4>
+<p>Data em que foi aplicada a vacina.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Condicional<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">É de preenchimento obrigatório se o campo <a href=#7-stregistroanterior class="">stRegistroAnterior</a> = <code>true</code>;</li>
+<li class="">Não pode ser preenchido se o campo <a href=#7-stregistroanterior class="">stRegistroAnterior</a> = <code>false</code>;</li>
+<li class="">Não pode ser posterior à <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#5-dataatendimento>dataAtendimento</a> e anterior à <a href=#4-dtnascimento class="">dtNascimento</a>.</li>
+</ul>
+<p><strong>Referência:</strong> Deve ser apresentada seguindo o padrão <a href=https://pt.wikipedia.org/wiki/Era_Unix target=_blank rel="noopener noreferrer" class="">Epoch</a>, convertido em milissegundos. Para realizar a conversão, pode ser utilizado o conversor <a href=https://www.epochconverter.com/ target=_blank rel="noopener noreferrer" class="">Epoch Converter</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=9-staplicadoexterior>#9 stAplicadoExterior<a href=#9-staplicadoexterior class=hash-link aria-label="Direct link to #9 stAplicadoExterior" title="Direct link to #9 stAplicadoExterior" translate=no>​</a></h4>
+<p>Utilizado para identificar se o cidadão foi vacinado no exterior.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Condicional<td>-<td>-</table>
+<p><strong>Regra:</strong> Só pode ser preenchido se o campo <a href=#7-stregistroanterior class="">stRegistroAnterior</a> = <code>true</code> e o campo <a href=#1-imunobiologico class="">Imunobiológico</a> receber um dos valores <code>85</code>, <code>86</code>, <code>87</code>, <code>88</code>, <code>89</code>, <code>95</code>, <code>96</code>, <code>97</code>, <code>98</code>, <code>99</code>, <code>102</code>, <code>103</code>, <code>105</code> ou <code>112</code> pertencentes aos imunobiológicos de COVID-19. Nestas condições, é de preenchimento obrigatório.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=10-cboprescritorcodigo2002>#10 cboPrescritorCodigo2002<a href=#10-cboprescritorcodigo2002 class=hash-link aria-label="Direct link to #10 cboPrescritorCodigo2002" title="Direct link to #10 cboPrescritorCodigo2002" translate=no>​</a></h4>
+<p>Código que indica o CBO do profissional prescritor.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>-<td>-</table>
+<p>Regra:</p>
+<ul>
+<li class="">Obrigatório se <a href=#2-estrategiavacinacao class="">estrategiaVacinacao</a> = <code>02- Especial</code>;</li>
+</ul>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#cboprescritor>CBOs específicos</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=11-cid10motivoindicacao>#11 cid10MotivoIndicacao<a href=#11-cid10motivoindicacao class=hash-link aria-label="Direct link to #11 cid10MotivoIndicacao" title="Direct link to #11 cid10MotivoIndicacao" translate=no>​</a></h4>
+<p>Código que indica o CID10 do motivo da prescrição.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>-<td>-</table>
+<p>Regra:</p>
+<ul>
+<li class="">Obrigatório se <a href=#2-estrategiavacinacao class="">estrategiaVacinacao</a> = <code>02- Especial</code>;</li>
+<li class="">Preencher o campo de string com o código CID10.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=12-stpesquisaclinica>#12 stPesquisaClinica<a href=#12-stpesquisaclinica class=hash-link aria-label="Direct link to #12 stPesquisaClinica" title="Direct link to #12 stPesquisaClinica" translate=no>​</a></h4>
+<p>Código que indica se a aplicação foi feita no contexto de pesquisa clínica.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=13-anvisaprotocoloestudo>#13 anvisaProtocoloEstudo<a href=#13-anvisaprotocoloestudo class=hash-link aria-label="Direct link to #13 anvisaProtocoloEstudo" title="Direct link to #13 anvisaProtocoloEstudo" translate=no>​</a></h4>
+<p>Número do protocolo de estudo da ANVISA.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>-<td>10</table>
+<p><strong>Regra:</strong> Só pode ser preenchido e se torna obrigatório se <a href=#12-stpesquisaclinica class="">stPesquisaClinica</a> = <code>true</code>;</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=14-anvisaprotocoloversao>#14 anvisaProtocoloVersao<a href=#14-anvisaprotocoloversao class=hash-link aria-label="Direct link to #14 anvisaProtocoloVersao" title="Direct link to #14 anvisaProtocoloVersao" translate=no>​</a></h4>
+<p>Número da versão do protocolo da ANVISA.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>-<td>10</table>
+<p><strong>Regra:</strong>  Só pode ser preenchido e se torna obrigatório se <a href=#12-stpesquisaclinica class="">stPesquisaClinica</a> = <code>true</code>;</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=15-anvisanumeroregistro>#15 anvisaNumeroRegistro<a href=#15-anvisanumeroregistro class=hash-link aria-label="Direct link to #15 anvisaNumeroRegistro" title="Direct link to #15 anvisaNumeroRegistro" translate=no>​</a></h4>
+<p>Número do registro da ANVISA.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>-<td>10</table>
+<p><strong>Regra:</strong> Só pode ser preenchido e se torna obrigatório se <a href=#12-stpesquisaclinica class="">stPesquisaClinica</a> = <code>true</code>;</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=16-viaadministracao>#16 viaAdministracao<a href=#16-viaadministracao class=hash-link aria-label="Direct link to #16 viaAdministracao" title="Direct link to #16 viaAdministracao" translate=no>​</a></h4>
+<p>Via de administração do imunobiológico aplicado.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>1<td>1</table>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#viaadministracao-para-imunobiol%C3%B3gicos>Via de administração</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=17-localaplicacao>#17 localAplicacao<a href=#17-localaplicacao class=hash-link aria-label="Direct link to #17 localAplicacao" title="Direct link to #17 localAplicacao" translate=no>​</a></h4>
+<p>Local em que o imunobiológico foi aplicado.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>1<td>2</table>
+<p><strong>Regras:</strong></p>
+<p>Os dados do campo "Local de aplicação" são validados de acordo com o campo "Via de administração".</p>
+<ul>
+<li class="">Se <code>Via de administração</code> = <code>Intravenosa</code>, o campo deve ser preenchido com o valor = <code>Rede venosa</code>;</li>
+<li class="">Se <code>Via de administração</code> = <code>Intramuscular</code>, o campo deve ser preenchido com um dos valores = <code>Vastolateral da coxa direito</code>, <code>Vastolateral da coxa esquerdo</code>, <code>Deltóide direito</code>, <code>Deltóide esquerdo</code>, <code>Dorso glúteo direito</code>, <code>Dorso glúteo esquerdo</code>, <code>Vastolateral da coxa direito</code>, <code>Vastolateral da coxa esquerdo</code>, <code>Ventro glúteo direito</code>, <code>Ventro glúteo esquerdo</code>, <code>Outro</code>;</li>
+<li class="">Se <code>Via de administração</code> = <code>Intradérmica</code> ou <code>Subcutânea</code>, o campo deve ser preenchido com um dos valores = <code>Face ânterolateral externa da coxa direito</code>, <code>Face ânterolateral externa da coxa esquerdo</code>, <code>Face ânterolateral externo do antebraço direito</code>, <code>Face ânterolateral externo do antebraço esquerdo</code>, <code>Face ânterolateral externa do braço direito</code>, <code>Face ânterolateral externa do braço esquerdo</code>, <code>Face externa superior do braço direito</code>, <code>Face externa superior do braço esquerdo</code>, <code>Face externa inferior do braço direito</code>, <code>Face externa inferior do braço esquerdo</code>, <code>Outro</code>;</li>
+<li class="">Se <code>Via de administração</code> = <code>Oral</code>, o campo deve ser preenchido com o valor = <code>Boca</code>;</li>
+<li class="">Se  <code>Via de administração</code>= <code>Intralesional</code>, o campo deve ser preenchido com o valor <code>Ferimento Local</code>.</li>
+</ul>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#localaplicacao>Local de aplicação</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=18-stnaopossuicpf>#18 stNaoPossuiCpf<a href=#18-stnaopossuicpf class=hash-link aria-label="Direct link to #18 stNaoPossuiCpf" title="Direct link to #18 stNaoPossuiCpf" translate=no>​</a></h4>
+<p>Marcador que indica que o CPF do cidadão não existe ou não está disponível no momento do cadastro.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Deve ser preenchido com <code>false</code> se o campo <a href=#12-cpfcidadao class="">cpfCidadao</a> for preenchido.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=19-justificativanaopossuicpf>#19 justificativaNaoPossuiCpf<a href=#19-justificativanaopossuicpf class=hash-link aria-label="Direct link to #19 justificativaNaoPossuiCpf" title="Direct link to #19 justificativaNaoPossuiCpf" translate=no>​</a></h4>
+<p>Justificativa para o cidadão não possuir ou não informar CPF.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">É permitido o envio apenas de justificativas que constam na listagem de referência;</li>
+<li class="">É de preenchimento obrigatório se o campo <a href=#18-stnaopossuicpf class="">stNaoPossuiCpf</a> = <code>true</code> e o campo <a href=#12-cpfcidadao class="">cpfCidadao</a> não for preenchido.</li>
+</ul>
+<p><strong>Referências:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#justificativanaopossuicpf>justificativaNaoPossuiCpf</a>.</div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Páginas de documentação"><a class="pagination-nav__link pagination-nav__link--prev" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fczm><div class=pagination-nav__sublabel>Anterior</div><div class=pagination-nav__label>Complementar - Síndrome Neurológica por Zika / Microcefalia</div></a><a class="pagination-nav__link pagination-nav__link--next" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fcc><div class=pagination-nav__sublabel>Próxima</div><div class=pagination-nav__label>Cuidado Compartilhado</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href=#fichavacinacaomaster class="table-of-contents__link toc-highlight">FichaVacinacaoMaster</a><li><a href=#fichavacinacaochild class="table-of-contents__link toc-highlight">FichaVacinacaoChild</a><li><a href=#vacinarowthrift class="table-of-contents__link toc-highlight">VacinaRowThrift</a></ul></div></div></div></div></main></div></div></div></div></body>

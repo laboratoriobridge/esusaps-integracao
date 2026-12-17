@@ -1,0 +1,312 @@
+<!doctype html><html lang=en dir=ltr class="docs-wrapper plugin-docs plugin-id-ledi docs-version-current docs-doc-page docs-doc-id-documentacao/estrutura_arquivos/dicionario-fvd" data-has-hydrated=false><head><meta charset=UTF-8><meta name=generator content="Docusaurus v3.10.2"><title data-rh=true>Modelo de Informação de Visita Domiciliar e Territorial | Integração e-SUS APS</title><meta data-rh=true name=viewport content="width=device-width, initial-scale=1.0"/><meta data-rh=true name=twitter:card content=summary_large_image /><meta data-rh=true property=og:image content=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/img/bridge-logo-lg.png /><meta data-rh=true name=twitter:image content=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/img/bridge-logo-lg.png /><meta data-rh=true property=og:url content=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fvd /><meta data-rh=true property=og:locale content=en /><meta data-rh=true name=docusaurus_locale content=en /><meta data-rh=true name=docsearch:language content=en /><meta data-rh=true name=docusaurus_version content=current /><meta data-rh=true name=docusaurus_tag content=docs-ledi-current /><meta data-rh=true name=docsearch:version content=current /><meta data-rh=true name=docsearch:docusaurus_tag content=docs-ledi-current /><meta data-rh=true property=og:title content="Modelo de Informação de Visita Domiciliar e Territorial | Integração e-SUS APS"/><meta data-rh=true name=description content=FichaVisitaDomiciliarMaster /><meta data-rh=true property=og:description content=FichaVisitaDomiciliarMaster /><link data-rh=true rel=icon href=/8.7/8.7.5/img/logo-esus.png /><link data-rh=true rel=canonical href=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fvd /><link data-rh=true rel=alternate href=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fvd hreflang=en /><link data-rh=true rel=alternate href=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fvd hreflang=x-default /><script data-rh=true type=application/ld+json>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/","name":"LEDI","position":1},{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/","name":"Layout e-SUS APS de Dados e Interface Versão 8.7.5","position":2},{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/","name":"Estrutura dos arquivos (Modelos de informação)","position":3},{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fvd","name":"Visita Domiciliar e Territorial","position":4}]}</script><link rel=stylesheet href=/8.7/8.7.5/assets/css/styles.8a5a9124.css /><script src=/8.7/8.7.5/assets/js/runtime~main.e4eeff56.js defer></script><script src=/8.7/8.7.5/assets/js/main.ebac97e3.js defer></script></head><body><svg style="display: none;"><defs>
+<symbol id=theme-svg-external-link viewBox="0 0 24 24"><path fill=currentColor d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{for(var[t,e]of new URLSearchParams(window.location.search).entries())if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id=__docusaurus><link rel=preload as=image href=/8.7/8.7.5/img/logo-esus.png /><div role=region aria-label="Skip to main content"><a class=skipToContent_fXgn href=#__docusaurus_skipToContent_fallback>Skip to main content</a></div><nav aria-label=Main class="theme-layout-navbar navbar navbar--fixed-top"><div class=navbar__inner><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded=false class="navbar__toggle clean-btn" type=button><svg width=30 height=30 viewBox="0 0 30 30" aria-hidden=true><path stroke=currentColor stroke-linecap=round stroke-miterlimit=10 stroke-width=2 d="M4 7h22M4 15h22M4 23h22"/></svg></button><a class=navbar__brand href=/8.7/8.7.5/><div class=navbar__logo><img src=/8.7/8.7.5/img/logo-esus.png alt="e-SUS APS" class="themedComponent_mlkZ themedComponent--light_NVdE"/><img src=/8.7/8.7.5/img/logo-esus.png alt="e-SUS APS" class="themedComponent_mlkZ themedComponent--dark_xIcU"/></div><b class="navbar__title text--truncate">Integração</b></a><a aria-current=page class="navbar__item navbar__link navbar__link--active" href=/8.7/8.7.5/ledi/>LEDI</a><a class="navbar__item navbar__link" href=/8.7/8.7.5/dw/>DW PEC</a><a class="navbar__item navbar__link" href=/8.7/8.7.5/sistemas_externos/>Sistemas externos</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="navbar__item dropdown dropdown--hoverable dropdown--right"><a href=# aria-haspopup=true aria-expanded=false role=button class=navbar__link>8.7.5</a><ul class=dropdown__menu><li class=""><a class="dropdown__link dropdown__link--active" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fvd>8.7.5</a><li class=""><hr class=dropdown-separator><li class=""><a class=dropdown__link href=/historico/>Ver versões anteriores</a></ul></div><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type=button disabled title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill=currentColor d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill=currentColor d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill=currentColor d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"/></svg></button></div><div class=navbarSearchContainer_Bca1><div class="navbar__search searchBarContainer_NW3z" dir=ltr><input placeholder=Search aria-label=Search class="navbar__search-input searchInput_YFbd" value="" /><div class="loadingRing_RJI3 searchBarLoadingRing_YnHq"><div></div><div></div><div></div><div></div></div></div></div></div></div><div role=presentation class=navbar-sidebar__backdrop></div></nav><div id=__docusaurus_skipToContent_fallback class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class=docsWrapper_hBAB><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type=button></button><div class=docRoot_UBD9><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class=sidebarViewport_aRkj><div class=sidebar_njMd><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" href=/8.7/8.7.5/ledi/><span class=categoryLinkLabel_W154>Layout e-SUS APS de Dados e Interface</span></a><button aria-label="Collapse sidebar category 'Layout e-SUS APS de Dados e Interface'" aria-expanded=true type=button class="clean-btn menu__caret"></button></div><ul class=menu__list><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" tabindex=0 href=/8.7/8.7.5/ledi/documentacao/><span class=categoryLinkLabel_W154>Layout e-SUS APS de Dados e Interface Versão 8.7.5</span></a><button aria-label="Collapse sidebar category 'Layout e-SUS APS de Dados e Interface Versão 8.7.5'" aria-expanded=true type=button class="clean-btn menu__caret"></button></div><ul class=menu__list><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/><span class=categoryLinkLabel_W154>Estrutura dos arquivos (Modelos de informação)</span></a><button aria-label="Collapse sidebar category 'Estrutura dos arquivos (Modelos de informação)'" aria-expanded=true type=button class="clean-btn menu__caret"></button></div><ul class=menu__list><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/camada-transporte><span class=linkLabel_WmDU>Camada de Transporte de Dados</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport><span class=linkLabel_WmDU>Cabeçalho (headerTransport)</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fci><span class=linkLabel_WmDU>Cadastro Individual</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fcd><span class=linkLabel_WmDU>Cadastro Domiciliar e Territorial</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fai><span class=linkLabel_WmDU>Atendimento Individual</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fao><span class=linkLabel_WmDU>Atendimento Odontológico Individual</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fac><span class=linkLabel_WmDU>Atividade Coletiva</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fp><span class=linkLabel_WmDU>Procedimentos</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class="menu__link menu__link--active" aria-current=page tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fvd><span class=linkLabel_WmDU>Visita Domiciliar e Territorial</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-mca><span class=linkLabel_WmDU>Marcadores de Consumo Alimentar</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fae><span class=linkLabel_WmDU>Avaliação de Elegibilidade</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fad><span class=linkLabel_WmDU>Atendimento Domiciliar</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fczm><span class=linkLabel_WmDU>Complementar - Síndrome Neurológica por Zika / Microcefalia</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fv><span class=linkLabel_WmDU>Vacinação</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fcc><span class=linkLabel_WmDU>Cuidado Compartilhado</span></a></ul><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex=0 href=/8.7/8.7.5/ledi/documentacao/referencias/><span class=categoryLinkLabel_W154>Referências</span></a><button aria-label="Expand sidebar category 'Referências'" aria-expanded=false type=button class="clean-btn menu__caret"></button></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex=0 href=/8.7/8.7.5/ledi/documentacao/regras/><span class=categoryLinkLabel_W154>Regras</span></a><button aria-label="Expand sidebar category 'Regras'" aria-expanded=false type=button class="clean-btn menu__caret"></button></div><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/api_transmissao/api_transmissao_registro_LEDI><span class=linkLabel_WmDU>API para transmissão de registros no formato LEDI</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/thrift-xsd><span class=linkLabel_WmDU>Registros Thrift / XSD por Modelo de Informação</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/ledi/documentacao/principais_alteracoes><span class=linkLabel_WmDU>Principais alterações entre versões recentes</span></a></ul></ul></ul></nav></div></div></aside><main class=docMainContainer_TBSr><div class="container padding-top--md padding-bottom--lg"><div class=row><div class="col docItemCol_VOVn"><div class=docItemContainer_Djhp><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Alpn" aria-label=Breadcrumbs><ul class=breadcrumbs><li class=breadcrumbs__item><a aria-label="Home page" class=breadcrumbs__link href=/8.7/8.7.5/><svg viewBox="0 0 24 24" class=breadcrumbHomeIcon_xK9p><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill=currentColor /></svg></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/integracao><span>Integração e-SUS APS</span></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/ledi/><span>LEDI</span></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/ledi/documentacao/><span>Layout e-SUS APS de Dados e Interface Versão 8.7.5</span></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/><span>Estrutura dos arquivos (Modelos de informação)</span></a><li class="breadcrumbs__item breadcrumbs__item--active"><span class=breadcrumbs__link>Visita Domiciliar e Territorial</span></ul></nav><div class="printMenu_uQfa print-menu"><button type=button class=printMenuButton_MNWu aria-haspopup=menu aria-expanded=false>Imprimir ▾</button></div><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type=button class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>Modelo de Informação de Visita Domiciliar e Territorial</h1></header><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=fichavisitadomiciliarmaster>FichaVisitaDomiciliarMaster<a href=#fichavisitadomiciliarmaster class=hash-link aria-label="Direct link to FichaVisitaDomiciliarMaster" title="Direct link to FichaVisitaDomiciliarMaster" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1-uuidficha>#1 uuidFicha<a href=#1-uuidficha class=hash-link aria-label="Direct link to #1 uuidFicha" title="Direct link to #1 uuidFicha" translate=no>​</a></h4>
+<p>Código UUID para identificar o registro na base de dados nacional.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Sim<td>36<td>44</table>
+<p><strong>Regra:</strong> É recomendado concatenar o CNES na frente do UUID, de modo que os 7 dígitos (CNES) + 1 de hífen somados aos 36 (32 caracteres + 4 hífen) do UUID são a limitação de 44 bytes do campo. Formato canônico.</p>
+<p><strong>Referência:</strong> Para ver a referência sobre o UUID, acesse <a href=https://en.wikipedia.org/wiki/Universally_unique_identifier target=_blank rel="noopener noreferrer" class="">UUID Wikipedia</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2-tpcdsorigem>#2 tpCdsOrigem<a href=#2-tpcdsorigem class=hash-link aria-label="Direct link to #2 tpCdsOrigem" title="Direct link to #2 tpCdsOrigem" translate=no>​</a></h4>
+<p>Tipo de origem dos dados do registro.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Sim<td>1<td>1</table>
+<p><strong>Regra:</strong> Utilizar valor 3 (sistemas terceiros).</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=3-headertransport>#3 headerTransport<a href=#3-headertransport class=hash-link aria-label="Direct link to #3 headerTransport" title="Direct link to #3 headerTransport" translate=no>​</a></h4>
+<p>Profissional que realizou a visita.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>UnicaLotacaoHeader<td>Sim<td>-<td>-</table>
+<p><strong>Regra:</strong> Somente as CBOs apresentadas na <a class="" href=/8.7/8.7.5/ledi/documentacao/regras/grupo_cbo#modelo-de-informa%C3%A7%C3%A3o-de-visita-domiciliar-e-territorial>Tabela 7 - CBOs que podem registrar o Modelo de Informação de Visita Domiciliar e Territorial</a> podem ser adicionadas no campo CBO do profissional.</p>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#unicalotacaoheader>UnicaLotacaoHeader</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=4-visitasdomiciliares>#4 visitasDomiciliares<a href=#4-visitasdomiciliares class=hash-link aria-label="Direct link to #4 visitasDomiciliares" title="Direct link to #4 visitasDomiciliares" translate=no>​</a></h4>
+<p>Lista de registros de Visita Domiciliar e Territorial.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;FichaVisitaDomiciliarChild><td>Sim<td>0<td>99</table>
+<p><strong>Referência:</strong> <a href=#fichavisitadomiciliarchild class="">FichaVisitaDomiciliarChild</a>.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=fichavisitadomiciliarchild>FichaVisitaDomiciliarChild<a href=#fichavisitadomiciliarchild class=hash-link aria-label="Direct link to FichaVisitaDomiciliarChild" title="Direct link to FichaVisitaDomiciliarChild" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1-turno>#1 turno<a href=#1-turno class=hash-link aria-label="Direct link to #1 turno" title="Direct link to #1 turno" translate=no>​</a></h4>
+<p>Código do turno onde aconteceu o atendimento.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#turno>Turno</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2-numprontuario>#2 numProntuario<a href=#2-numprontuario class=hash-link aria-label="Direct link to #2 numProntuario" title="Direct link to #2 numProntuario" translate=no>​</a></h4>
+<p>Número do prontuário do cidadão na UBS.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Não<td>0<td>30</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Somente letras e números;</li>
+<li class="">Não deve ser preenchido se o campo <a href=#13-tipodeimovel class="">tipoDeImovel</a> = <code>02</code> comércio, <code>03</code> terreno baldio, <code>04</code> Ponto Estratégico, <code>05</code> Escola, <code>06</code> Creche, <code>12</code> Estabelecimento religioso ou <code>13</code> CASAI.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=3-cnscidadao>#3 cnsCidadao<a href=#3-cnscidadao class=hash-link aria-label="Direct link to #3 cnsCidadao" title="Direct link to #3 cnsCidadao" translate=no>​</a></h4>
+<p>CNS do cidadão.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Não<td>15<td>15</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Validado pelo algoritmo;</li>
+<li class="">Não deve ser preenchido se o campo <a href=#13-tipodeimovel class="">tipoDeImovel</a> = <code>02</code> comércio, <code>03</code> terreno baldio, <code>04</code> Ponto Estratégico, <code>05</code> Escola, <code>06</code> Creche, <code>12</code> Estabelecimento religioso ou <code>13</code> CASAI;</li>
+<li class="">Para visita periódica ou visita domiciliar para controle vetorial preencher este campo com o CNS do responsável familiar;</li>
+<li class="">Não pode ser preenchido se o campo <a href=#16-cpfcidadao class="">cpfCidadao</a> for preenchido.</li>
+</ul>
+<p><strong>Referência:</strong> O algoritmo de validação está presente em <a class="" href=/8.7/8.7.5/ledi/documentacao/regras/algoritmo_CNS>Validar CNS</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=4-stcidadaonaopossuicpf>#4 stCidadaoNaoPossuiCpf<a href=#4-stcidadaonaopossuicpf class=hash-link aria-label="Direct link to #4 stCidadaoNaoPossuiCpf" title="Direct link to #4 stCidadaoNaoPossuiCpf" translate=no>​</a></h4>
+<p>Marcador que indica que o CPF do cidadão não existe ou não está disponível no momento do cadastro.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Não<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=5-justificativanaopossuicpf>#5 justificativaNaoPossuiCpf<a href=#5-justificativanaopossuicpf class=hash-link aria-label="Direct link to #5 justificativaNaoPossuiCpf" title="Direct link to #5 justificativaNaoPossuiCpf" translate=no>​</a></h4>
+<p>Justificativa para o cidadão não possuir ou não informar CPF.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Condicional<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">É permitido o envio apenas de justificativas que constam na listagem de referência;</li>
+<li class="">Não pode ser preenchido se o campo <a href=#4-stcidadaonaopossuicpf class="">stCidadaoNaoPossuiCpf</a> = <code>false</code>;</li>
+<li class="">É obrigatório se o campo <a href=#4-stcidadaonaopossuicpf class="">stCidadaoNaoPossuiCpf</a> = <code>true</code>;</li>
+<li class="">Não é validado se o campo <a href=#4-stcidadaonaopossuicpf class="">stCidadaoNaoPossuiCpf</a> = <code>null</code>.</li>
+</ul>
+<p><strong>Referências:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#justificativanaopossuicpf>justificativaNaoPossuiCpf</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=6-dtnascimento>#6 dtNascimento<a href=#6-dtnascimento class=hash-link aria-label="Direct link to #6 dtNascimento" title="Direct link to #6 dtNascimento" translate=no>​</a></h4>
+<p>Data de nascimento do cidadão.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Condicional<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">
+<p>Não pode ser posterior à <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#5-dataatendimento>dataAtendimento</a> e anterior a 130 anos a partir da <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/headerTransport#5-dataatendimento>dataAtendimento</a>;</p>
+</li>
+<li class="">
+<p>Não deve ser preenchido se o campo <a href=#13-tipodeimovel class="">tipoDeImovel</a> = <code>02</code> comércio, <code>03</code> terreno baldio, <code>04</code> Ponto Estratégico, <code>05</code> Escola, <code>06</code> Creche, <code>12</code> Estabelecimento religioso ou <code>13</code> CASAI;</p>
+</li>
+<li class="">
+<p>É de preenchimento obrigatório somente se <a href=#13-tipodeimovel class="">tipoDeImovel</a> = <code>01</code> Domicílio, <code>07</code> Abrigo, <code>08</code> Instituição de longa permanência para idosos, <code>09</code> Unidade prisional, <code>10</code> Unidade de medida sócio educativa, <code>11</code> Delegacia ou <code>99</code> Outros <strong>e</strong> pelo menos uma das condições a seguir seja obedecida:</p>
+<ul>
+<li class="">Campo "CNS do cidadão";</li>
+<li class="">Campo "Sexo";</li>
+<li class="">Campo <a href=#9-motivosvisita class="">motivosVisita</a> possuir qualquer opção dos grupos <code>#BUSCA_ATIVA</code> ou <code>#ACOMPANHAMENTO</code> inserida;</li>
+<li class="">Campo <a href=#9-motivosvisita class="">motivosVisita</a> possuir pelo menos uma das opções <code>25</code> Egresso de internação ou <code>31</code> Orientação / Prevenção inseridas;</li>
+<li class="">Pelo menos um dos campos <a href=#14-pesoacompanhamentonutricional class="">pesoAcompanhamentoNutricional</a> e <a href=#15-alturaacompanhamentonutricional class="">alturaAcompanhamentoNutricional</a> for preenchido.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Referência:</strong> A data deve ser apresentada seguindo o padrão <a href=https://pt.wikipedia.org/wiki/Era_Unix target=_blank rel="noopener noreferrer" class="">Epoch</a>, convertido em milissegundos . Para realizar a conversão, pode ser utilizado o conversor <a href=https://www.epochconverter.com/ target=_blank rel="noopener noreferrer" class="">Epoch Converter</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=7-sexo>#7 sexo<a href=#7-sexo class=hash-link aria-label="Direct link to #7 sexo" title="Direct link to #7 sexo" translate=no>​</a></h4>
+<p>Código do sexo do cidadão.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Condicional<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">
+<p>Não deve ser preenchido se o campo <a href=#13-tipodeimovel class="">tipoDeImovel</a> = <code>02</code> Comércio, <code>03</code> Terreno baldio, <code>04</code> Ponto Estratégico, <code>05</code> Escola, <code>06</code> Creche, <code>12</code> Estabelecimento religioso ou <code>13</code> CASAI;</p>
+</li>
+<li class="">
+<p>É de preenchimento obrigatório somente se <a href=#13-tipodeimovel class="">tipoDeImovel</a> =<code>01</code> Domicílio, <code>07</code> Abrigo, <code>08</code> Instituição de longa permanência para idosos, <code>09</code> Unidade prisional, <code>10</code> Unidade de medida sócio educativa, <code>11</code> Delegacia ou <code>99</code> Outros <strong>e</strong> pelo menos uma das condições a seguir seja obedecida:</p>
+<ul>
+<li class="">Campo "CNS do cidadão";</li>
+<li class="">Campo "Data de nascimento";</li>
+<li class="">Campo <a href=#9-motivosvisita class="">motivosVisita</a> possuir qualquer opção dos grupos <code>#BUSCA_ATIVA</code> ou <code>#ACOMPANHAMENTO</code> inserida;</li>
+<li class="">Campo <a href=#9-motivosvisita class="">motivosVisita</a> possuir pelo menos uma das opções <code>25</code> Egresso de internação ou <code>31</code> Orientação / Prevenção inseridas;</li>
+<li class="">Pelo menos um dos campos <a href=#14-pesoacompanhamentonutricional class="">pesoAcompanhamentoNutricional</a> e <a href=#15-alturaacompanhamentonutricional class="">alturaAcompanhamentoNutricional</a> estiver preenchido.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#sexo>Sexo</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=8-statusvisitacompartilhadaoutroprofissional>#8 statusVisitaCompartilhadaOutroProfissional<a href=#8-statusvisitacompartilhadaoutroprofissional class=hash-link aria-label="Direct link to #8 statusVisitaCompartilhadaOutroProfissional" title="Direct link to #8 statusVisitaCompartilhadaOutroProfissional" translate=no>​</a></h4>
+<p>Marcador que indica se a visita foi compartilhada com outro profissional.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Não<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=9-motivosvisita>#9 motivosVisita<a href=#9-motivosvisita class=hash-link aria-label="Direct link to #9 motivosVisita" title="Direct link to #9 motivosVisita" translate=no>​</a></h4>
+<p>Código dos motivos da visita.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>List&lt;Long><td>Condicional<td>0<td>36</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">
+<p>Não deve ser preenchido caso o campo <a href=#10-desfecho class="">desfecho</a> = <code>3</code> Ausente ou <code>2</code> Visita Recusada;</p>
+</li>
+<li class="">
+<p>Se o campo <a href=#13-tipodeimovel class="">tipoDeImovel</a> = <code>02</code> comércio, <code>03</code> terreno baldio, <code>04</code> Ponto Estratégico, <code>05</code> Escola, <code>06</code> Creche, <code>12</code> Estabelecimento religioso ou <code>13</code> CASAI, então as opções selecionadas deste campo só podem ser:</p>
+<ul>
+<li class=""><code>1</code> Cadastramento / Atualização;</li>
+<li class=""><code>34</code> Ação educativa;</li>
+<li class=""><code>35</code> Imóvel com foco;</li>
+<li class=""><code>36</code> Ação mecânica;</li>
+<li class=""><code>37</code> Tratamento focal;</li>
+<li class=""><code>27</code> Convite para atividades coletivas / campanha de saúde;</li>
+<li class=""><code>31</code> Orientação / Prevenção;</li>
+<li class=""><code>28</code> Outros.</li>
+</ul>
+</li>
+<li class="">
+<p>As opções <code>5 (Gestante)</code> e <code>6 (Puérpera)</code> não podem ser informadas se o <a href=#7-sexo class="">Sexo</a> = <code>0 (masculino)</code>.</p>
+</li>
+</ul>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#motivovisita>MotivoVisita</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=10-desfecho>#10 desfecho<a href=#10-desfecho class=hash-link aria-label="Direct link to #10 desfecho" title="Direct link to #10 desfecho" translate=no>​</a></h4>
+<p>Código dos resultados da ação de visita.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#desfecho>Desfecho</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=11-microarea>#11 microArea<a href=#11-microarea class=hash-link aria-label="Direct link to #11 microArea" title="Direct link to #11 microArea" translate=no>​</a></h4>
+<p>Microárea na qual o cidadão se encontra.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Condicional<td>2<td>2</table>
+<p><strong>Regra:</strong> Não deve ser preenchido se o campo <a href=#12-stforaarea class="">stForaArea</a> = <code>true</code>. Caso contrário, o preenchimento é obrigatório.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=12-stforaarea>#12 stForaArea<a href=#12-stforaarea class=hash-link aria-label="Direct link to #12 stForaArea" title="Direct link to #12 stForaArea" translate=no>​</a></h4>
+<p>Marcador que indica que o cidadão está fora da área.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Não<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=13-tipodeimovel>#13 tipoDeImovel<a href=#13-tipodeimovel class=hash-link aria-label="Direct link to #13 tipoDeImovel" title="Direct link to #13 tipoDeImovel" translate=no>​</a></h4>
+<p>Indica o tipo de imóvel do domicílio.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#tipodeimovel>tipoDeImovel</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=14-pesoacompanhamentonutricional>#14 pesoAcompanhamentoNutricional<a href=#14-pesoacompanhamentonutricional class=hash-link aria-label="Direct link to #14 pesoAcompanhamentoNutricional" title="Direct link to #14 pesoAcompanhamentoNutricional" translate=no>​</a></h4>
+<p>Peso do cidadão em Quilogramas.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Double<td>Não<td>1<td>7</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Apenas números e ponto (<code>.</code>);</li>
+<li class="">Máximo de 3 casas decimais;</li>
+<li class="">Valor mínimo 0.5 e máximo 500;</li>
+<li class="">Não deve ser preenchido se o campo <a href=#13-tipodeimovel class="">tipoDeImovel</a> = <code>02</code> comércio, <code>03</code> terreno baldio, <code>04</code> Ponto Estratégico, <code>05</code> Escola, <code>06</code> Creche, <code>12</code> Estabelecimento religioso ou <code>13</code> CASAI;</li>
+<li class="">Não deve ser preenchido caso o campo <a href=#10-desfecho class="">desfecho</a> = <code>3</code> Ausente ou <code>2</code> Visita Recusada.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=15-alturaacompanhamentonutricional>#15 alturaAcompanhamentoNutricional<a href=#15-alturaacompanhamentonutricional class=hash-link aria-label="Direct link to #15 alturaAcompanhamentoNutricional" title="Direct link to #15 alturaAcompanhamentoNutricional" translate=no>​</a></h4>
+<p>Altura do cidadão em centímetros.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Double<td>Não<td>2<td>5</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Apenas números e ponto (<code>.</code>);</li>
+<li class="">Máximo de 1 casa decimal;</li>
+<li class="">Valor mínimo 20 e máximo 250;</li>
+<li class="">Não deve ser preenchido se o campo <a href=#13-tipodeimovel class="">tipoDeImovel</a> = <code>02</code> comércio, <code>03</code> terreno baldio, <code>04</code> Ponto Estratégico, <code>05</code> Escola, <code>06</code> Creche, <code>12</code> Estabelecimento religioso ou <code>13</code> CASAI;</li>
+<li class="">Não deve ser preenchido caso o campo <a href=#10-desfecho class="">desfecho</a> = <code>3</code> Ausente ou <code>2</code> Visita Recusada.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=16-cpfcidadao>#16 cpfCidadao<a href=#16-cpfcidadao class=hash-link aria-label="Direct link to #16 cpfCidadao" title="Direct link to #16 cpfCidadao" translate=no>​</a></h4>
+<p>CPF do cidadão.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Não<td>11<td>11</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Somente CPF válido será aceito;</li>
+<li class="">Não deve ser preenchido se o campo <a href=#13-tipodeimovel class="">tipoDeImovel</a> = <code>02</code> comércio, <code>03</code> terreno baldio, <code>04</code> Ponto Estratégico, <code>05</code> Escola, <code>06</code> Creche, <code>12</code> Estabelecimento religioso ou <code>13</code> CASAI;</li>
+<li class="">Para visita periódica ou visita domiciliar para controle vetorial preencher este campo com o CPF do responsável familiar;</li>
+<li class="">Não pode ser preenchido se o campo <a href=#3-cnscidadao class="">cnsCidadao</a> for preenchido.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=17-pressaosistolica>#17 pressaoSistolica<a href=#17-pressaosistolica class=hash-link aria-label="Direct link to #17 pressaoSistolica" title="Direct link to #17 pressaoSistolica" translate=no>​</a></h4>
+<p>Pressão sistólica do cidadão.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Não<td>0<td>3</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Caso este campo seja preenchido, torna-se obrigatório o preenchimento do campo <a href=#18-pressaodiastolica class="">pressaoDiastolica</a>;</li>
+<li class="">Valor mínimo 0 e máximo 999;</li>
+<li class="">Não deve ser preenchido se o campo <a href=#13-tipodeimovel class="">tipoDeImovel</a> = <code>02</code> comércio, <code>03</code> terreno baldio, <code>04</code> Ponto Estratégico, <code>05</code> Escola, <code>06</code> Creche, <code>12</code> Estabelecimento religioso ou <code>13</code> CASAI;</li>
+<li class="">Não deve ser preenchido caso o campo <a href=#10-desfecho class="">desfecho</a> = <code>3</code> Ausente ou <code>2</code> Visita Recusada.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=18-pressaodiastolica>#18 pressaoDiastolica<a href=#18-pressaodiastolica class=hash-link aria-label="Direct link to #18 pressaoDiastolica" title="Direct link to #18 pressaoDiastolica" translate=no>​</a></h4>
+<p>Pressão diastólica do cidadão.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Não<td>0<td>3</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Caso este campo seja preenchido, torna-se obrigatório o preenchimento do campo <a href=#17-pressaosistolica class="">pressaoSistolica</a>.</li>
+<li class="">Valor mínimo 0 e máximo 999;</li>
+<li class="">Não deve ser preenchido se o campo <a href=#13-tipodeimovel class="">tipoDeImovel</a> = <code>02</code> comércio, <code>03</code> terreno baldio, <code>04</code> Ponto Estratégico, <code>05</code> Escola, <code>06</code> Creche, <code>12</code> Estabelecimento religioso ou <code>13</code> CASAI;</li>
+<li class="">Não deve ser preenchido caso o campo <a href=#10-desfecho class="">desfecho</a> = <code>3</code> Ausente ou <code>2</code> Visita Recusada.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=19-temperatura>#19 temperatura<a href=#19-temperatura class=hash-link aria-label="Direct link to #19 temperatura" title="Direct link to #19 temperatura" translate=no>​</a></h4>
+<p>Aferição de temperatura do cidadão.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Double<td>Não<td>0<td>4</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Este campo só aceita valores entre 20 e 45;</li>
+<li class="">Máximo de 1 casa decimal;</li>
+<li class="">Não deve ser preenchido se o campo <a href=#13-tipodeimovel class="">tipoDeImovel</a> = <code>02</code> comércio, <code>03</code> terreno baldio, <code>04</code> Ponto Estratégico, <code>05</code> Escola, <code>06</code> Creche, <code>12</code> Estabelecimento religioso ou <code>13</code> CASAI;</li>
+<li class="">Não deve ser preenchido caso o campo <a href=#10-desfecho class="">desfecho</a> = <code>3</code> Ausente ou <code>2</code> Visita Recusada.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=20-glicemia>#20 glicemia<a href=#20-glicemia class=hash-link aria-label="Direct link to #20 glicemia" title="Direct link to #20 glicemia" translate=no>​</a></h4>
+<p>Glicemia capilar do cidadão em mg/dL.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Condicional<td>0<td>3</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Este campo só aceita valores entre 0 e 800;</li>
+<li class="">Caso este campo seja preenchido, torna-se obrigatório o preenchimento do campo <a href=#21-tipoglicemia class="">tipoGlicemia</a>;</li>
+<li class="">Não deve ser preenchido se o campo <a href=#13-tipodeimovel class="">tipoDeImovel</a> = <code>02</code> comércio, <code>03</code> terreno baldio, <code>04</code> Ponto Estratégico, <code>05</code> Escola, <code>06</code> Creche, <code>12</code> Estabelecimento religioso ou <code>13</code> CASAI;</li>
+<li class="">Não deve ser preenchido caso o campo <a href=#10-desfecho class="">desfecho</a> = <code>3</code> Ausente ou <code>2</code> Visita Recusada.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=21-tipoglicemia>#21 tipoGlicemia<a href=#21-tipoglicemia class=hash-link aria-label="Direct link to #21 tipoGlicemia" title="Direct link to #21 tipoGlicemia" translate=no>​</a></h4>
+<p>Momento da coleta da glicemia capilar.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Condicional<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Caso este campo seja preenchido, torna-se obrigatório o preenchimento do campo <a href=#20-glicemia class="">glicemia</a>;</li>
+<li class="">Não deve ser preenchido se o campo <a href=#13-tipodeimovel class="">tipoDeImovel</a> = <code>02</code> comércio, <code>03</code> terreno baldio, <code>04</code> Ponto Estratégico, <code>05</code> Escola, <code>06</code> Creche, <code>12</code> Estabelecimento religioso ou <code>13</code> CASAI;</li>
+<li class="">Não deve ser preenchido caso o campo <a href=#10-desfecho class="">desfecho</a> = <code>3</code> Ausente ou <code>2</code> Visita Recusada.</li>
+</ul>
+<p><strong>Referência:</strong> <a class="" href=/8.7/8.7.5/ledi/documentacao/referencias/dicionario#tipoglicemiacapilar>TipoGlicemiaCapilar</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=22-latitude>#22 latitude<a href=#22-latitude class=hash-link aria-label="Direct link to #22 latitude" title="Direct link to #22 latitude" translate=no>​</a></h4>
+<p>Informação da latitude do imóvel onde a visita foi realizada.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Double<td>Condicional<td>-<td>10</table>
+<p><strong>Regras</strong></p>
+<ul>
+<li class="">É de preenchimento obrigatório se o campo <a href=#23-longitude class="">longitude</a> for preenchido;</li>
+<li class="">Os valores são limitados por -90 a 90 e apresentam até 8 casas decimais.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=23-longitude>#23 longitude<a href=#23-longitude class=hash-link aria-label="Direct link to #23 longitude" title="Direct link to #23 longitude" translate=no>​</a></h4>
+<p>Informação da longitude do imóvel onde a visita foi realizada.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Double<td>Condicional<td>-<td>11</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">É de preenchimento obrigatório se o campo <a href=#22-latitude class="">latitude</a> for preenchido;</li>
+<li class="">Os valores são limitados por -180 a 180 e apresentam até 8 casas decimais.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=24-uuidorigemcadastrodomiciliar>#24 uuidOrigemCadastroDomiciliar<a href=#24-uuidorigemcadastrodomiciliar class=hash-link aria-label="Direct link to #24 uuidOrigemCadastroDomiciliar" title="Direct link to #24 uuidOrigemCadastroDomiciliar" translate=no>​</a></h4>
+<p>Código UUID Origem do registro de cadastro domiciliar onde a visita foi realizada.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>String<td>Não<td>36<td>44</table>
+<p><strong>Regra:</strong> Quando preenchido, deverá ser informado o valor do campo <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fcd#11uuidfichaoriginadora>UUID origem do registro de cadastro domiciliar</a> pertencente à <a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fcd>Modelo de Informação de Cadastro Domiciliar e Territorial</a>.</p>
+<p><strong>Referência:</strong> Para ver a referência sobre o UUID, acesse: <a href=https://en.wikipedia.org/wiki/Universally_unique_identifier target=_blank rel="noopener noreferrer" class="">UUID Wikipedia</a>.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=25-ivcf>#25 ivcf<a href=#25-ivcf class=hash-link aria-label="Direct link to #25 ivcf" title="Direct link to #25 ivcf" translate=no>​</a></h4>
+<p>Registro de IVCF-20 (Índice de Vulnerabilidade Clínico-Funcional).</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Ivcf<td>Não<td>0<td>1</table>
+<p><strong>Regra:</strong></p>
+<ul>
+<li class="">Só pode ser preenchido se a idade do cidadão na data do atendimento for 60 anos ou mais;</li>
+</ul>
+<p><strong>Referência:</strong> <a href=#ivcf class="">ivcf</a>.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=ivcf>IVCF<a href=#ivcf class=hash-link aria-label="Direct link to IVCF" title="Direct link to IVCF" translate=no>​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=1-resultado>#1 resultado<a href=#1-resultado class=hash-link aria-label="Direct link to #1 resultado" title="Direct link to #1 resultado" translate=no>​</a></h4>
+<p>Resultado em pontos do registro.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Integer<td>Sim<td>0<td>2</table>
+<p><strong>Regra:</strong> Valor mínimo 0 e máximo 40.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=2-hassgidade>#2 hasSgIdade<a href=#2-hassgidade class=hash-link aria-label="Direct link to #2 hasSgIdade" title="Direct link to #2 hasSgIdade" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Idade".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=3-hassgpercepcaosaude>#3 hasSgPercepcaoSaude<a href=#3-hassgpercepcaosaude class=hash-link aria-label="Direct link to #3 hasSgPercepcaoSaude" title="Direct link to #3 hasSgPercepcaoSaude" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Percepção da saúde".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=4-hassgavdinstrumental>#4 hasSgAvdInstrumental<a href=#4-hassgavdinstrumental class=hash-link aria-label="Direct link to #4 hasSgAvdInstrumental" title="Direct link to #4 hasSgAvdInstrumental" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "AVD Instrumental".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=5-hassgavdbasica>#5 hasSgAvdBasica<a href=#5-hassgavdbasica class=hash-link aria-label="Direct link to #5 hasSgAvdBasica" title="Direct link to #5 hasSgAvdBasica" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "AVD Básica".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=6-hassgcognicao>#6 hasSgCognicao<a href=#6-hassgcognicao class=hash-link aria-label="Direct link to #6 hasSgCognicao" title="Direct link to #6 hasSgCognicao" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Cognição".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=7-hassghumor>#7 hasSgHumor<a href=#7-hassghumor class=hash-link aria-label="Direct link to #7 hasSgHumor" title="Direct link to #7 hasSgHumor" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Humor".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=8-hassgalcancepreensaopinca>#8 hasSgAlcancePreensaoPinca<a href=#8-hassgalcancepreensaopinca class=hash-link aria-label="Direct link to #8 hasSgAlcancePreensaoPinca" title="Direct link to #8 hasSgAlcancePreensaoPinca" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Alcance, preensão e pinça", do grupo "Mobilidade".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=9-hassgcapaerobicamuscular>#9 hasSgCapAerobicaMuscular<a href=#9-hassgcapaerobicamuscular class=hash-link aria-label="Direct link to #9 hasSgCapAerobicaMuscular" title="Direct link to #9 hasSgCapAerobicaMuscular" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Capacidade aeróbica e/ou muscular", do grupo "Mobilidade".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=10-hassgmarcha>#10 hasSgMarcha<a href=#10-hassgmarcha class=hash-link aria-label="Direct link to #10 hasSgMarcha" title="Direct link to #10 hasSgMarcha" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Marcha", do grupo "Mobilidade".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=11-hassgcontinencia>#11 hasSgContinencia<a href=#11-hassgcontinencia class=hash-link aria-label="Direct link to #11 hasSgContinencia" title="Direct link to #11 hasSgContinencia" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Continência esfincteriana", do grupo "Mobilidade".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=12-hassgvisao>#12 hasSgVisao<a href=#12-hassgvisao class=hash-link aria-label="Direct link to #12 hasSgVisao" title="Direct link to #12 hasSgVisao" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Visão", do grupo "Comunicação".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=13-hassgaudicao>#13 hasSgAudicao<a href=#13-hassgaudicao class=hash-link aria-label="Direct link to #13 hasSgAudicao" title="Direct link to #13 hasSgAudicao" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Audição", do grupo "Comunicação".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=14-hassgcomorbidade>#14 hasSgComorbidade<a href=#14-hassgcomorbidade class=hash-link aria-label="Direct link to #14 hasSgComorbidade" title="Direct link to #14 hasSgComorbidade" translate=no>​</a></h4>
+<p>Indicador de alteração na dimensão "Comorbidade múltipla".</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Boolean<td>Sim<td>-<td>-</table>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=15-dataresultado>#15 dataResultado<a href=#15-dataresultado class=hash-link aria-label="Direct link to #15 dataResultado" title="Direct link to #15 dataResultado" translate=no>​</a></h4>
+<p>Data do registro do IVCF-20.</p>
+<table><thead><tr><th>Tipo<th>Obrigatório<th>Mínimo<th>Máximo<tbody><tr><td>Long<td>Sim<td>-<td>-</table>
+<p><strong>Regras:</strong></p>
+<ul>
+<li class="">Não pode ser posterior à data atual;</li>
+<li class="">Não pode ser posterior à dataHoraFinalAtendimento.</li>
+<li class="">A diferença entre a dataAtendimento e a dataNascimento deve ser maior ou igual a 60 anos.</li>
+</ul>
+<p><strong>Referência:</strong> A data deve ser apresentada seguindo o padrão <a href=https://pt.wikipedia.org/wiki/Era_Unix target=_blank rel="noopener noreferrer" class="">Epoch</a>, convertido em milissegundos. Para realizar a conversão, pode ser utilizado o conversor <a href=https://www.epochconverter.com/ target=_blank rel="noopener noreferrer" class="">Epoch Converter</a>.</div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Páginas de documentação"><a class="pagination-nav__link pagination-nav__link--prev" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fp><div class=pagination-nav__sublabel>Anterior</div><div class=pagination-nav__label>Procedimentos</div></a><a class="pagination-nav__link pagination-nav__link--next" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-mca><div class=pagination-nav__sublabel>Próxima</div><div class=pagination-nav__label>Marcadores de Consumo Alimentar</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href=#fichavisitadomiciliarmaster class="table-of-contents__link toc-highlight">FichaVisitaDomiciliarMaster</a><li><a href=#fichavisitadomiciliarchild class="table-of-contents__link toc-highlight">FichaVisitaDomiciliarChild</a><li><a href=#ivcf class="table-of-contents__link toc-highlight">IVCF</a></ul></div></div></div></div></main></div></div></div></div></body>

@@ -1,0 +1,343 @@
+<!doctype html><html lang=en dir=ltr class="docs-wrapper plugin-docs plugin-id-dw docs-version-current docs-doc-page docs-doc-id-data_mart/RF-EDW.tb_mrt_condicoes_saude" data-has-hydrated=false><head><meta charset=UTF-8><meta name=generator content="Docusaurus v3.10.2"><title data-rh=true>Tabela base de condições de saúde | Integração e-SUS APS</title><meta data-rh=true name=viewport content="width=device-width, initial-scale=1.0"/><meta data-rh=true name=twitter:card content=summary_large_image /><meta data-rh=true property=og:image content=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/img/bridge-logo-lg.png /><meta data-rh=true name=twitter:image content=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/img/bridge-logo-lg.png /><meta data-rh=true property=og:url content=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_condicoes_saude /><meta data-rh=true property=og:locale content=en /><meta data-rh=true name=docusaurus_locale content=en /><meta data-rh=true name=docsearch:language content=en /><meta data-rh=true name=docusaurus_version content=current /><meta data-rh=true name=docusaurus_tag content=docs-dw-current /><meta data-rh=true name=docsearch:version content=current /><meta data-rh=true name=docsearch:docusaurus_tag content=docs-dw-current /><meta data-rh=true property=og:title content="Tabela base de condições de saúde | Integração e-SUS APS"/><meta data-rh=true name=description content="1. Objetivo"/><meta data-rh=true property=og:description content="1. Objetivo"/><link data-rh=true rel=icon href=/8.7/8.7.5/img/logo-esus.png /><link data-rh=true rel=canonical href=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_condicoes_saude /><link data-rh=true rel=alternate href=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_condicoes_saude hreflang=en /><link data-rh=true rel=alternate href=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_condicoes_saude hreflang=x-default /><script data-rh=true type=application/ld+json>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/dw/","name":"DW PEC","position":1},{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/dw/data_mart/","name":"Data Mart","position":2},{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_condicoes_saude","name":"Tabela base de condições de saúde","position":3}]}</script><link rel=stylesheet href=/8.7/8.7.5/assets/css/styles.8a5a9124.css /><script src=/8.7/8.7.5/assets/js/runtime~main.e4eeff56.js defer></script><script src=/8.7/8.7.5/assets/js/main.ebac97e3.js defer></script></head><body><svg style="display: none;"><defs>
+<symbol id=theme-svg-external-link viewBox="0 0 24 24"><path fill=currentColor d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{for(var[t,e]of new URLSearchParams(window.location.search).entries())if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id=__docusaurus><link rel=preload as=image href=/8.7/8.7.5/img/logo-esus.png /><div role=region aria-label="Skip to main content"><a class=skipToContent_fXgn href=#__docusaurus_skipToContent_fallback>Skip to main content</a></div><nav aria-label=Main class="theme-layout-navbar navbar navbar--fixed-top"><div class=navbar__inner><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded=false class="navbar__toggle clean-btn" type=button><svg width=30 height=30 viewBox="0 0 30 30" aria-hidden=true><path stroke=currentColor stroke-linecap=round stroke-miterlimit=10 stroke-width=2 d="M4 7h22M4 15h22M4 23h22"/></svg></button><a class=navbar__brand href=/8.7/8.7.5/><div class=navbar__logo><img src=/8.7/8.7.5/img/logo-esus.png alt="e-SUS APS" class="themedComponent_mlkZ themedComponent--light_NVdE"/><img src=/8.7/8.7.5/img/logo-esus.png alt="e-SUS APS" class="themedComponent_mlkZ themedComponent--dark_xIcU"/></div><b class="navbar__title text--truncate">Integração</b></a><a class="navbar__item navbar__link" href=/8.7/8.7.5/ledi/>LEDI</a><a aria-current=page class="navbar__item navbar__link navbar__link--active" href=/8.7/8.7.5/dw/>DW PEC</a><a class="navbar__item navbar__link" href=/8.7/8.7.5/sistemas_externos/>Sistemas externos</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="navbar__item dropdown dropdown--hoverable dropdown--right"><a href=# aria-haspopup=true aria-expanded=false role=button class=navbar__link>8.7.5</a><ul class=dropdown__menu><li class=""><a class="dropdown__link dropdown__link--active" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_condicoes_saude>8.7.5</a><li class=""><hr class=dropdown-separator><li class=""><a class=dropdown__link href=/historico/>Ver versões anteriores</a></ul></div><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type=button disabled title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill=currentColor d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill=currentColor d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill=currentColor d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"/></svg></button></div><div class=navbarSearchContainer_Bca1><div class="navbar__search searchBarContainer_NW3z" dir=ltr><input placeholder=Search aria-label=Search class="navbar__search-input searchInput_YFbd" value="" /><div class="loadingRing_RJI3 searchBarLoadingRing_YnHq"><div></div><div></div><div></div><div></div></div></div></div></div></div><div role=presentation class=navbar-sidebar__backdrop></div></nav><div id=__docusaurus_skipToContent_fallback class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class=docsWrapper_hBAB><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type=button></button><div class=docRoot_UBD9><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class=sidebarViewport_aRkj><div class=sidebar_njMd><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" href=/8.7/8.7.5/dw/><span class=categoryLinkLabel_W154>Data Warehouse Relatórios e-SUS APS PEC</span></a><button aria-label="Collapse sidebar category 'Data Warehouse Relatórios e-SUS APS PEC'" aria-expanded=true type=button class="clean-btn menu__caret"></button></div><ul class=menu__list><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/principais_alteracoes_dw><span class=linkLabel_WmDU>Principais alterações entre versões</span></a><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex=0 href=/8.7/8.7.5/dw/fatos/><span class=categoryLinkLabel_W154>Fatos</span></a><button aria-label="Expand sidebar category 'Fatos'" aria-expanded=false type=button class="clean-btn menu__caret"></button></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex=0 href=/8.7/8.7.5/dw/dimensoes/><span class=categoryLinkLabel_W154>Dimensões</span></a><button aria-label="Expand sidebar category 'Dimensões'" aria-expanded=false type=button class="clean-btn menu__caret"></button></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex=0 href=/8.7/8.7.5/dw/ods/><span class=categoryLinkLabel_W154>ODS</span></a><button aria-label="Expand sidebar category 'ODS'" aria-expanded=false type=button class="clean-btn menu__caret"></button></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" tabindex=0 href=/8.7/8.7.5/dw/data_mart/><span class=categoryLinkLabel_W154>Data Mart</span></a><button aria-label="Collapse sidebar category 'Data Mart'" aria-expanded=true type=button class="clean-btn menu__caret"></button></div><ul class=menu__list><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class="menu__link menu__link--active" aria-current=page tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_condicoes_saude><span class=linkLabel_WmDU>Tabela base de condições de saúde</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_desenv_infantil><span class=linkLabel_WmDU>Tabela de desenvolvimento infantil</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_diabetes><span class=linkLabel_WmDU>Tabela de diabetes</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_gestante_puerpera><span class=linkLabel_WmDU>Tabela de gestante e puérpera</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_hipertensao><span class=linkLabel_WmDU>Tabela de hipertensão</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_idoso><span class=linkLabel_WmDU>Tabela da pessoa idosa</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_saude_bucal><span class=linkLabel_WmDU>Tabela de saúde bucal</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_saude_mulher><span class=linkLabel_WmDU>Tabela de saúde da mulher</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_vacina><span class=linkLabel_WmDU>Tabela de vacinas</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.data_mart.origem_dados><span class=linkLabel_WmDU>Origem dos dados</span></a></ul></ul></ul></nav></div></div></aside><main class=docMainContainer_TBSr><div class="container padding-top--md padding-bottom--lg"><div class=row><div class="col docItemCol_VOVn"><div class=docItemContainer_Djhp><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Alpn" aria-label=Breadcrumbs><ul class=breadcrumbs><li class=breadcrumbs__item><a aria-label="Home page" class=breadcrumbs__link href=/8.7/8.7.5/><svg viewBox="0 0 24 24" class=breadcrumbHomeIcon_xK9p><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill=currentColor /></svg></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/integracao><span>Integração e-SUS APS</span></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/dw/><span>DW PEC</span></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/dw/data_mart/><span>Data Mart</span></a><li class="breadcrumbs__item breadcrumbs__item--active"><span class=breadcrumbs__link>Tabela base de condições de saúde</span></ul></nav><div class="printMenu_uQfa print-menu"><button type=button class=printMenuButton_MNWu aria-haspopup=menu aria-expanded=false>Imprimir ▾</button></div><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type=button class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>Tabela base de condições de saúde</h1></header><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=1-objetivo>1. Objetivo<a href=#1-objetivo class=hash-link aria-label="Direct link to 1. Objetivo" title="Direct link to 1. Objetivo" translate=no>​</a></h3>
+<p>A <code>tb_mrt_condicoes_saude</code> é a tabela base do <a class="" href=/8.7/8.7.5/dw/data_mart>Data Mart</a>. Ela possui um registro para cada cidadão processado e cumpre dois papéis:</p>
+<ul>
+<li class="">concentrar dados gerais de saúde do cidadão, como os últimos atendimentos e as últimas medições antropométricas e de pressão arterial;</li>
+<li class="">materializar os marcadores (colunas <code>st_</code>) que definem a quais temáticas o cidadão pertence.</li>
+</ul>
+<p>As demais tabelas do Data Mart partem da população definida nesta tabela e só possuem registro para os cidadãos elegíveis à respectiva temática.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=2-regras>2. Regras<a href=#2-regras class=hash-link aria-label="Direct link to 2. Regras" title="Direct link to 2. Regras" translate=no>​</a></h3>
+<p><strong>1. </strong> O grão é de um registro corrente por cidadão, com relacionamento 1:1 com a <code>tb_fat_cidadao_pec</code>.</p>
+<p><strong>2. </strong> As colunas de último atendimento são classificadas pelo CBO da lotação do profissional que realizou o atendimento.</p>
+<p><strong>3. </strong> A coluna <code>dt_ultimo_atendimento</code> corresponde à maior data entre <code>dt_ultimo_atend_medico</code>, <code>dt_ultimo_atend_enfermagem</code> e <code>dt_ultimo_atend_odonto</code>.</p>
+<p><strong>4. </strong> As colunas de último procedimento e de últimas práticas de cuidado seguem o conceito de pessoa acompanhada do componente de vínculo e acompanhamento territorial (CVAT) e são utilizadas pelo Acompanhamento de pessoas vinculadas. As regras estão descritas na <a href=#6-%C3%BAltimo-procedimento-e-pr%C3%A1ticas-de-cuidado class="">seção 6</a>.</p>
+<p><strong>5. </strong> A população da tabela é composta por todos os cidadãos vinculados a alguma equipe, conforme a <a class="" href=/8.7/8.7.5/dw/ods/RF-EDW.tb_ods_cidadaos_vinculados>Tabela de cidadãos vinculados</a>.</p>
+<p><strong>6. </strong> As colunas <code>st_</code> são os marcadores de pertencimento às temáticas e seguem os <a href=#3-crit%C3%A9rios-de-inclus%C3%A3o-nas-tem%C3%A1ticas class="">critérios de inclusão</a>. Um mesmo cidadão pode pertencer a mais de uma temática simultaneamente.</p>
+<p><strong>7. </strong> A coluna <code>dt_proxima_expiracao</code> cumpre nesta tabela o mesmo papel das colunas de mesmo nome das tabelas temáticas, e adicionalmente contempla a próxima transição etária do cidadão. A transição etária não gera modelo de informação nem expiração de evento, por isso precisa ser registrada nesta tabela, onde todo cidadão vinculado possui registro.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=3-critérios-de-inclusão-nas-temáticas>3. Critérios de inclusão nas temáticas<a href=#3-critérios-de-inclusão-nas-temáticas class=hash-link aria-label="Direct link to 3. Critérios de inclusão nas temáticas" title="Direct link to 3. Critérios de inclusão nas temáticas" translate=no>​</a></h3>
+<p>Cada coluna <code>st_</code> recebe o valor 1 quando o cidadão atende ao critério de inclusão da respectiva temática, e 0 caso contrário. É esse marcador que determina se o cidadão terá registro na tabela temática correspondente.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Coluna<th>Temática<th>Critério de inclusão<th>Avaliado a partir de<tbody><tr><td>st_diabetes<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_diabetes>Diabetes</a><td>Cidadão que em algum momento teve avaliação de CIAP2 ou CID10 pertencente ao <a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.data_mart.origem_dados#condi%C3%A7%C3%B5es-de-diabetes>grupo de condições de diabetes</a><td><a class="" href=/8.7/8.7.5/dw/fatos/problemas_condicoes/RF-EDW.tb_fat_problema_condicao>Tabela fato dos problemas e condições</a>, contemplando problemas e condições do atendimento individual, odontológico e domiciliar<tr><td>st_hipertensao<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_hipertensao>Hipertensão</a><td>Cidadão que em algum momento teve avaliação de CIAP2 ou CID10 pertencente ao <a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.data_mart.origem_dados#condi%C3%A7%C3%B5es-de-hipertens%C3%A3o>grupo de condições de hipertensão</a><td><a class="" href=/8.7/8.7.5/dw/fatos/problemas_condicoes/RF-EDW.tb_fat_problema_condicao>Tabela fato dos problemas e condições</a>, contemplando problemas e condições do atendimento individual, odontológico e domiciliar<tr><td>st_idoso<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_idoso>Pessoa Idosa</a><td>Cidadão com 60 anos de idade ou mais<td>Data de nascimento do cadastro do cidadão<tr><td>st_desenvolvimento_infantil<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_desenv_infantil>Desenvolvimento Infantil</a><td>Cidadão de 0 a 4 anos de idade, ou seja, com menos de 60 meses<td>Data de nascimento do cadastro do cidadão<tr><td>st_saude_bucal<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_saude_bucal>Saúde Bucal</a><td>Cidadão com registro de alguma consulta odontológica<td>Fato de <a class="" href=/8.7/8.7.5/dw/fatos/atendimento_odontologico>atendimento odontológico individual</a><tr><td>st_saude_mulher<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_saude_mulher>Saúde da Mulher</a><td>Cidadão de 14 a 69 anos de idade que atenda a <strong>uma</strong> das condições: sexo feminino, exceto quando a identidade de gênero for "mulher transgênero"; sexo indeterminado, independente da identidade de gênero; ou sexo masculino com identidade de gênero "homem transgênero"<td>Sexo, identidade de gênero e data de nascimento do cadastro do cidadão<tr><td>st_gestante_puerpera<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_gestante_puerpera>Gestação e Puerpério</a><td>Cidadão com pré-natal ativo no módulo de atendimento do Prontuário Eletrônico e-SUS APS<td>Registro de pré-natal do atendimento do Prontuário Eletrônico e-SUS APS</table>
+<p>A avaliação dos critérios é refeita a cada processamento. Um cidadão pode entrar ou sair de uma temática ao longo do tempo, seja por transição etária, seja por novos registros clínicos.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=4-estrutura>4. Estrutura<a href=#4-estrutura class=hash-link aria-label="Direct link to 4. Estrutura" title="Direct link to 4. Estrutura" translate=no>​</a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Coluna<th>Tipo<th>Descrição<tbody><tr><td>co_fat_cidadao_pec<td>inteiro<td>Chave primária da tabela. Código identificador do cidadão. Campo <code>co_seq_fat_cidadao_pec</code> da <code>tb_fat_cidadao_pec</code><tr><td>dt_ultimo_atend_medico<td>data<td>Data do último atendimento com profissional médico<tr><td>dt_ultimo_atend_enfermagem<td>data<td>Data do último atendimento com profissional enfermeiro<tr><td>dt_ultimo_atend_odonto<td>data<td>Data do último atendimento com cirurgião-dentista<tr><td>dt_ultimo_atendimento<td>data<td>Data do último atendimento, sendo a maior data entre médico, enfermagem e odontológico<tr><td>dt_ultima_visita<td>data<td>Data da última visita domiciliar<tr><td>nu_ultimo_peso<td>texto<td>Valor do último peso registrado<tr><td>dt_ultima_medicao_peso<td>data<td>Data da última medição de peso<tr><td>nu_ultima_altura<td>texto<td>Valor da última altura registrada<tr><td>dt_ultima_medicao_altura<td>data<td>Data da última medição de altura<tr><td>nu_ultima_pressao_arterial<td>texto<td>Valor da última pressão arterial registrada<tr><td>dt_ultima_medicao_pa<td>data<td>Data da última medição de pressão arterial<tr><td>st_diabetes<td>inteiro<td>Se o cidadão pertence à temática de diabetes, conforme o <a href=#3-crit%C3%A9rios-de-inclus%C3%A3o-nas-tem%C3%A1ticas class="">critério de inclusão</a> (0 - Não; 1 - Sim)<tr><td>st_hipertensao<td>inteiro<td>Se o cidadão pertence à temática de hipertensão, conforme o <a href=#3-crit%C3%A9rios-de-inclus%C3%A3o-nas-tem%C3%A1ticas class="">critério de inclusão</a> (0 - Não; 1 - Sim)<tr><td>st_idoso<td>inteiro<td>Se o cidadão pertence à temática da pessoa idosa, conforme o <a href=#3-crit%C3%A9rios-de-inclus%C3%A3o-nas-tem%C3%A1ticas class="">critério de inclusão</a> (0 - Não; 1 - Sim)<tr><td>st_desenvolvimento_infantil<td>inteiro<td>Se o cidadão pertence à temática de desenvolvimento infantil, conforme o <a href=#3-crit%C3%A9rios-de-inclus%C3%A3o-nas-tem%C3%A1ticas class="">critério de inclusão</a> (0 - Não; 1 - Sim)<tr><td>st_saude_bucal<td>inteiro<td>Se o cidadão pertence à temática de saúde bucal, conforme o <a href=#3-crit%C3%A9rios-de-inclus%C3%A3o-nas-tem%C3%A1ticas class="">critério de inclusão</a> (0 - Não; 1 - Sim)<tr><td>st_saude_mulher<td>inteiro<td>Se o cidadão pertence à temática de saúde da mulher, conforme o <a href=#3-crit%C3%A9rios-de-inclus%C3%A3o-nas-tem%C3%A1ticas class="">critério de inclusão</a> (0 - Não; 1 - Sim)<tr><td>st_gestante_puerpera<td>inteiro<td>Se o cidadão pertence à temática de gestação e puerpério, conforme o <a href=#3-crit%C3%A9rios-de-inclus%C3%A3o-nas-tem%C3%A1ticas class="">critério de inclusão</a> (0 - Não; 1 - Sim)<tr><td>dt_atualizacao<td>data e hora<td>Data e hora da última atualização do registro<tr><td>st_lookup_etl<td>inteiro<td>Coluna de controle interno do processamento. Indica se o registro precisa ser reprocessado (0 - Não; 1 - Sim)<tr><td>ds_vigencia_bolsa_familia<td>texto<td>Vigência do Bolsa Família no padrão <code>AAAA0S</code>, por exemplo <code>202401</code>. Preenchida somente quando o cidadão é beneficiário<tr><td>dt_ultimo_procedimento<td>data<td>Data do último procedimento ou vacinação feito fora de atendimento individual ou odontológico. Nulo quando não há registro<tr><td>tp_ultimo_procedimento<td>texto<td>Tipo do último procedimento (<code>VACINACAO</code> ou <code>PROCEDIMENTO</code>). Nulo quando <code>dt_ultimo_procedimento</code> é nula<tr><td>dt_ultima_pratica_cuidado<td>data<td>Data da prática de cuidado mais recente. Nulo quando não há registro<tr><td>tp_ultima_pratica_cuidado<td>texto<td>Tipo da prática de cuidado mais recente (<code>ATEND_INDIVIDUAL</code>, <code>ATEND_ODONTOLOGICO</code>, <code>VISITA_DOMICILIAR</code>, <code>ATIVIDADE_COLETIVA</code> ou <code>CONSUMO_ALIMENTAR</code>). Nulo quando <code>dt_ultima_pratica_cuidado</code> é nula<tr><td>dt_penultima_pratica_cuidado<td>data<td>Data da prática de cuidado anterior à de <code>dt_ultima_pratica_cuidado</code>, que pode ser do mesmo dia. Nulo quando há menos de duas práticas<tr><td>tp_penultima_pratica_cuidado<td>texto<td>Tipo da prática de cuidado de <code>dt_penultima_pratica_cuidado</code>, com os mesmos valores de <code>tp_ultima_pratica_cuidado</code>. Nulo quando <code>dt_penultima_pratica_cuidado</code> é nula<tr><td>dt_proxima_expiracao<td>data<td>Menor data futura em que algum dado do registro vence e as temáticas do cidadão precisam ser reavaliadas, incluindo a próxima transição etária. Nulo quando nenhum vencimento se aplica, como no caso de cidadão sem data de nascimento conhecida ou acima do último limite de idade</table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=5-origem-dos-dados>5. Origem dos dados<a href=#5-origem-dos-dados class=hash-link aria-label="Direct link to 5. Origem dos dados" title="Direct link to 5. Origem dos dados" translate=no>​</a></h3>
+<p>Os blocos de origem citados na coluna "Origem" estão descritos em <a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.data_mart.origem_dados>Origem dos dados</a>, que detalha os fatos consultados e os locais do sistema onde a informação pode ser registrada.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Colunas<th>Origem<th>Regra de seleção<tbody><tr><td>dt_ultimo_atend_medico<br/>dt_ultimo_atend_enfermagem<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.data_mart.origem_dados#31-consulta-m%C3%A9dica-ou-de-enfermagem>Consulta médica ou de enfermagem</a><td>Data do último atendimento de cada categoria profissional, sem filtro de CIAP ou CID<tr><td>dt_ultimo_atend_odonto<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.data_mart.origem_dados#32-consulta-odontol%C3%B3gica>Consulta odontológica</a><td>Data do último atendimento odontológico<tr><td>dt_ultimo_atendimento<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.data_mart.origem_dados#31-consulta-m%C3%A9dica-ou-de-enfermagem>Consulta médica ou de enfermagem</a><br/><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.data_mart.origem_dados#32-consulta-odontol%C3%B3gica>Consulta odontológica</a><td>Maior data entre as três colunas anteriores. Não consulta os fatos diretamente<tr><td>dt_ultima_visita<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.data_mart.origem_dados#33-visita-domiciliar>Visita domiciliar</a><td>Data da última visita domiciliar, sem filtro de motivo<tr><td>nu_ultimo_peso<br/>dt_ultima_medicao_peso<br/>nu_ultima_altura<br/>dt_ultima_medicao_altura<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.data_mart.origem_dados#34-medi%C3%A7%C3%A3o-de-peso-e-de-altura>Medição de peso e de altura</a><td>Último valor registrado de cada medida e a respectiva data. Peso e altura são avaliados de forma independente, não sendo exigido registro simultâneo<tr><td>nu_ultima_pressao_arterial<br/>dt_ultima_medicao_pa<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.data_mart.origem_dados#35-medi%C3%A7%C3%A3o-de-press%C3%A3o-arterial>Medição de pressão arterial</a><td>Último valor de pressão arterial registrado e a respectiva data<tr><td>ds_vigencia_bolsa_familia<td>Importação do Bolsa Família<td>Não possui fato de origem no DW. A vigência é obtida da importação do arquivo de beneficiários do Bolsa Família<tr><td>dt_ultimo_procedimento<br/>tp_ultimo_procedimento<td>Fatos de <a class="" href=/8.7/8.7.5/dw/fatos/vacinacao>vacinação</a> e de procedimentos<td>Registro mais recente de vacinação (MIV) ou de procedimentos (MIP), conforme a <a href=#6-%C3%BAltimo-procedimento-e-pr%C3%A1ticas-de-cuidado class="">seção 6</a><tr><td>dt_ultima_pratica_cuidado<br/>tp_ultima_pratica_cuidado<br/>dt_penultima_pratica_cuidado<br/>tp_penultima_pratica_cuidado<td>Fatos de atendimento individual, atendimento odontológico individual, visita domiciliar e territorial, atividade coletiva e marcadores de consumo alimentar<td>Duas práticas de cuidado mais recentes, conforme a <a href=#6-%C3%BAltimo-procedimento-e-pr%C3%A1ticas-de-cuidado class="">seção 6</a><tr><td>st_diabetes<br/>st_hipertensao<br/>st_idoso<br/>st_desenvolvimento_infantil<br/>st_saude_bucal<br/>st_saude_mulher<br/>st_gestante_puerpera<td><a href=#3-crit%C3%A9rios-de-inclus%C3%A3o-nas-tem%C3%A1ticas class="">Critérios de inclusão</a><td>Marcadores de pertencimento às temáticas, avaliados segundo os critérios de inclusão</table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=6-último-procedimento-e-práticas-de-cuidado>6. Último procedimento e práticas de cuidado<a href=#6-último-procedimento-e-práticas-de-cuidado class=hash-link aria-label="Direct link to 6. Último procedimento e práticas de cuidado" title="Direct link to 6. Último procedimento e práticas de cuidado" translate=no>​</a></h3>
+<p><strong>8. </strong> Para o CVAT, a pessoa acompanhada é aquela com mais de um contato assistencial no período, sendo pelo menos um deles uma prática de cuidado: duas práticas de cuidado, ou uma prática de cuidado e um procedimento. As colunas desta seção permitem aplicar essa regra para qualquer período.</p>
+<p><strong>9. </strong> O último procedimento considera os registros de vacinação (Modelo de informação de vacinação - MIV), com o tipo <code>VACINACAO</code>, e de procedimentos (Modelo de informação de procedimentos - MIP), com o tipo <code>PROCEDIMENTO</code>. Quando há os dois tipos na mesma data, prevalece <code>VACINACAO</code>.</p>
+<p><strong>10. </strong> No último procedimento, são desconsiderados:</p>
+<ul>
+<li class="">os registros feitos dentro de um atendimento individual ou odontológico, já que nesses casos conta apenas a prática de cuidado;</li>
+<li class="">a transcrição de caderneta e a escuta inicial.</li>
+</ul>
+<p><strong>11. </strong> As práticas de cuidado consideram os registros dos seguintes modelos de informação:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tipo<th>Modelo de informação<th>Regra<tbody><tr><td>ATEND_INDIVIDUAL<td>Modelo de informação do atendimento individual (MIAI)<td>-<tr><td>ATEND_ODONTOLOGICO<td>Modelo de informação do atendimento odontológico individual (MIAOI)<td>-<tr><td>VISITA_DOMICILIAR<td>Modelo de informação da visita domiciliar e territorial (MIVDT)<td>Apenas visitas com desfecho "Visita realizada"<tr><td>ATIVIDADE_COLETIVA<td>Modelo de informação da atividade coletiva (MIAC)<td>Apenas quando o cidadão estiver identificado como participante<tr><td>CONSUMO_ALIMENTAR<td>Modelo de informação dos marcadores de consumo alimentar (MIMCA)<td>Apenas em dia sem outra prática de cuidado</table>
+<p><strong>12. </strong> É contada uma prática de cuidado por tipo e por dia. A última e a penúltima prática são definidas pela data do registro, da mais recente para a mais antiga, independentemente do tipo, e podem ser do mesmo dia. Nesse caso, a ordem entre os tipos segue a ordem da tabela acima.</p>
+<p><strong>13. </strong> Registros de vacinação e de procedimentos vinculados a um atendimento não alteram a contagem de práticas de cuidado.</p>
+<p><strong>14. </strong> Nas colunas desta seção, são desconsiderados os registros excluídos ou cancelados e os registros com data posterior à data de processamento.</div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Páginas de documentação"><a class="pagination-nav__link pagination-nav__link--prev" href=/8.7/8.7.5/dw/data_mart/><div class=pagination-nav__sublabel>Anterior</div><div class=pagination-nav__label>Data Mart</div></a><a class="pagination-nav__link pagination-nav__link--next" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_desenv_infantil><div class=pagination-nav__sublabel>Próxima</div><div class=pagination-nav__label>Tabela de desenvolvimento infantil</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href=#1-objetivo class="table-of-contents__link toc-highlight">1. Objetivo</a><li><a href=#2-regras class="table-of-contents__link toc-highlight">2. Regras</a><li><a href=#3-critérios-de-inclusão-nas-temáticas class="table-of-contents__link toc-highlight">3. Critérios de inclusão nas temáticas</a><li><a href=#4-estrutura class="table-of-contents__link toc-highlight">4. Estrutura</a><li><a href=#5-origem-dos-dados class="table-of-contents__link toc-highlight">5. Origem dos dados</a><li><a href=#6-último-procedimento-e-práticas-de-cuidado class="table-of-contents__link toc-highlight">6. Último procedimento e práticas de cuidado</a></ul></div></div></div></div></main></div></div></div></div></body>

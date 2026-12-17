@@ -1,0 +1,339 @@
+<!doctype html><html lang=en dir=ltr class="docs-wrapper plugin-docs plugin-id-dw docs-version-current docs-doc-page docs-doc-id-data_mart/RF-EDW.data_mart.origem_dados" data-has-hydrated=false><head><meta charset=UTF-8><meta name=generator content="Docusaurus v3.10.2"><title data-rh=true>Origem dos dados | Integração e-SUS APS</title><meta data-rh=true name=viewport content="width=device-width, initial-scale=1.0"/><meta data-rh=true name=twitter:card content=summary_large_image /><meta data-rh=true property=og:image content=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/img/bridge-logo-lg.png /><meta data-rh=true name=twitter:image content=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/img/bridge-logo-lg.png /><meta data-rh=true property=og:url content=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/dw/data_mart/RF-EDW.data_mart.origem_dados /><meta data-rh=true property=og:locale content=en /><meta data-rh=true name=docusaurus_locale content=en /><meta data-rh=true name=docsearch:language content=en /><meta data-rh=true name=docusaurus_version content=current /><meta data-rh=true name=docusaurus_tag content=docs-dw-current /><meta data-rh=true name=docsearch:version content=current /><meta data-rh=true name=docsearch:docusaurus_tag content=docs-dw-current /><meta data-rh=true property=og:title content="Origem dos dados | Integração e-SUS APS"/><meta data-rh=true name=description content="1. Objetivo"/><meta data-rh=true property=og:description content="1. Objetivo"/><link data-rh=true rel=icon href=/8.7/8.7.5/img/logo-esus.png /><link data-rh=true rel=canonical href=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/dw/data_mart/RF-EDW.data_mart.origem_dados /><link data-rh=true rel=alternate href=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/dw/data_mart/RF-EDW.data_mart.origem_dados hreflang=en /><link data-rh=true rel=alternate href=https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/dw/data_mart/RF-EDW.data_mart.origem_dados hreflang=x-default /><script data-rh=true type=application/ld+json>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/dw/","name":"DW PEC","position":1},{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/dw/data_mart/","name":"Data Mart","position":2},{"@type":"ListItem","item":"https://integracao.esusaps.bridge.ufsc.tech/8.7/8.7.5/dw/data_mart/RF-EDW.data_mart.origem_dados","name":"Origem dos dados","position":3}]}</script><link rel=stylesheet href=/8.7/8.7.5/assets/css/styles.8a5a9124.css /><script src=/8.7/8.7.5/assets/js/runtime~main.e4eeff56.js defer></script><script src=/8.7/8.7.5/assets/js/main.ebac97e3.js defer></script></head><body><svg style="display: none;"><defs>
+<symbol id=theme-svg-external-link viewBox="0 0 24 24"><path fill=currentColor d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{for(var[t,e]of new URLSearchParams(window.location.search).entries())if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id=__docusaurus><link rel=preload as=image href=/8.7/8.7.5/img/logo-esus.png /><div role=region aria-label="Skip to main content"><a class=skipToContent_fXgn href=#__docusaurus_skipToContent_fallback>Skip to main content</a></div><nav aria-label=Main class="theme-layout-navbar navbar navbar--fixed-top"><div class=navbar__inner><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded=false class="navbar__toggle clean-btn" type=button><svg width=30 height=30 viewBox="0 0 30 30" aria-hidden=true><path stroke=currentColor stroke-linecap=round stroke-miterlimit=10 stroke-width=2 d="M4 7h22M4 15h22M4 23h22"/></svg></button><a class=navbar__brand href=/8.7/8.7.5/><div class=navbar__logo><img src=/8.7/8.7.5/img/logo-esus.png alt="e-SUS APS" class="themedComponent_mlkZ themedComponent--light_NVdE"/><img src=/8.7/8.7.5/img/logo-esus.png alt="e-SUS APS" class="themedComponent_mlkZ themedComponent--dark_xIcU"/></div><b class="navbar__title text--truncate">Integração</b></a><a class="navbar__item navbar__link" href=/8.7/8.7.5/ledi/>LEDI</a><a aria-current=page class="navbar__item navbar__link navbar__link--active" href=/8.7/8.7.5/dw/>DW PEC</a><a class="navbar__item navbar__link" href=/8.7/8.7.5/sistemas_externos/>Sistemas externos</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="navbar__item dropdown dropdown--hoverable dropdown--right"><a href=# aria-haspopup=true aria-expanded=false role=button class=navbar__link>8.7.5</a><ul class=dropdown__menu><li class=""><a class="dropdown__link dropdown__link--active" href=/8.7/8.7.5/dw/data_mart/RF-EDW.data_mart.origem_dados>8.7.5</a><li class=""><hr class=dropdown-separator><li class=""><a class=dropdown__link href=/historico/>Ver versões anteriores</a></ul></div><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type=button disabled title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill=currentColor d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill=currentColor d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill=currentColor d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"/></svg></button></div><div class=navbarSearchContainer_Bca1><div class="navbar__search searchBarContainer_NW3z" dir=ltr><input placeholder=Search aria-label=Search class="navbar__search-input searchInput_YFbd" value="" /><div class="loadingRing_RJI3 searchBarLoadingRing_YnHq"><div></div><div></div><div></div><div></div></div></div></div></div></div><div role=presentation class=navbar-sidebar__backdrop></div></nav><div id=__docusaurus_skipToContent_fallback class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class=docsWrapper_hBAB><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type=button></button><div class=docRoot_UBD9><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class=sidebarViewport_aRkj><div class=sidebar_njMd><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" href=/8.7/8.7.5/dw/><span class=categoryLinkLabel_W154>Data Warehouse Relatórios e-SUS APS PEC</span></a><button aria-label="Collapse sidebar category 'Data Warehouse Relatórios e-SUS APS PEC'" aria-expanded=true type=button class="clean-btn menu__caret"></button></div><ul class=menu__list><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/principais_alteracoes_dw><span class=linkLabel_WmDU>Principais alterações entre versões</span></a><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex=0 href=/8.7/8.7.5/dw/fatos/><span class=categoryLinkLabel_W154>Fatos</span></a><button aria-label="Expand sidebar category 'Fatos'" aria-expanded=false type=button class="clean-btn menu__caret"></button></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex=0 href=/8.7/8.7.5/dw/dimensoes/><span class=categoryLinkLabel_W154>Dimensões</span></a><button aria-label="Expand sidebar category 'Dimensões'" aria-expanded=false type=button class="clean-btn menu__caret"></button></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex=0 href=/8.7/8.7.5/dw/ods/><span class=categoryLinkLabel_W154>ODS</span></a><button aria-label="Expand sidebar category 'ODS'" aria-expanded=false type=button class="clean-btn menu__caret"></button></div><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item"><div class=menu__list-item-collapsible><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" tabindex=0 href=/8.7/8.7.5/dw/data_mart/><span class=categoryLinkLabel_W154>Data Mart</span></a><button aria-label="Collapse sidebar category 'Data Mart'" aria-expanded=true type=button class="clean-btn menu__caret"></button></div><ul class=menu__list><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_condicoes_saude><span class=linkLabel_WmDU>Tabela base de condições de saúde</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_desenv_infantil><span class=linkLabel_WmDU>Tabela de desenvolvimento infantil</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_diabetes><span class=linkLabel_WmDU>Tabela de diabetes</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_gestante_puerpera><span class=linkLabel_WmDU>Tabela de gestante e puérpera</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_hipertensao><span class=linkLabel_WmDU>Tabela de hipertensão</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_idoso><span class=linkLabel_WmDU>Tabela da pessoa idosa</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_saude_bucal><span class=linkLabel_WmDU>Tabela de saúde bucal</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_saude_mulher><span class=linkLabel_WmDU>Tabela de saúde da mulher</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class=menu__link tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_vacina><span class=linkLabel_WmDU>Tabela de vacinas</span></a><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class="menu__link menu__link--active" aria-current=page tabindex=0 href=/8.7/8.7.5/dw/data_mart/RF-EDW.data_mart.origem_dados><span class=linkLabel_WmDU>Origem dos dados</span></a></ul></ul></ul></nav></div></div></aside><main class=docMainContainer_TBSr><div class="container padding-top--md padding-bottom--lg"><div class=row><div class="col docItemCol_VOVn"><div class=docItemContainer_Djhp><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Alpn" aria-label=Breadcrumbs><ul class=breadcrumbs><li class=breadcrumbs__item><a aria-label="Home page" class=breadcrumbs__link href=/8.7/8.7.5/><svg viewBox="0 0 24 24" class=breadcrumbHomeIcon_xK9p><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill=currentColor /></svg></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/integracao><span>Integração e-SUS APS</span></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/dw/><span>DW PEC</span></a><li class=breadcrumbs__item><a class=breadcrumbs__link href=/8.7/8.7.5/dw/data_mart/><span>Data Mart</span></a><li class="breadcrumbs__item breadcrumbs__item--active"><span class=breadcrumbs__link>Origem dos dados</span></ul></nav><div class="printMenu_uQfa print-menu"><button type=button class=printMenuButton_MNWu aria-haspopup=menu aria-expanded=false>Imprimir ▾</button></div><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type=button class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>Origem dos dados</h1></header><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=1-objetivo>1. Objetivo<a href=#1-objetivo class=hash-link aria-label="Direct link to 1. Objetivo" title="Direct link to 1. Objetivo" translate=no>​</a></h3>
+<p>As tabelas do <a class="" href=/8.7/8.7.5/dw/data_mart>Data Mart</a> não recebem dados diretamente de um único modelo de informação. Cada coluna é derivada de um ou mais fatos do DW, aplicando filtros próprios da temática.</p>
+<p>Esta página reúne as definições <strong>transversais</strong>, utilizadas por mais de uma tabela do Data Mart:</p>
+<ul>
+<li class="">os locais do sistema onde cada informação pode ser registrada;</li>
+<li class="">os blocos de origem reaproveitados entre temáticas, como consultas, medições e visitas domiciliares.</li>
+</ul>
+<p>A seção "Origem dos dados" de cada tabela do Data Mart referencia estas definições, informando apenas o que é específico daquela temática.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=2-locais-de-registro>2. Locais de registro<a href=#2-locais-de-registro class=hash-link aria-label="Direct link to 2. Locais de registro" title="Direct link to 2. Locais de registro" translate=no>​</a></h3>
+<p>Uma mesma informação pode chegar ao DW por caminhos diferentes. A tabela abaixo relaciona os locais citados na documentação das temáticas.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Local de registro<th>Descrição<tbody><tr><td>Atendimento individual do Prontuário Eletrônico e-SUS APS<td>Inclui o Atendimento individual, o Atendimento de Observação, a Escuta Inicial e o Registro tardio<tr><td>Atendimento odontológico do Prontuário Eletrônico e-SUS APS<td>Inclui o Atendimento odontológico individual e o Registro tardio<tr><td>Atendimento de procedimentos do Prontuário Eletrônico e-SUS APS<td>Registro de procedimentos realizado diretamente no Prontuário Eletrônico e-SUS APS<tr><td>Atendimento de vacinação do Prontuário Eletrônico e-SUS APS<td>Registro de aplicação de imunobiológicos no Prontuário Eletrônico e-SUS APS<tr><td>Atividade coletiva do Prontuário Eletrônico e-SUS APS<td>Registro de atividade coletiva realizado no Prontuário Eletrônico e-SUS APS<tr><td>Cadastro individual do Prontuário Eletrônico e-SUS APS<td>Cadastro do cidadão realizado no módulo de cidadão do Prontuário Eletrônico e-SUS APS<tr><td>CDS<td>Coleta de Dados Simplificada, com os módulos de cadastro individual, cadastro domiciliar e territorial, atendimento individual, atendimento odontológico, procedimentos, visita domiciliar e territorial e atividade coletiva<tr><td>Aplicativo e-SUS Território<td>Registro de cadastro e de visita domiciliar e territorial pelo aplicativo<tr><td>Aplicativo e-SUS Vacinação<td>Registro de aplicação de imunobiológicos pelo aplicativo<tr><td>Aplicativo e-SUS Atividade Coletiva<td>Registro de atividade coletiva pelo aplicativo<tr><td>Importação de um Prontuário Eletrônico e-SUS APS para outro<td>Migração de dados entre instalações do Prontuário Eletrônico e-SUS APS<tr><td>Importação <a class="" href=/8.7/8.7.5/ledi>Layout e-SUS APS de Dados e Interface</a><td>Recebimento dos modelos de informação de sistemas terceiros</table>
+<p>Quando a documentação de uma temática cita a importação <a class="" href=/8.7/8.7.5/ledi>Layout e-SUS APS de Dados e Interface</a>, os modelos de informação envolvidos são identificados pelas siglas:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Sigla<th>Modelo de informação<tbody><tr><td>MICI<td><a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fci>Cadastro Individual</a><tr><td>MICDT<td><a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fcd>Cadastro Domiciliar e Territorial</a><tr><td>MIAI<td><a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fai>Atendimento Individual</a><tr><td>MIAOI<td><a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fao>Atendimento Odontológico Individual</a><tr><td>MIP<td><a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fp>Procedimentos</a><tr><td>MIVDT<td><a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fvd>Visita Domiciliar e Territorial</a><tr><td>MIAC<td><a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fac>Atividade Coletiva</a><tr><td>MIV<td><a class="" href=/8.7/8.7.5/ledi/documentacao/estrutura_arquivos/dicionario-fv>Vacinação</a></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=3-blocos-de-origem-transversais>3. Blocos de origem transversais<a href=#3-blocos-de-origem-transversais class=hash-link aria-label="Direct link to 3. Blocos de origem transversais" title="Direct link to 3. Blocos de origem transversais" translate=no>​</a></h3>
+<p>Os blocos abaixo se repetem em várias tabelas do Data Mart. A documentação de cada temática referencia o bloco e acrescenta apenas o filtro específico, como a janela temporal ou a lista de CIAP/CID.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=31-consulta-médica-ou-de-enfermagem>3.1 Consulta médica ou de enfermagem<a href=#31-consulta-médica-ou-de-enfermagem class=hash-link aria-label="Direct link to 3.1 Consulta médica ou de enfermagem" title="Direct link to 3.1 Consulta médica ou de enfermagem" translate=no>​</a></h4>
+<p><strong>Fato de origem:</strong> <a class="" href=/8.7/8.7.5/dw/fatos/atendimento_individual>Atendimento individual</a>.</p>
+<p><strong>Regra:</strong> o atendimento é classificado pelo CBO da lotação do profissional, considerando os CBOs de médico ou de enfermeiro.</p>
+<p><strong>Locais de registro:</strong> Atendimento individual do Prontuário Eletrônico e-SUS APS, Atendimento individual do CDS, Importação de um Prontuário Eletrônico e-SUS APS para outro, Importação pela MIAI.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=32-consulta-odontológica>3.2 Consulta odontológica<a href=#32-consulta-odontológica class=hash-link aria-label="Direct link to 3.2 Consulta odontológica" title="Direct link to 3.2 Consulta odontológica" translate=no>​</a></h4>
+<p><strong>Fato de origem:</strong> <a class="" href=/8.7/8.7.5/dw/fatos/atendimento_odontologico>Atendimento odontológico</a>.</p>
+<p><strong>Regra:</strong> o atendimento é classificado pelos CBOs de cirurgião-dentista.</p>
+<p><strong>Locais de registro:</strong> Atendimento odontológico do Prontuário Eletrônico e-SUS APS, Atendimento odontológico do CDS, Importação de um Prontuário Eletrônico e-SUS APS para outro, Importação pela MIAOI.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=33-visita-domiciliar>3.3 Visita domiciliar<a href=#33-visita-domiciliar class=hash-link aria-label="Direct link to 3.3 Visita domiciliar" title="Direct link to 3.3 Visita domiciliar" translate=no>​</a></h4>
+<p><strong>Fato de origem:</strong> <a class="" href=/8.7/8.7.5/dw/fatos/visita_domiciliar>Visita domiciliar</a>.</p>
+<p><strong>Locais de registro:</strong> Aplicativo e-SUS Território, Visita domiciliar e territorial do CDS, Importação de um Prontuário Eletrônico e-SUS APS para outro, Importação pela MIVDT.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=34-medição-de-peso-e-de-altura>3.4 Medição de peso e de altura<a href=#34-medição-de-peso-e-de-altura class=hash-link aria-label="Direct link to 3.4 Medição de peso e de altura" title="Direct link to 3.4 Medição de peso e de altura" translate=no>​</a></h4>
+<p><strong>Fatos de origem:</strong> <a class="" href=/8.7/8.7.5/dw/fatos/procedimentos>Procedimentos</a>, <a class="" href=/8.7/8.7.5/dw/fatos/atendimento_individual>Atendimento individual</a>, <a class="" href=/8.7/8.7.5/dw/fatos/atendimento_odontologico>Atendimento odontológico</a>, <a class="" href=/8.7/8.7.5/dw/fatos/atividade_coletiva>Atividade coletiva</a> e <a class="" href=/8.7/8.7.5/dw/fatos/visita_domiciliar>Visita domiciliar</a>.</p>
+<p><strong>Locais de registro:</strong> Atendimento de procedimentos, Atendimento de Observação, Atendimento individual, Escuta Inicial e Atendimento odontológico do Prontuário Eletrônico e-SUS APS, Atividade coletiva do Prontuário Eletrônico e-SUS APS e do CDS, Aplicativo e-SUS Atividade Coletiva, Aplicativo e-SUS Território, Visita domiciliar e territorial do CDS, Importação de um Prontuário Eletrônico e-SUS APS para outro, Importação pelas MIAI, MIP, MIAOI, MIVDT e MIAC.</p>
+<p><strong>Procedimentos SIGTAP equivalentes:</strong> a medição também é considerada registrada quando existir um dos procedimentos abaixo em atendimento de procedimentos do CDS, importação de um Prontuário Eletrônico e-SUS APS para outro ou MIP.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Procedimento SIGTAP<th>Considerado como<tbody><tr><td>01.01.04.008-3 - Medição de peso<td>Medição de peso<tr><td>01.01.04.007-5 - Medição de altura<td>Medição de altura<tr><td>01.01.04.002-4 - Avaliação antropométrica<td>Medição de peso e de altura</table>
+<p>Quando a temática exigir <strong>peso e altura simultâneos</strong>, é necessário o registro dos dois procedimentos de medição no mesmo atendimento, ou o registro da avaliação antropométrica.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=35-medição-de-pressão-arterial>3.5 Medição de pressão arterial<a href=#35-medição-de-pressão-arterial class=hash-link aria-label="Direct link to 3.5 Medição de pressão arterial" title="Direct link to 3.5 Medição de pressão arterial" translate=no>​</a></h4>
+<p><strong>Fatos de origem:</strong> <a class="" href=/8.7/8.7.5/dw/fatos/procedimentos>Procedimentos</a>, <a class="" href=/8.7/8.7.5/dw/fatos/atendimento_individual>Atendimento individual</a>, <a class="" href=/8.7/8.7.5/dw/fatos/atendimento_odontologico>Atendimento odontológico</a> e <a class="" href=/8.7/8.7.5/dw/fatos/visita_domiciliar>Visita domiciliar</a>.</p>
+<p><strong>Locais de registro:</strong> Atendimento de procedimentos, Atendimento de Observação, Atendimento individual, Escuta Inicial e Atendimento odontológico do Prontuário Eletrônico e-SUS APS, Aplicativo e-SUS Território, Visita domiciliar e territorial do CDS, Importação de um Prontuário Eletrônico e-SUS APS para outro, Importação pelas MIAI, MIP, MIAOI e MIVDT.</p>
+<p><strong>Procedimento SIGTAP equivalente:</strong> 03.01.10.003-9 - Aferição da pressão arterial.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=36-exame-ou-procedimento-identificado-por-sigtap>3.6 Exame ou procedimento identificado por SIGTAP<a href=#36-exame-ou-procedimento-identificado-por-sigtap class=hash-link aria-label="Direct link to 3.6 Exame ou procedimento identificado por SIGTAP" title="Direct link to 3.6 Exame ou procedimento identificado por SIGTAP" translate=no>​</a></h4>
+<p>Várias colunas registram a data do último exame ou procedimento de um determinado grupo. Todas seguem o mesmo padrão.</p>
+<p><strong>Fatos de origem:</strong> <a class="" href=/8.7/8.7.5/dw/fatos/procedimentos>Procedimentos</a>, fato de exames do atendimento individual e fato de procedimentos do atendimento individual.</p>
+<p><strong>Regra:</strong> a data considerada é a do próprio fato de origem, filtrando pelos códigos SIGTAP definidos por cada temática. As temáticas distinguem, quando aplicável, a <strong>solicitação</strong> do exame da <strong>avaliação</strong> do resultado.</p>
+<p><strong>Locais de registro:</strong> Resultados ou solicitações de exames do Atendimento de Observação e do Atendimento individual do Prontuário Eletrônico e-SUS APS, Exames do atendimento individual do CDS, Atendimento de procedimentos do CDS, Importação de um Prontuário Eletrônico e-SUS APS para outro, Importação pelas MIAI e MIP. Alguns testes rápidos também podem ser registrados no Plano dos atendimentos do Prontuário Eletrônico e-SUS APS.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=37-aplicação-de-imunobiológico>3.7 Aplicação de imunobiológico<a href=#37-aplicação-de-imunobiológico class=hash-link aria-label="Direct link to 3.7 Aplicação de imunobiológico" title="Direct link to 3.7 Aplicação de imunobiológico" translate=no>​</a></h4>
+<p><strong>Fato de origem:</strong> <a class="" href=/8.7/8.7.5/dw/fatos/vacinacao>Vacinação</a>.</p>
+<p><strong>Regra:</strong> as aplicações são filtradas pelos imunobiológicos de interesse de cada temática, conforme descrito na <a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_vacina>Tabela de vacinas</a>.</p>
+<p><strong>Locais de registro:</strong> Atendimento de vacinação do Prontuário Eletrônico e-SUS APS, Aplicativo e-SUS Vacinação, Importação de um Prontuário Eletrônico e-SUS APS para outro, Importação pela MIV.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=38-dados-de-cadastro-do-cidadão>3.8 Dados de cadastro do cidadão<a href=#38-dados-de-cadastro-do-cidadão class=hash-link aria-label="Direct link to 3.8 Dados de cadastro do cidadão" title="Direct link to 3.8 Dados de cadastro do cidadão" translate=no>​</a></h4>
+<p><strong>Origem:</strong> <a class="" href=/8.7/8.7.5/dw/ods/RF-EDW.tb_ods_cidadaos_vinculados>Tabela de cidadãos vinculados</a>.</p>
+<p><strong>Aplica-se a:</strong> nome, CPF, CNS, data de nascimento, idade, sexo, identidade de gênero, raça/cor, telefone, endereço e microárea.</p>
+<p><strong>Locais de registro:</strong> Cadastro individual do Prontuário Eletrônico e-SUS APS e do CDS, Aplicativo e-SUS Território, Importação de um Prontuário Eletrônico e-SUS APS para outro, Importação pela MICI. Microárea e endereço também podem vir do núcleo familiar, através do acompanhamento do território ou da importação pela MICDT.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id=4-grupos-de-códigos>4. Grupos de códigos<a href=#4-grupos-de-códigos class=hash-link aria-label="Direct link to 4. Grupos de códigos" title="Direct link to 4. Grupos de códigos" translate=no>​</a></h3>
+<p>Os grupos abaixo são os filtros aplicados pelo processamento antes da persistência. A documentação de cada tabela do Data Mart cita o grupo pelo nome; a composição de cada um está aqui.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=41-grupos-de-ciap2-e-cid10>4.1 Grupos de CIAP2 e CID10<a href=#41-grupos-de-ciap2-e-cid10 class=hash-link aria-label="Direct link to 4.1 Grupos de CIAP2 e CID10" title="Direct link to 4.1 Grupos de CIAP2 e CID10" translate=no>​</a></h4>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=condições-de-diabetes>Condições de diabetes<a href=#condições-de-diabetes class=hash-link aria-label="Direct link to Condições de diabetes" title="Direct link to Condições de diabetes" translate=no>​</a></h4>
+<p>Utilizado pela <a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_diabetes>Tabela de diabetes</a> e pelo critério de inclusão da temática.</p>
+<p><strong>CIAP2:</strong> T89, T90, W85.</p>
+<p><strong>CID10:</strong> E10, E11, E12, E13, E14, E100, E101, E102, E103, E104, E105, E106, E107, E108, E109, E110, E111, E112, E113, E114, E115, E116, E117, E118, E119, E120, E121, E122, E123, E124, E125, E126, E127, E128, E129, E130, E131, E132, E133, E134, E135, E136, E137, E138, E139, E140, E141, E142, E143, E144, E145, E146, E147, E148, E149, E232, N251, O24, O240, O241, O242, O243, O244, O249, P702.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=condições-de-hipertensão>Condições de hipertensão<a href=#condições-de-hipertensão class=hash-link aria-label="Direct link to Condições de hipertensão" title="Direct link to Condições de hipertensão" translate=no>​</a></h4>
+<p>Utilizado pela <a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_hipertensao>Tabela de hipertensão</a> e pelo critério de inclusão da temática.</p>
+<p><strong>CIAP2:</strong> K86, K87.</p>
+<p><strong>CID10:</strong> I10, I11, I12, I13, I15, I110, I119, I120, I129, I130, I131, I132, I139, I150, I151, I152, I158, I159, O10, O11, O16, O100, O101, O102, O103, O104, O109.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=saúde-sexual-e-reprodutiva>Saúde sexual e reprodutiva<a href=#saúde-sexual-e-reprodutiva class=hash-link aria-label="Direct link to Saúde sexual e reprodutiva" title="Direct link to Saúde sexual e reprodutiva" translate=no>​</a></h4>
+<p>Utilizado pela <a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_saude_mulher>Tabela de saúde da mulher</a>.</p>
+<p><strong>CIAP2:</strong> B25, W02, W10, W11, W12, W13, W14, W15, W79, W82, X01, X02, X03, X04, X05, X06, X07, X08, X09, X10, X11, X12, X13, X23, X24, X82, X89, Y14.</p>
+<p><strong>CID10:</strong> N80, N91, N92, N93, N94, N95, N96, N97, N800, N801, N802, N803, N804, N805, N806, N808, N809, N910, N911, N912, N913, N914, N915, N920, N921, N922, N923, N924, N925, N926, N930, N938, N939, N940, N941, N942, N943, N944, N945, N946, N948, N949, N950, N951, N952, N953, N958, N959, N970, N971, N972, N973, N974, N978, N979, O03, O04, R102, T742, Y050, Y051, Y052, Y053, Y054, Y055, Y056, Y057, Y058, Y059, Z30, Z31, Z70, Z123, Z124, Z205, Z206, Z300, Z301, Z302, Z303, Z304, Z305, Z308, Z309, Z310, Z311, Z312, Z313, Z314, Z315, Z316, Z318, Z319, Z320, Z600, Z630, Z640, Z700, Z701, Z702, Z703, Z708, Z709, Z717, Z725.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=alto-risco-gestacional>Alto risco gestacional<a href=#alto-risco-gestacional class=hash-link aria-label="Direct link to Alto risco gestacional" title="Direct link to Alto risco gestacional" translate=no>​</a></h4>
+<p>Utilizado pela <a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_gestante_puerpera>Tabela de gestante e puérpera</a> para definir a coluna <code>st_alto_risco</code>.</p>
+<p><strong>CIAP2:</strong> W71, W72, W73, W75, W76, W79, W80, W81, W84, W85.</p>
+<p><strong>CID10:</strong> Z35, Z350, Z351, Z352, Z353, Z354, Z355, Z356, Z357, Z358, Z359.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=início-de-gestação>Início de gestação<a href=#início-de-gestação class=hash-link aria-label="Direct link to Início de gestação" title="Direct link to Início de gestação" translate=no>​</a></h4>
+<p>Utilizado pela <a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_gestante_puerpera>Tabela de gestante e puérpera</a>.</p>
+<p><strong>CIAP2:</strong> W78, W79, W81, W84, W85.</p>
+<p><strong>CID10:</strong> O10, O11, O12, O13, O14, O15, O16, O20, O21, O22, O23, O24, O25, O26, O28, O29, O30, O31, O32, O33, O34, O35, O36, O40, O41, O43, O44, O46, O47, O48, O98, O120, O121, O122, O140, O141, O149, O150, O151, O159, O200, O208, O209, O210, O211, O212, O218, O219, O220, O221, O222, O223, O224, O225, O228, O229, O230, O231, O232, O233, O234, O235, O239, O240, O241, O242, O243, O244, O249, O260, O261, O263, O264, O265, O268, O269, O280, O281, O282, O283, O284, O285, O288, O289, O290, O291, O292, O293, O294, O295, O296, O298, O299, O300, O301, O302, O308, O309, O311, O312, O318, O320, O321, O322, O323, O324, O325, O326, O328, O329, O330, O331, O332, O333, O334, O335, O336, O337, O338, O339, O340, O341, O342, O343, O344, O345, O346, O347, O348, O349, O350, O351, O352, O353, O354, O355, O356, O357, O358, O359, O360, O361, O362, O363, O365, O366, O367, O368, O369, O410, O411, O418, O419, O430, O431, O438, O439, O440, O441, O460, O468, O469, O470, O471, O479, O752, O753, O990, O991, O992, O993, O994, O995, O996, O997, Z33, Z34, Z35, Z36, Z321, Z340, Z348, Z349, Z350, Z351, Z352, Z353, Z354, Z357, Z358, Z359, Z640.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=desfecho-de-gestação>Desfecho de gestação<a href=#desfecho-de-gestação class=hash-link aria-label="Direct link to Desfecho de gestação" title="Direct link to Desfecho de gestação" translate=no>​</a></h4>
+<p>Utilizado pela <a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_gestante_puerpera>Tabela de gestante e puérpera</a> para determinar a data de desfecho e as consultas de puerpério.</p>
+<p><strong>CIAP2:</strong> P29, W18, W19, W70, W82, W83, W90, W91, W92, W93, W94, W95, W96.</p>
+<p><strong>CID10:</strong> F53, F530, F531, F538, F539, M830, O02, O03, O04, O05, O06, O10, O85, O86, O87, O90, O91, O92, O94, O98, O99, O021, O100, O101, O102, O103, O104, O109, O152, O266, O722, O723, O860, O861, O862, O863, O864, O868, O870, O871, O872, O873, O878, O879, O900, O901, O902, O903, O904, O905, O908, O909, O910, O911, O912, O920, O921, O922, O923, O924, O925, O926, O927, O998, Z39, Z303, Z391, Z392.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=42-grupos-de-procedimentos-sigtap>4.2 Grupos de procedimentos SIGTAP<a href=#42-grupos-de-procedimentos-sigtap class=hash-link aria-label="Direct link to 4.2 Grupos de procedimentos SIGTAP" title="Direct link to 4.2 Grupos de procedimentos SIGTAP" translate=no>​</a></h4>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Grupo<th>Procedimentos<th>Utilizado por<tbody><tr><td>Hemoglobina glicada<td>02.02.01.050-3 - Dosagem de hemoglobina glicosilada<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_diabetes>Tabela de diabetes</a><tr><td>Avaliação dos pés<td>03.01.04.009-5 - Exame do pé diabético<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_diabetes>Tabela de diabetes</a><tr><td>Suplementação de Vitamina A<td>01.01.04.005-9 - Administração de Vitamina A<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_desenv_infantil>Tabela de desenvolvimento infantil</a><tr><td>Ecografia obstétrica<td>02.05.02.014-3 - Ultrassonografia obstétrica; 02.05.02.015-1 - Ultrassonografia obstétrica com doppler colorido e pulsado; 02.05.01.005-9 - Ultrassonografia doppler de fluxo obstétrico<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_gestante_puerpera>Tabela de gestante e puérpera</a><tr><td>HIV<td>02.14.01.004-0; 02.13.01.001-1; 02.13.01.050-0; 02.02.03.029-6; 02.02.03.030-0; 02.02.03.102-0; 02.14.01.005-8; 02.02.03.004-0; 02.02.03.107-1; 02.14.01.027-9; 02.13.01.078-0<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_gestante_puerpera>Tabela de gestante e puérpera</a> e <a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_saude_mulher>Tabela de saúde da mulher</a><tr><td>Sífilis<td>02.14.01.008-2; 02.02.03.109-8; 02.02.03.111-0; 02.02.03.112-8; 02.02.03.113-6; 02.02.03.117-9; 02.14.01.007-4; 03.01.10.024-1; 02.14.01.025-2<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_gestante_puerpera>Tabela de gestante e puérpera</a> e <a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_saude_mulher>Tabela de saúde da mulher</a><tr><td>Hepatite B<td>02.02.03.098-9; 02.13.01.020-8; 02.02.03.089-0; 02.02.03.063-6; 02.02.03.064-4; 02.02.03.078-4; 02.02.03.097-0; 02.14.01.010-4; 02.14.01.023-6<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_gestante_puerpera>Tabela de gestante e puérpera</a> e <a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_saude_mulher>Tabela de saúde da mulher</a><tr><td>Hepatite C<td>02.02.03.067-9; 02.14.01.009-0; 02.14.01.030-9; 02.02.03.005-9; 02.02.03.108-0<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_gestante_puerpera>Tabela de gestante e puérpera</a> e <a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_saude_mulher>Tabela de saúde da mulher</a><tr><td>Rastreio de câncer de colo de útero<td>02.03.01.008-6 - Exame citopatológico cérvico-vaginal/microflora (rastreamento); 02.03.01.001-9 - Exame citopatológico cérvico-vaginal/microflora; 02.01.02.003-3 - Coleta de material para exame citopatológico de colo de útero; 02.01.02.008-4 - Entrega de material obtido por autocoleta para exame molecular de HPV; 02.01.02.007-6 - Coleta de material do colo do útero para exame molecular de HPV<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_saude_mulher>Tabela de saúde da mulher</a><tr><td>Exame molecular de HPV<td>02.02.10.025-1 - Exame molecular de detecção de HPV<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_saude_mulher>Tabela de saúde da mulher</a><tr><td>Rastreio de câncer de mama<td>02.04.03.018-8 - Mamografia bilateral para rastreamento<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_saude_mulher>Tabela de saúde da mulher</a><tr><td>Primeira consulta odontológica<td>03.01.01.015-3 - Primeira consulta odontológica programática<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_saude_bucal>Tabela de saúde bucal</a><tr><td>Tratamento restaurador atraumático<td>03.07.01.007-4 - Tratamento Restaurador Atraumático (TRA/ART)<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_saude_bucal>Tabela de saúde bucal</a><tr><td>Escovação dental supervisionada<td>01.01.02.003-1 - Ação coletiva de escovação dental supervisionada<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_saude_bucal>Tabela de saúde bucal</a><tr><td>Exodontia de dente permanente<td>04.14.02.013-8 - Exodontia de dente permanente; 04.14.02.014-6 - Exodontia múltipla com alveoloplastia por sextante<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_saude_bucal>Tabela de saúde bucal</a><tr><td>Procedimentos odontológicos preventivos<td>01.01.02.005-8 - Aplicação de cariostático; 01.01.02.006-6 - Aplicação de selante; 01.01.02.007-4 - Aplicação tópica de flúor; 01.01.02.008-2 - Evidenciação de placa bacteriana; 01.01.02.009-0 - Selamento provisório de cavidade dentária; 01.01.02.010-4 - Orientação de higiene bucal<td><a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_saude_bucal>Tabela de saúde bucal</a></table>
+<p>Os grupos de HIV, sífilis, hepatite B e hepatite C contemplam testes rápidos, sorologias e testes moleculares. Vários dos testes rápidos também podem ser registrados no Plano dos atendimentos do Prontuário Eletrônico e-SUS APS, e não apenas como exame avaliado.</p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id=43-grupos-de-imunobiológicos>4.3 Grupos de imunobiológicos<a href=#43-grupos-de-imunobiológicos class=hash-link aria-label="Direct link to 4.3 Grupos de imunobiológicos" title="Direct link to 4.3 Grupos de imunobiológicos" translate=no>​</a></h4>
+<p>Aplicam-se à <a class="" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_vacina>Tabela de vacinas</a>, que persiste somente as aplicações pertencentes a estes grupos.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Grupo<th>Imunobiológicos<th>Temática<tbody><tr><td>Influenza<td>Vacina influenza trivalente; Vacina influenza tetravalente<td>Pessoa Idosa, considerando apenas os últimos 12 meses<tr><td>dTpa<td>Vacina dTpa adulto<td>Gestação e Puerpério<tr><td>HPV<td>Vacina HPV quadrivalente; Vacina HPV nonavalente<td>Saúde da Mulher<tr><td>Difteria, Tétano, Pertussis, Hepatite B e Haemophilus influenzae B<td>Vacina hepatite B; Vacina Hib; Vacina penta (DTP/HepB/Hib); Vacina penta acelular (DTPa/VIP/Hib); Vacina DTP/Hib; Vacina hexa (DTPa/HepB/VIP/Hib); Vacina DTP; Vacina DTPa infantil; Vacina DTPa/VIP<td>Desenvolvimento Infantil<tr><td>Poliomielite<td>Vacina polio injetável; Vacina penta acelular (DTPa/VIP/Hib); Vacina hexa (DTPa/HepB/VIP/Hib); Vacina DTPa/VIP<td>Desenvolvimento Infantil<tr><td>Sarampo, Caxumba e Rubéola<td>Vacina sarampo, caxumba, rubéola; Vacina sarampo, caxumba, rubéola e varicela<td>Desenvolvimento Infantil<tr><td>Pneumocócica<td>Vacina pneumo 10; Vacina pneumo 13; Vacina pneumo 15; Vacina pneumo 20<td>Desenvolvimento Infantil</table></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Páginas de documentação"><a class="pagination-nav__link pagination-nav__link--prev" href=/8.7/8.7.5/dw/data_mart/RF-EDW.tb_mrt_vacina><div class=pagination-nav__sublabel>Anterior</div><div class=pagination-nav__label>Tabela de vacinas</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href=#1-objetivo class="table-of-contents__link toc-highlight">1. Objetivo</a><li><a href=#2-locais-de-registro class="table-of-contents__link toc-highlight">2. Locais de registro</a><li><a href=#3-blocos-de-origem-transversais class="table-of-contents__link toc-highlight">3. Blocos de origem transversais</a><ul><li><a href=#31-consulta-médica-ou-de-enfermagem class="table-of-contents__link toc-highlight">3.1 Consulta médica ou de enfermagem</a><li><a href=#32-consulta-odontológica class="table-of-contents__link toc-highlight">3.2 Consulta odontológica</a><li><a href=#33-visita-domiciliar class="table-of-contents__link toc-highlight">3.3 Visita domiciliar</a><li><a href=#34-medição-de-peso-e-de-altura class="table-of-contents__link toc-highlight">3.4 Medição de peso e de altura</a><li><a href=#35-medição-de-pressão-arterial class="table-of-contents__link toc-highlight">3.5 Medição de pressão arterial</a><li><a href=#36-exame-ou-procedimento-identificado-por-sigtap class="table-of-contents__link toc-highlight">3.6 Exame ou procedimento identificado por SIGTAP</a><li><a href=#37-aplicação-de-imunobiológico class="table-of-contents__link toc-highlight">3.7 Aplicação de imunobiológico</a><li><a href=#38-dados-de-cadastro-do-cidadão class="table-of-contents__link toc-highlight">3.8 Dados de cadastro do cidadão</a></ul><li><a href=#4-grupos-de-códigos class="table-of-contents__link toc-highlight">4. Grupos de códigos</a><ul><li><a href=#41-grupos-de-ciap2-e-cid10 class="table-of-contents__link toc-highlight">4.1 Grupos de CIAP2 e CID10</a><li><a href=#42-grupos-de-procedimentos-sigtap class="table-of-contents__link toc-highlight">4.2 Grupos de procedimentos SIGTAP</a><li><a href=#43-grupos-de-imunobiológicos class="table-of-contents__link toc-highlight">4.3 Grupos de imunobiológicos</a></ul></ul></div></div></div></div></main></div></div></div></div></body>
