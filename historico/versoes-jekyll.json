@@ -1,5 +1,5 @@
 {
-  "_comentario": "Versões em Jekyll do site de integração (LEDI APS 2.0 a 8.7.4), cada uma congelada na pasta /vXXX/ da raiz. Lista congelada: a 8.7.5 foi a primeira publicada no Docusaurus (ver /versions.json).",
+  "_comentario": "Versões em Jekyll do site de integração (LEDI 2.0 a 8.7.4), cada uma congelada na pasta /vXXX/ da raiz. Lista congelada: a 8.7.5 foi a primeira publicada no Docusaurus (ver /versions.json).",
   "linhas": [
     {
       "linha": "8.x",
