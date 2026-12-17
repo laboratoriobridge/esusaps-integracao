@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Integração e-SUS APS</title>
-<meta name="description" content="Documentação de integração do e-SUS APS (LEDI APS, DW PEC e sistemas externos). Acesso à versão atual e às versões anteriores.">
+<meta name="description" content="Documentação de integração do e-SUS APS (LEDI, DW PEC e sistemas externos). Acesso à versão atual e às versões anteriores.">
 <link rel="icon" href="assets/favicon.svg" sizes="any" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
 <script>
@@ -58,9 +58,9 @@
 
   <main>
     <p class="lede">
-      Documentação para integrar sistemas próprios com o PEC e-SUS APS: <strong>LEDI APS</strong>
+      Documentação para integrar sistemas próprios com o PEC e-SUS APS: <strong>LEDI</strong>
       (Layout e-SUS APS de Dados e Interface), <strong>DW PEC</strong> e <strong>sistemas externos</strong>.
-      Cada versão do LEDI APS é publicada de forma independente. Escolha abaixo a versão que você
+      Cada versão do LEDI é publicada de forma independente. Escolha abaixo a versão que você
       quer consultar — dentro dela, o seletor no cabeçalho permite trocar de versão a qualquer momento.
     </p>
 
@@ -73,7 +73,7 @@
     <div id="versoes">
       <!-- versao-atual:inicio (reescrito a cada publicação pelo publicar-ledi.sh) -->
       <a class="current" href="/8.7/8.7.5/">
-        <span class="tag">Versão atual do LEDI APS</span>
+        <span class="tag">Versão atual do LEDI</span>
         <span class="num">8.7.5</span>
         <span class="desc">Compatível com o PEC e-SUS APS 5.6.2 ou superior.</span>
       </a>
@@ -140,7 +140,7 @@
 
     var html =
       '<a class="current" href="' + escapar(recente.href) + '">' +
-        '<span class="tag">Versão atual do LEDI APS</span>' +
+        '<span class="tag">Versão atual do LEDI</span>' +
         '<span class="num">' + escapar(recente.label) + '</span>' +
         '<span class="desc">' + escapar(recente.descricao || 'Última versão publicada.') + '</span>' +
       '</a>';
